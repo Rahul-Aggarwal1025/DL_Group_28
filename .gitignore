@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+08_models/
+09_checkpoints/
+*.pt
+*.safetensors
+*.tgz
+*.zip
+06_runs/results/*/features/
+06_runs/results/*/slurm_logs/
+logs/
