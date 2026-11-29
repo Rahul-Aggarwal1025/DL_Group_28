@@ -1,0 +1,89 @@
+{
+  "part": "trainA",
+  "status": "done",
+  "start": "2026-11-19 12:35:12",
+  "end": "2026-11-19 13:19:54",
+  "slurm_job_id": "14877",
+  "slurm_job_name": "r019trA",
+  "partition": "rtx",
+  "node": "cn03",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+  "gpu_mem_gb": 23.6,
+  "python": "3.12.9",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "code_fingerprint": "84dd5305e20d",
+  "code_files": {
+    "early_exit.py": "9077a96ddfdd",
+    "eval_pipeline.py": "458a73529491",
+    "grade_run.py": "512bcdd83256",
+    "grading.py": "7b88facee7b4",
+    "hpc_utils.py": "467d76bfcb6f",
+    "kv_translator.py": "cbae187f69aa",
+    "native_mem.py": "021d8d11b4bd",
+    "ouro_utils.py": "c0cb72ece2c0",
+    "prompts.py": "2b11c0bade4a",
+    "run_registry.py": "d3bbb2c29b17"
+  },
+  "plan": [
+    "stage A: fresh NativeWriter, weighted K/V error + risk head",
+    {
+      "r_enc": 128,
+      "r_dec": 96,
+      "exact_first": true,
+      "epochs": 1,
+      "seqs_per_step": 8,
+      "tokens_per_step": 1024,
+      "lr": 0.001,
+      "wd": 0.01,
+      "val_frac": 0.05,
+      "seed": 0,
+      "eval_every": 400
+    }
+  ],
+  "argv": [
+    "06_runs/hpc/run019_nativemem.py",
+    "trainA"
+  ],
+  "val_final": {
+    "step": 1554,
+    "pairs": {
+      "1->2": [
+        0.5427,
+        0.7538
+      ],
+      "1->3": [
+        0.5281,
+        0.7439
+      ],
+      "1->4": [
+        0.5191,
+        0.733
+      ],
+      "2->3": [
+        0.648,
+        0.8465
+      ],
+      "2->4": [
+        0.6272,
+        0.8209
+      ],
+      "3->4": [
+        0.6914,
+        0.8772
+      ]
+    },
+    "risk_corr": 0.874,
+    "mean_1x": 0.6368,
+    "risk_q": {
+      "50": -0.2259078323841095,
+      "60": -0.1401565670967102,
+      "70": -0.03854295611381531,
+      "75": 0.025815065950155258,
+      "80": 0.10604841262102127,
+      "85": 0.21957416832447052,
+      "90": 0.37125924229621887
+    },
+    "n_conf_val_tokens": 50347
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "part": "eval_r64",
+  "status": "done",
+  "start": "2026-11-19 00:51:57",
+  "end": "2026-11-19 01:29:40",
+  "slurm_job_id": "14669",
+  "slurm_job_name": "r018ev_r64",
+  "partition": "rtx",
+  "node": "cn03",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+  "gpu_mem_gb": 23.6,
+  "python": "3.12.9",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "code_fingerprint": "be63dfbf5f4b",
+  "code_files": {
+    "early_exit.py": "ab27a87cd1a0",
+    "eval_pipeline.py": "458a73529491",
+    "grade_run.py": "512bcdd83256",
+    "grading.py": "7b88facee7b4",
+    "hpc_utils.py": "467d76bfcb6f",
+    "kv_translator.py": "31bc6974f4d6",
+    "ouro_utils.py": "c0cb72ece2c0",
+    "prompts.py": "2b11c0bade4a",
+    "run_registry.py": "d3bbb2c29b17"
+  },
+  "plan": [
+    [
+      "gsm8k-dev",
+      "conf0.9first0.995"
+    ],
+    [
+      "math500-dev",
+      "conf0.9first0.995"
+    ],
+    [
+      "mbpp-dev",
+      "conf0.9first0.995"
+    ],
+    [
+      "gsm8k-dev",
+      "conf0.9"
+    ],
+    [
+      "math500-dev",
+      "conf0.9"
+    ],
+    [
+      "mbpp-dev",
+      "conf0.9"
+    ]
+  ],
+  "argv": [
+    "06_runs/hpc/run018_translator_small.py",
+    "eval:r64"
+  ],
+  "summary_keys": [
+    "gsm8k-dev__full_conf0.9_tr7r_r64",
+    "gsm8k-dev__full_conf0.9_tr7t_r64nh",
+    "gsm8k-dev__full_conf0.9first0.995_tr7r_r64",
+    "gsm8k-dev__full_conf0.9first0.995_tr7t_r64nh",
+    "math500-dev__full_conf0.9_tr7r_r64",
+    "math500-dev__full_conf0.9_tr7t_r64nh",
+    "math500-dev__full_conf0.9first0.995_tr7r_r64",
+    "math500-dev__full_conf0.9first0.995_tr7t_r64nh",
+    "mbpp-dev__full_conf0.9_tr7r_r64",
+    "mbpp-dev__full_conf0.9_tr7t_r64nh",
+    "mbpp-dev__full_conf0.9first0.995_tr7r_r64",
+    "mbpp-dev__full_conf0.9first0.995_tr7t_r64nh"
+  ]
+}

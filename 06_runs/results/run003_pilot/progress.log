@@ -1,0 +1,38 @@
+===== run003_pilot start 2026-11-01 16:44:39 | GPU NVIDIA GeForce RTX 4060 Laptop GPU | plan [('gsm8k', 4), ('math500', 4), ('humaneval', 4), ('mbpp', 4), ('gsm8k', 1)] | limit 16
+consistency: same text 4/8, same answer 8/8, correct single 7 vs batched 7
+[2026-11-01 17:07:51] gsm8k L4: 16 items, 0 already done, 16 to run
+  [2026-11-01 17:09:14] gsm8k L4 1/16 | batch 1 83s | 0.8 tok/s | ETA 21 min
+  [2026-11-01 17:09:55] gsm8k L4 2/16 | batch 1 41s | 1.6 tok/s | ETA 15 min
+  [2026-11-01 17:10:13] gsm8k L4 3/16 | batch 1 18s | 1.9 tok/s | ETA 10 min
+  [2026-11-01 17:10:51] gsm8k L4 4/16 | batch 1 37s | 2.3 tok/s | ETA 9 min
+  [2026-11-01 17:11:11] gsm8k L4 5/16 | batch 1 20s | 2.5 tok/s | ETA 7 min
+  [2026-11-01 17:11:36] gsm8k L4 6/16 | batch 1 25s | 2.7 tok/s | ETA 6 min
+  [2026-11-01 17:11:56] gsm8k L4 7/16 | batch 1 20s | 2.8 tok/s | ETA 5 min
+  [2026-11-01 17:12:25] gsm8k L4 8/16 | batch 1 29s | 2.9 tok/s | ETA 5 min
+  [2026-11-01 17:12:47] gsm8k L4 9/16 | batch 1 22s | 3.0 tok/s | ETA 4 min
+  [2026-11-01 17:12:57] gsm8k L4 10/16 | batch 1 10s | 3.2 tok/s | ETA 3 min
+  [2026-11-01 17:13:24] gsm8k L4 11/16 | batch 1 27s | 3.4 tok/s | ETA 3 min
+  [2026-11-01 17:13:47] gsm8k L4 12/16 | batch 1 23s | 3.4 tok/s | ETA 2 min
+  [2026-11-01 17:14:21] gsm8k L4 13/16 | batch 1 35s | 3.5 tok/s | ETA 2 min
+  [2026-11-01 17:14:42] gsm8k L4 14/16 | batch 1 21s | 3.5 tok/s | ETA 1 min
+  [2026-11-01 17:15:29] gsm8k L4 15/16 | batch 1 47s | 3.6 tok/s | ETA 1 min
+  [2026-11-01 17:16:04] gsm8k L4 16/16 | batch 1 35s | 3.6 tok/s | ETA 0 min
+== done gsm8k L4: {"bench": "gsm8k", "loops": 4, "n": 16, "errors": 0, "gen_tokens": 1771, "prompt_tokens": 2872, "hit_max": 0, "avg_gen_len": 110.7, "approx_flops": 45687120000000.0, "acc_live": 0.875, "wall_minutes": 8.2}
+[2026-11-01 17:16:04] math500 L4: 16 items, 0 already done, 16 to run
+  [2026-11-01 17:17:09] math500 L4 6/16 | batch 6 65s | 11.6 tok/s | ETA 2 min
+  [2026-11-01 17:18:07] math500 L4 12/16 | batch 6 58s | 16.1 tok/s | ETA 1 min
+  [2026-11-01 17:19:02] math500 L4 16/16 | batch 4 55s | 17.0 tok/s | ETA 0 min
+== done math500 L4: {"bench": "math500", "loops": 4, "n": 16, "errors": 0, "gen_tokens": 3025, "prompt_tokens": 2224, "hit_max": 2, "avg_gen_len": 189.1, "approx_flops": 51650160000000.0, "acc_live": 0.75, "wall_minutes": 3.0}
+[2026-11-01 17:19:02] humaneval L4: 16 items, 0 already done, 16 to run
+  [2026-11-01 17:19:06] humaneval L4 8/16 | batch 8 4s | 3.3 tok/s | ETA 0 min
+  [2026-11-01 17:19:08] humaneval L4 15/16 | batch 7 2s | 3.1 tok/s | ETA 0 min
+  [2026-11-01 17:19:20] humaneval L4 16/16 | batch 1 12s | 5.5 tok/s | ETA 0 min
+== done humaneval L4: {"bench": "humaneval", "loops": 4, "n": 16, "errors": 0, "gen_tokens": 98, "prompt_tokens": 1630, "hit_max": 0, "avg_gen_len": 6.1, "approx_flops": 17003520000000.0, "wall_minutes": 0.3}
+[2026-11-01 17:19:20] mbpp L4: 16 items, 0 already done, 16 to run
+  [2026-11-01 17:19:45] mbpp L4 11/16 | batch 11 25s | 44.1 tok/s | ETA 0 min
+  [2026-11-01 17:20:21] mbpp L4 16/16 | batch 5 36s | 29.8 tok/s | ETA 0 min
+== done mbpp L4: {"bench": "mbpp", "loops": 4, "n": 16, "errors": 0, "gen_tokens": 1813, "prompt_tokens": 703, "hit_max": 1, "avg_gen_len": 113.3, "approx_flops": 24757440000000.0, "wall_minutes": 1.0}
+[2026-11-01 17:20:21] gsm8k L1: 16 items, 0 already done, 16 to run
+  [2026-11-01 17:20:37] gsm8k L1 16/16 | batch 16 15s | 140.0 tok/s | ETA 0 min
+== done gsm8k L1: {"bench": "gsm8k", "loops": 1, "n": 16, "errors": 0, "gen_tokens": 2164, "prompt_tokens": 2872, "hit_max": 3, "avg_gen_len": 135.2, "approx_flops": 12388560000000.0, "acc_live": 0.0625, "wall_minutes": 0.3}
+===== run003_pilot finished 2026-11-01 17:20:37

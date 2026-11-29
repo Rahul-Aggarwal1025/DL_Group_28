@@ -1,0 +1,183 @@
+{
+  "math500__full_conf0.9first0.995_tr3_r256e": {
+    "n": 100,
+    "gen_tokens": 34354,
+    "avg_exit_per_token": 1.778,
+    "avg_batch_loops": 3.48,
+    "hit_max": 37,
+    "avg_gen_len": 343.5,
+    "minutes": 9.6,
+    "acc_live": 0.45
+  },
+  "humaneval@instruct__full_conf0.9first0.995_tr3_r256e": {
+    "n": 164,
+    "gen_tokens": 20140,
+    "avg_exit_per_token": 1.532,
+    "avg_batch_loops": 2.806,
+    "hit_max": 10,
+    "avg_gen_len": 122.8,
+    "minutes": 4.9
+  },
+  "mbpp__full_conf0.9first0.995_tr3_r256e": {
+    "n": 150,
+    "gen_tokens": 17839,
+    "avg_exit_per_token": 2.261,
+    "avg_batch_loops": 3.282,
+    "hit_max": 23,
+    "avg_gen_len": 118.9,
+    "minutes": 5.0
+  },
+  "gsm8k__full_always1": {
+    "n": 300,
+    "gen_tokens": 37835,
+    "avg_exit_per_token": 1.0,
+    "avg_batch_loops": 1.0,
+    "hit_max": 36,
+    "avg_gen_len": 126.1,
+    "minutes": 2.7,
+    "acc_live": 0.2767
+  },
+  "humaneval@instruct__full_always1": {
+    "n": 164,
+    "gen_tokens": 25793,
+    "avg_exit_per_token": 1.0,
+    "avg_batch_loops": 1.0,
+    "hit_max": 27,
+    "avg_gen_len": 157.3,
+    "minutes": 1.6
+  },
+  "math500__full_always1": {
+    "n": 100,
+    "gen_tokens": 41560,
+    "avg_exit_per_token": 1.0,
+    "avg_batch_loops": 1.0,
+    "hit_max": 56,
+    "avg_gen_len": 415.6,
+    "minutes": 2.7,
+    "acc_live": 0.2
+  },
+  "mbpp__full_always1": {
+    "n": 150,
+    "gen_tokens": 12890,
+    "avg_exit_per_token": 1.0,
+    "avg_batch_loops": 1.0,
+    "hit_max": 19,
+    "avg_gen_len": 85.9,
+    "minutes": 1.1
+  },
+  "gsm8k__full_conf0.9first0.99_tr3_r256e": {
+    "n": 300,
+    "gen_tokens": 33820,
+    "avg_exit_per_token": 1.934,
+    "avg_batch_loops": 3.097,
+    "hit_max": 8,
+    "avg_gen_len": 112.7,
+    "minutes": 7.9,
+    "acc_live": 0.79
+  },
+  "gsm8k__full_conf0.9first0.999_tr3_r256e": {
+    "n": 300,
+    "gen_tokens": 33726,
+    "avg_exit_per_token": 2.13,
+    "avg_batch_loops": 3.138,
+    "hit_max": 10,
+    "avg_gen_len": 112.4,
+    "minutes": 8.2,
+    "acc_live": 0.7933
+  },
+  "math500__full_conf0.9first0.99_tr3_r256e": {
+    "n": 100,
+    "gen_tokens": 34216,
+    "avg_exit_per_token": 1.758,
+    "avg_batch_loops": 3.457,
+    "hit_max": 37,
+    "avg_gen_len": 342.2,
+    "minutes": 9.3,
+    "acc_live": 0.46
+  },
+  "humaneval@instruct__full_conf0.9first0.999_tr3_r256e": {
+    "n": 164,
+    "gen_tokens": 20906,
+    "avg_exit_per_token": 1.666,
+    "avg_batch_loops": 2.87,
+    "hit_max": 14,
+    "avg_gen_len": 127.5,
+    "minutes": 5.1
+  },
+  "gsm8k__full_conf0.9first0.995_tr4_r256e": {
+    "n": 300,
+    "gen_tokens": 33307,
+    "avg_exit_per_token": 1.989,
+    "avg_batch_loops": 3.227,
+    "hit_max": 5,
+    "avg_gen_len": 111.0,
+    "minutes": 8.0,
+    "acc_live": 0.8067
+  },
+  "math500__full_conf0.9first0.995_tr4_r256e": {
+    "n": 100,
+    "gen_tokens": 32619,
+    "avg_exit_per_token": 1.789,
+    "avg_batch_loops": 3.401,
+    "hit_max": 30,
+    "avg_gen_len": 326.2,
+    "minutes": 9.8,
+    "acc_live": 0.49
+  },
+  "humaneval@instruct__full_conf0.9first0.995_tr4_r256e": {
+    "n": 164,
+    "gen_tokens": 20372,
+    "avg_exit_per_token": 1.546,
+    "avg_batch_loops": 2.78,
+    "hit_max": 13,
+    "avg_gen_len": 124.2,
+    "minutes": 5.5
+  },
+  "mbpp__full_conf0.9first0.995_tr4_r256e": {
+    "n": 150,
+    "gen_tokens": 19493,
+    "avg_exit_per_token": 2.217,
+    "avg_batch_loops": 3.349,
+    "hit_max": 28,
+    "avg_gen_len": 130.0,
+    "minutes": 5.6
+  },
+  "gsm8k__full_conf0.9_tr4_r256e": {
+    "n": 300,
+    "gen_tokens": 33408,
+    "avg_exit_per_token": 1.725,
+    "avg_batch_loops": 2.981,
+    "hit_max": 2,
+    "avg_gen_len": 111.4,
+    "minutes": 7.5,
+    "acc_live": 0.7367
+  },
+  "math500__full_conf0.9_tr4_r256e": {
+    "n": 100,
+    "gen_tokens": 33923,
+    "avg_exit_per_token": 1.635,
+    "avg_batch_loops": 3.4,
+    "hit_max": 31,
+    "avg_gen_len": 339.2,
+    "minutes": 9.5,
+    "acc_live": 0.44
+  },
+  "humaneval@instruct__full_conf0.9_tr4_r256e": {
+    "n": 164,
+    "gen_tokens": 24574,
+    "avg_exit_per_token": 1.292,
+    "avg_batch_loops": 2.406,
+    "hit_max": 15,
+    "avg_gen_len": 149.8,
+    "minutes": 5.4
+  },
+  "mbpp__full_conf0.9_tr4_r256e": {
+    "n": 150,
+    "gen_tokens": 19634,
+    "avg_exit_per_token": 1.883,
+    "avg_batch_loops": 3.19,
+    "hit_max": 30,
+    "avg_gen_len": 130.9,
+    "minutes": 5.1
+  }
+}

@@ -1,0 +1,79 @@
+{
+ "n_tokens": 738,
+ "frac_easy_p1>=0.9": 0.7331,
+ "agree_full": {
+  "EE1": 0.9268,
+  "EE2": 0.9756,
+  "EE3": 0.9837,
+  "LE_linear": 0.8794,
+  "LE_adapter": 0.893
+ },
+ "kl_mean": {
+  "EE1": 0.1623,
+  "EE2": 0.0266,
+  "EE3": 0.0059,
+  "LE_linear": 0.5937,
+  "LE_adapter": 0.5277
+ },
+ "EE2_vs_LE_linear": {
+  "both": 0.8659,
+  "only_EE2": 0.1098,
+  "only_LE": 0.0136,
+  "neither": 0.0108,
+  "best_of_two (oracle chooser, 2 loops)": 0.9892,
+  "best_of_EE1_EE2_LE": 0.9892,
+  "hard_tokens (p1<0.9)": {
+   "EE2": 0.9137,
+   "LE": 0.797,
+   "best_of_two": 0.9594
+  },
+  "easy_tokens (p1>=0.9)": {
+   "EE2": 0.9982,
+   "LE": 0.9094,
+   "best_of_two": 1.0
+  }
+ },
+ "EE2_vs_LE_adapter": {
+  "both": 0.8794,
+  "only_EE2": 0.0962,
+  "only_LE": 0.0136,
+  "neither": 0.0108,
+  "best_of_two (oracle chooser, 2 loops)": 0.9892,
+  "best_of_EE1_EE2_LE": 0.9892,
+  "hard_tokens (p1<0.9)": {
+   "EE2": 0.9137,
+   "LE": 0.8071,
+   "best_of_two": 0.9594
+  },
+  "easy_tokens (p1>=0.9)": {
+   "EE2": 0.9982,
+   "LE": 0.9242,
+   "best_of_two": 1.0
+  }
+ },
+ "adapter_training": {
+  "val": [
+   {
+    "step": 0,
+    "kl": 0.7227,
+    "agree": 0.8799
+   },
+   {
+    "step": 2,
+    "kl": 0.6959,
+    "agree": 0.8829
+   }
+  ],
+  "train": [
+   {
+    "step": 1,
+    "kl": 0.8063
+   }
+  ],
+  "best": {
+   "step": 2,
+   "kl": 0.6959,
+   "agree": 0.8829
+  }
+ }
+}

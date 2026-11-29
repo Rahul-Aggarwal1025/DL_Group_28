@@ -1,0 +1,307 @@
+{
+ "scores": {
+  "gsm8k-dev__full_always2": {
+   "n": 200,
+   "acc": 77.5,
+   "avg_loops": 2.0,
+   "exit_share": {
+    "1": 0.0,
+    "2": 100.0,
+    "3": 0.0,
+    "4": 0.0
+   },
+   "translator_cost": 0,
+   "check_cost": 0,
+   "loop_equiv": 2.0
+  },
+  "gsm8k-dev__full_conf0.9_tr4_r256e": {
+   "n": 200,
+   "acc": 72.0,
+   "avg_loops": 1.735,
+   "exit_share": {
+    "1": 70.2,
+    "2": 7.2,
+    "3": 1.7,
+    "4": 21.0
+   },
+   "translator_cost": 0.115,
+   "check_cost": 0.06,
+   "loop_equiv": 1.911
+  },
+  "gsm8k-dev__full_conf0.9_tr5_r256e": {
+   "n": 200,
+   "acc": 71.0,
+   "avg_loops": 1.746,
+   "exit_share": {
+    "1": 69.9,
+    "2": 7.0,
+    "3": 1.7,
+    "4": 21.4
+   },
+   "translator_cost": 0.115,
+   "check_cost": 0.061,
+   "loop_equiv": 1.922
+  },
+  "gsm8k-dev__full_conf0.9first0.995_tr4_r256e": {
+   "n": 200,
+   "acc": 78.5,
+   "avg_loops": 1.995,
+   "exit_share": {
+    "1": 49.2,
+    "2": 25.4,
+    "3": 2.2,
+    "4": 23.2
+   },
+   "translator_cost": 0.102,
+   "check_cost": 0.082,
+   "loop_equiv": 2.179
+  },
+  "gsm8k-dev__full_conf0.9first0.995_tr5_r256e": {
+   "n": 200,
+   "acc": 81.0,
+   "avg_loops": 2.001,
+   "exit_share": {
+    "1": 49.1,
+    "2": 25.1,
+    "3": 2.2,
+    "4": 23.5
+   },
+   "translator_cost": 0.102,
+   "check_cost": 0.082,
+   "loop_equiv": 2.185
+  },
+  "math500-dev__full_always2": {
+   "n": 100,
+   "acc": 54.0,
+   "avg_loops": 2.0,
+   "exit_share": {
+    "1": 0.0,
+    "2": 100.0,
+    "3": 0.0,
+    "4": 0.0
+   },
+   "translator_cost": 0,
+   "check_cost": 0,
+   "loop_equiv": 2.0
+  },
+  "math500-dev__full_conf0.9_tr4_r256e": {
+   "n": 100,
+   "acc": 49.0,
+   "avg_loops": 1.605,
+   "exit_share": {
+    "1": 75.8,
+    "2": 5.5,
+    "3": 1.3,
+    "4": 17.5
+   },
+   "translator_cost": 0.122,
+   "check_cost": 0.05,
+   "loop_equiv": 1.776
+  },
+  "math500-dev__full_conf0.9_tr5_r256e": {
+   "n": 100,
+   "acc": 52.0,
+   "avg_loops": 1.617,
+   "exit_share": {
+    "1": 75.2,
+    "2": 5.6,
+    "3": 1.3,
+    "4": 17.8
+   },
+   "translator_cost": 0.122,
+   "check_cost": 0.051,
+   "loop_equiv": 1.789
+  },
+  "math500-dev__full_conf0.9first0.995_tr4_r256e": {
+   "n": 100,
+   "acc": 50.0,
+   "avg_loops": 1.778,
+   "exit_share": {
+    "1": 59.5,
+    "2": 21.0,
+    "3": 1.5,
+    "4": 17.9
+   },
+   "translator_cost": 0.113,
+   "check_cost": 0.064,
+   "loop_equiv": 1.956
+  },
+  "math500-dev__full_conf0.9first0.995_tr5_r256e": {
+   "n": 100,
+   "acc": 51.0,
+   "avg_loops": 1.776,
+   "exit_share": {
+    "1": 59.6,
+    "2": 21.0,
+    "3": 1.6,
+    "4": 17.8
+   },
+   "translator_cost": 0.113,
+   "check_cost": 0.064,
+   "loop_equiv": 1.953
+  },
+  "mbpp-dev__full_always2": {
+   "n": 100,
+   "acc": 53.0,
+   "avg_loops": 2.0,
+   "exit_share": {
+    "1": 0.0,
+    "2": 100.0,
+    "3": 0.0,
+    "4": 0.0
+   },
+   "translator_cost": 0,
+   "check_cost": 0,
+   "loop_equiv": 2.0
+  },
+  "mbpp-dev__full_conf0.9_tr4_r256e": {
+   "n": 100,
+   "acc": 48.0,
+   "avg_loops": 1.871,
+   "exit_share": {
+    "1": 67.5,
+    "2": 4.8,
+    "3": 0.9,
+    "4": 26.8
+   },
+   "translator_cost": 0.109,
+   "check_cost": 0.071,
+   "loop_equiv": 2.051
+  },
+  "mbpp-dev__full_conf0.9_tr5_r256e": {
+   "n": 100,
+   "acc": 49.0,
+   "avg_loops": 1.887,
+   "exit_share": {
+    "1": 67.1,
+    "2": 4.6,
+    "3": 0.8,
+    "4": 27.5
+   },
+   "translator_cost": 0.108,
+   "check_cost": 0.073,
+   "loop_equiv": 2.068
+  },
+  "mbpp-dev__full_conf0.9first0.995_tr4_r256e": {
+   "n": 100,
+   "acc": 53.0,
+   "avg_loops": 2.198,
+   "exit_share": {
+    "1": 37.8,
+    "2": 32.7,
+    "3": 1.5,
+    "4": 28.0
+   },
+   "translator_cost": 0.092,
+   "check_cost": 0.098,
+   "loop_equiv": 2.388
+  },
+  "mbpp-dev__full_conf0.9first0.995_tr5_r256e": {
+   "n": 100,
+   "acc": 49.0,
+   "avg_loops": 2.222,
+   "exit_share": {
+    "1": 37.3,
+    "2": 32.2,
+    "3": 1.5,
+    "4": 29.0
+   },
+   "translator_cost": 0.091,
+   "check_cost": 0.1,
+   "loop_equiv": 2.413
+  }
+ },
+ "paired_sign_tests": {
+  "gsm8k-dev__full_conf0.9_tr5_r256e vs gsm8k-dev__full_conf0.9_tr4_r256e": {
+   "a_only": 8,
+   "b_only": 10,
+   "p": 0.8145
+  },
+  "gsm8k-dev__full_conf0.9_tr5_r256e vs always2": {
+   "a_only": 13,
+   "b_only": 26,
+   "p": 0.0533
+  },
+  "gsm8k-dev__full_conf0.9_tr4_r256e vs always2": {
+   "a_only": 14,
+   "b_only": 25,
+   "p": 0.1081
+  },
+  "gsm8k-dev__full_conf0.9first0.995_tr5_r256e vs gsm8k-dev__full_conf0.9first0.995_tr4_r256e": {
+   "a_only": 12,
+   "b_only": 7,
+   "p": 0.3593
+  },
+  "gsm8k-dev__full_conf0.9first0.995_tr5_r256e vs always2": {
+   "a_only": 22,
+   "b_only": 15,
+   "p": 0.324
+  },
+  "gsm8k-dev__full_conf0.9first0.995_tr4_r256e vs always2": {
+   "a_only": 20,
+   "b_only": 18,
+   "p": 0.8714
+  },
+  "math500-dev__full_conf0.9_tr5_r256e vs math500-dev__full_conf0.9_tr4_r256e": {
+   "a_only": 11,
+   "b_only": 8,
+   "p": 0.6476
+  },
+  "math500-dev__full_conf0.9_tr5_r256e vs always2": {
+   "a_only": 7,
+   "b_only": 9,
+   "p": 0.8036
+  },
+  "math500-dev__full_conf0.9_tr4_r256e vs always2": {
+   "a_only": 9,
+   "b_only": 14,
+   "p": 0.4049
+  },
+  "math500-dev__full_conf0.9first0.995_tr5_r256e vs math500-dev__full_conf0.9first0.995_tr4_r256e": {
+   "a_only": 8,
+   "b_only": 7,
+   "p": 1.0
+  },
+  "math500-dev__full_conf0.9first0.995_tr5_r256e vs always2": {
+   "a_only": 8,
+   "b_only": 11,
+   "p": 0.6476
+  },
+  "math500-dev__full_conf0.9first0.995_tr4_r256e vs always2": {
+   "a_only": 5,
+   "b_only": 9,
+   "p": 0.424
+  },
+  "mbpp-dev__full_conf0.9_tr5_r256e vs mbpp-dev__full_conf0.9_tr4_r256e": {
+   "a_only": 2,
+   "b_only": 1,
+   "p": 1.0
+  },
+  "mbpp-dev__full_conf0.9_tr5_r256e vs always2": {
+   "a_only": 4,
+   "b_only": 8,
+   "p": 0.3877
+  },
+  "mbpp-dev__full_conf0.9_tr4_r256e vs always2": {
+   "a_only": 5,
+   "b_only": 10,
+   "p": 0.3018
+  },
+  "mbpp-dev__full_conf0.9first0.995_tr5_r256e vs mbpp-dev__full_conf0.9first0.995_tr4_r256e": {
+   "a_only": 1,
+   "b_only": 5,
+   "p": 0.2188
+  },
+  "mbpp-dev__full_conf0.9first0.995_tr5_r256e vs always2": {
+   "a_only": 3,
+   "b_only": 7,
+   "p": 0.3438
+  },
+  "mbpp-dev__full_conf0.9first0.995_tr4_r256e vs always2": {
+   "a_only": 5,
+   "b_only": 5,
+   "p": 1.0
+  }
+ },
+ "note": "DEV sets. GSM8K exact match, MATH math-verify, MBPP+ EvalPlus 0.3.1 plus. loop_equiv = avg loops + translator FLOPs (0.153/0.102/0.051 per loop-1/2/3 exit) + confidence checks (0.082 per loop beyond 1), C092."
+}

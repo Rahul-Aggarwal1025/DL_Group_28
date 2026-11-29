@@ -1,0 +1,185 @@
+{
+  "part": "train",
+  "status": "done",
+  "start": "2026-11-17 23:46:41",
+  "end": "2026-11-18 00:28:10",
+  "slurm_job_id": "14414",
+  "slurm_job_name": "r016train",
+  "partition": "rtx",
+  "node": "cn03",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+  "gpu_mem_gb": 23.6,
+  "python": "3.12.9",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "code_fingerprint": "b0c7dd1324b6",
+  "code_files": {
+    "early_exit.py": "ab27a87cd1a0",
+    "eval_pipeline.py": "458a73529491",
+    "grade_run.py": "512bcdd83256",
+    "grading.py": "7b88facee7b4",
+    "hpc_utils.py": "467d76bfcb6f",
+    "kv_translator.py": "f7a64dd83a67",
+    "ouro_utils.py": "c0cb72ece2c0",
+    "prompts.py": "2b11c0bade4a",
+    "run_registry.py": "d3bbb2c29b17"
+  },
+  "plan": [
+    "train v6 context weights end to end (v5 frozen)",
+    {
+      "epochs": 2,
+      "max_steps": 2000,
+      "seqs_per_step": 4,
+      "max_tokens": 1600,
+      "lr": 0.0001,
+      "new_lr_mult": 10.0,
+      "freeze_old": true,
+      "val_frac": 0.05,
+      "seed": 0,
+      "eval_every": 250,
+      "ckpt_every": 250
+    }
+  ],
+  "argv": [
+    "06_runs/hpc/run016_translator_v6_context.py",
+    "train"
+  ],
+  "val_copy_forward": {
+    "kl_deep": 0.3429,
+    "agree_deep": 0.7603,
+    "agree_all": 0.935,
+    "avg_loops": 1.692,
+    "by_file": {
+      "gen_4loop": {
+        "kl_deep": 0.2269,
+        "agree_deep": 0.8135,
+        "agree_all": 0.9397,
+        "avg_loops": 1.818
+      },
+      "gen_4loop_math": {
+        "kl_deep": 0.4748,
+        "agree_deep": 0.696,
+        "agree_all": 0.922,
+        "avg_loops": 1.652
+      },
+      "gen_4loop_gsm8k2": {
+        "kl_deep": 0.2236,
+        "agree_deep": 0.8164,
+        "agree_all": 0.9429,
+        "avg_loops": 1.781
+      },
+      "gen_4loop_math2": {
+        "kl_deep": 0.42,
+        "agree_deep": 0.718,
+        "agree_all": 0.929,
+        "avg_loops": 1.632
+      },
+      "gen_4loop_code": {
+        "kl_deep": 0.4221,
+        "agree_deep": 0.7239,
+        "agree_all": 0.9405,
+        "avg_loops": 1.573
+      },
+      "gen_onpolicy": {
+        "kl_deep": 0.3895,
+        "agree_deep": 0.757,
+        "agree_all": 0.936,
+        "avg_loops": 1.674
+      }
+    }
+  },
+  "val_init_v5": {
+    "step": 0,
+    "kl_deep": 0.0741,
+    "agree_deep": 0.9027,
+    "agree_all": 0.9726,
+    "avg_loops": 1.66,
+    "by_file": {
+      "gen_4loop": {
+        "kl_deep": 0.0546,
+        "agree_deep": 0.9162,
+        "agree_all": 0.9718,
+        "avg_loops": 1.781
+      },
+      "gen_4loop_math": {
+        "kl_deep": 0.1284,
+        "agree_deep": 0.8523,
+        "agree_all": 0.961,
+        "avg_loops": 1.624
+      },
+      "gen_4loop_gsm8k2": {
+        "kl_deep": 0.0653,
+        "agree_deep": 0.9096,
+        "agree_all": 0.9706,
+        "avg_loops": 1.739
+      },
+      "gen_4loop_math2": {
+        "kl_deep": 0.1068,
+        "agree_deep": 0.8765,
+        "agree_all": 0.9679,
+        "avg_loops": 1.611
+      },
+      "gen_4loop_code": {
+        "kl_deep": 0.0394,
+        "agree_deep": 0.9329,
+        "agree_all": 0.9849,
+        "avg_loops": 1.543
+      },
+      "gen_onpolicy": {
+        "kl_deep": 0.0745,
+        "agree_deep": 0.919,
+        "agree_all": 0.9778,
+        "avg_loops": 1.638
+      }
+    }
+  },
+  "val_final": {
+    "step": 2000,
+    "kl_deep": 0.077,
+    "agree_deep": 0.9023,
+    "agree_all": 0.9725,
+    "avg_loops": 1.658,
+    "by_file": {
+      "gen_4loop": {
+        "kl_deep": 0.057,
+        "agree_deep": 0.9166,
+        "agree_all": 0.9719,
+        "avg_loops": 1.779
+      },
+      "gen_4loop_math": {
+        "kl_deep": 0.13,
+        "agree_deep": 0.8537,
+        "agree_all": 0.9614,
+        "avg_loops": 1.623
+      },
+      "gen_4loop_gsm8k2": {
+        "kl_deep": 0.0657,
+        "agree_deep": 0.8974,
+        "agree_all": 0.9669,
+        "avg_loops": 1.739
+      },
+      "gen_4loop_math2": {
+        "kl_deep": 0.1154,
+        "agree_deep": 0.879,
+        "agree_all": 0.9685,
+        "avg_loops": 1.607
+      },
+      "gen_4loop_code": {
+        "kl_deep": 0.0415,
+        "agree_deep": 0.9324,
+        "agree_all": 0.9848,
+        "avg_loops": 1.541
+      },
+      "gen_onpolicy": {
+        "kl_deep": 0.0761,
+        "agree_deep": 0.9173,
+        "agree_all": 0.9774,
+        "avg_loops": 1.634
+      }
+    }
+  },
+  "best": {
+    "step": 0,
+    "kl_deep": 0.0741
+  }
+}

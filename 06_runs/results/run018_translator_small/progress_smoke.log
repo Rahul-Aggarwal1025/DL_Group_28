@@ -1,0 +1,20 @@
+built tr7t_r64nh_init.pt from translator_v5_r256e.pt: rank 64, use_h False
+S0 tiny: KVTranslator(tr7t_r64nh_init, rank=64, pairs=6) use_h=False | 76M params
+built tr7r_r64_init.pt from translator_v5_r256e.pt: rank 64, use_h True
+S0 r64: KVTranslator(tr7r_r64_init, rank=64, pairs=6) use_h=True | 95M params
+built tr7h_r256nh_init.pt from translator_v5_r256e.pt: rank 256, use_h False
+S0 noh: KVTranslator(tr7h_r256nh_init, rank=256, pairs=6) use_h=False | 303M params
+e2e translator tr7s (init tr7t_r64nh_init) | 76.1M params | files ['s.jsonl'] | train seqs 8 val 4 | 4 steps/epoch x 1 = 2 steps | rules ['conf0.9', 'conf0.9first0.995'] | lr 0.0001
+  val, copy-forward memory (rule conf0.9): {'kl_deep': 0.2472, 'agree_deep': 0.8243, 'agree_all': 0.9542, 'avg_loops': 1.715}
+  val step 0 (init = tr7t_r64nh_init): {'kl_deep': 0.0467, 'agree_deep': 0.8784, 'agree_all': 0.9683, 'avg_loops': 1.683}
+  step 1/2 ep 1 | conf0.9first0.995 | kl 0.0098 | agree deep 1.000 all 1.000 | loops 1.96 | 0.0 min | ETA 0 min
+  val step 1: {'kl_deep': 0.0472, 'agree_deep': 0.8784, 'agree_all': 0.9683, 'avg_loops': 1.676}
+  resume point saved (step 1)
+  val step 2: {'kl_deep': 0.0473, 'agree_deep': 0.8784, 'agree_all': 0.9683, 'avg_loops': 1.69}
+  resume point saved (step 2)
+  val final (step 2): {'kl_deep': 0.0473, 'agree_deep': 0.8784, 'agree_all': 0.9683, 'avg_loops': 1.69} | copy-forward: {'kl_deep': 0.2472, 'agree_deep': 0.8243, 'agree_all': 0.9542, 'avg_loops': 1.715} | skipped batches 0
+  using the best checkpoint: step 0 (val KL 0.0467)
+saved ~/dl_project/06_runs/results/run018_translator_small/smoke/ts.pt
+S1 ok: 2 training steps of the tiny translator
+S2 ok: dev-set eval with the tiny translator
+SMOKE PASSED

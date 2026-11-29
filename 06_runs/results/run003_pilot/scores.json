@@ -1,0 +1,41 @@
+{
+  "gsm8k_L1": {
+    "n": 16,
+    "acc": 0.0625,
+    "avg_gen_len": 135.2,
+    "hit_max": 3
+  },
+  "gsm8k_L4": {
+    "n": 16,
+    "acc": 0.875,
+    "avg_gen_len": 110.7,
+    "hit_max": 0
+  },
+  "humaneval_L4": {
+    "n": 16,
+    "pass@1_base": 0.0,
+    "pass@1_plus": 0.0,
+    "avg_gen_len": 6.1,
+    "hit_max": 0
+  },
+  "math500_L4": {
+    "n": 16,
+    "acc": 0.75,
+    "acc_by_level": {
+      "1": 0.75,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.0,
+      "5": 0.0
+    },
+    "avg_gen_len": 189.1,
+    "hit_max": 2
+  },
+  "mbpp_L4": {
+    "n": 16,
+    "pass@1_base": 0.625,
+    "pass@1_plus": 0.5,
+    "avg_gen_len": 113.3,
+    "hit_max": 1
+  }
+}

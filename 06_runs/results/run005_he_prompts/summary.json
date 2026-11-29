@@ -1,0 +1,38 @@
+{
+  "humaneval@oneshot_indent_L4": {
+    "bench": "humaneval",
+    "loops": 4,
+    "n": 40,
+    "errors": 0,
+    "gen_tokens": 9397,
+    "prompt_tokens": 7669,
+    "hit_max": 29,
+    "avg_gen_len": 234.9,
+    "approx_flops": 167929440000000.0,
+    "wall_minutes": 11.5
+  },
+  "humaneval@oneshot_codeblock_indent_L4": {
+    "bench": "humaneval",
+    "loops": 4,
+    "n": 40,
+    "errors": 0,
+    "gen_tokens": 9830,
+    "prompt_tokens": 7789,
+    "hit_max": 27,
+    "avg_gen_len": 245.8,
+    "approx_flops": 173370960000000.0,
+    "wall_minutes": 13.9
+  },
+  "humaneval@instruct_L4": {
+    "bench": "humaneval",
+    "loops": 4,
+    "n": 40,
+    "errors": 0,
+    "gen_tokens": 3888,
+    "prompt_tokens": 5207,
+    "hit_max": 1,
+    "avg_gen_len": 97.2,
+    "approx_flops": 89494800000000.0,
+    "wall_minutes": 5.5
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "part": "smoke",
+  "status": "done",
+  "start": "2026-11-17 23:44:16",
+  "end": "2026-11-17 23:46:28",
+  "slurm_job_id": "14413",
+  "slurm_job_name": "r016smoke",
+  "partition": "rtx",
+  "node": "cn03",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+  "gpu_mem_gb": 23.6,
+  "python": "3.12.9",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "code_fingerprint": "b0c7dd1324b6",
+  "code_files": {
+    "early_exit.py": "ab27a87cd1a0",
+    "eval_pipeline.py": "458a73529491",
+    "grade_run.py": "512bcdd83256",
+    "grading.py": "7b88facee7b4",
+    "hpc_utils.py": "467d76bfcb6f",
+    "kv_translator.py": "f7a64dd83a67",
+    "ouro_utils.py": "c0cb72ece2c0",
+    "prompts.py": "2b11c0bade4a",
+    "run_registry.py": "d3bbb2c29b17"
+  },
+  "plan": [
+    "smoke test of Run 016 (v6 context translator)"
+  ],
+  "argv": [
+    "06_runs/hpc/run016_translator_v6_context.py",
+    "smoke"
+  ]
+}

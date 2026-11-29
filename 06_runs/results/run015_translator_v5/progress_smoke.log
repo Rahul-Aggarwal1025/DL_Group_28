@@ -1,0 +1,19 @@
+train-data generation: 6 prompts, 0 done, 6 to run
+  gen 6/6 | 0.1 min | ETA 0 min
+S1 ok: 4-loop gen incl. HumanEval-style prompt; sample: 'def reverse_lines_in_file(file_path'
+on-policy generation (conf0.9first0.995, tr4_r256e): 4 prompts, 0 done, 4 to run
+  on-policy 4/4 | 0.0 min | ETA 0 min
+S2 ok: on-policy gen; avg exits [2.5, 2.5, 1.833, 2.667]
+e2e translator tr5s (init tr4_r256e) | 378.1M params | files ['g.jsonl', 'op.jsonl'] | train seqs 7 val 3 | 4 steps/epoch x 1 = 2 steps | rules ['conf0.9', 'conf0.9first0.995'] | lr 1e-05
+  val, copy-forward memory (rule conf0.9): {'kl_deep': 0.2295, 'agree_deep': 0.6, 'agree_all': 0.9444, 'avg_loops': 1.361, 'by_file': {'g': {'kl_deep': 0.2869, 'agree_deep': 0.5, 'agree_all': 0.9167, 'avg_loops': 1.417}, 'op': {'kl_deep': 0.0, 'agree_deep': 1.0, 'agree_all': 1.0, 'avg_loops': 1.25}}}
+  val step 0 (init = tr4_r256e): {'kl_deep': 0.0317, 'agree_deep': 1.0, 'agree_all': 1.0, 'avg_loops': 1.333, 'by_file': {'g': {'kl_deep': 0.0396, 'agree_deep': 1.0, 'agree_all': 1.0, 'avg_loops': 1.375}, 'op': {'kl_deep': 0.0, 'agree_deep': 1.0, 'agree_all': 1.0, 'avg_loops': 1.25}}}
+  step 1/2 ep 1 | conf0.9first0.995 | kl 0.0030 | agree deep 1.000 all 1.000 | loops 2.50 | 0.0 min | ETA 0 min
+  val step 1: {'kl_deep': 0.0307, 'agree_deep': 1.0, 'agree_all': 1.0, 'avg_loops': 1.333, 'by_file': {'g': {'kl_deep': 0.0384, 'agree_deep': 1.0, 'agree_all': 1.0, 'avg_loops': 1.375}, 'op': {'kl_deep': 0.0, 'agree_deep': 1.0, 'agree_all': 1.0, 'avg_loops': 1.25}}}
+  resume point saved (step 1)
+  val step 2: {'kl_deep': 0.0292, 'agree_deep': 1.0, 'agree_all': 1.0, 'avg_loops': 1.333, 'by_file': {'g': {'kl_deep': 0.0365, 'agree_deep': 1.0, 'agree_all': 1.0, 'avg_loops': 1.375}, 'op': {'kl_deep': 0.0, 'agree_deep': 1.0, 'agree_all': 1.0, 'avg_loops': 1.25}}}
+  resume point saved (step 2)
+  val final (step 2): {'kl_deep': 0.0292, 'agree_deep': 1.0, 'agree_all': 1.0, 'avg_loops': 1.333, 'by_file': {'g': {'kl_deep': 0.0365, 'agree_deep': 1.0, 'agree_all': 1.0, 'avg_loops': 1.375}, 'op': {'kl_deep': 0.0, 'agree_deep': 1.0, 'agree_all': 1.0, 'avg_loops': 1.25}}} | copy-forward: {'kl_deep': 0.2295, 'agree_deep': 0.6, 'agree_all': 0.9444, 'avg_loops': 1.361, 'by_file': {'g': {'kl_deep': 0.2869, 'agree_deep': 0.5, 'agree_all': 0.9167, 'avg_loops': 1.417}, 'op': {'kl_deep': 0.0, 'agree_deep': 1.0, 'agree_all': 1.0, 'avg_loops': 1.25}}} | skipped batches 0
+saved ~/dl_project/06_runs/results/run015_translator_v5/smoke/v5s.pt
+S3 ok: 2 training steps on the new file mix (incl. on-policy rows)
+S4 ok: dev-set eval (gsm8k-dev / math500-dev / mbpp-dev)
+SMOKE PASSED

@@ -1,0 +1,82 @@
+{
+  "part": "A",
+  "status": "done",
+  "start": "2026-11-04 22:06:18",
+  "end": "2026-11-04 22:39:03",
+  "slurm_job_id": "10600",
+  "slurm_job_name": "r009A",
+  "partition": "rtx",
+  "node": "cn03",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+  "gpu_mem_gb": 23.6,
+  "python": "3.12.9",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "code_fingerprint": "ce340d3c27c6",
+  "code_files": {
+    "early_exit.py": "a26396efff4e",
+    "eval_pipeline.py": "088466fed380",
+    "grade_run.py": "512bcdd83256",
+    "grading.py": "7b88facee7b4",
+    "hpc_utils.py": "467d76bfcb6f",
+    "ouro_utils.py": "c0cb72ece2c0",
+    "prompts.py": "364a6e3fd7b4",
+    "run_registry.py": "d3bbb2c29b17"
+  },
+  "plan": [
+    [
+      "gsm8k",
+      "always2",
+      "full"
+    ],
+    [
+      "gsm8k",
+      "always3",
+      "full"
+    ],
+    [
+      "gsm8k",
+      "conf0.7",
+      "full",
+      {
+        "oracle_kv": true
+      }
+    ],
+    [
+      "gsm8k",
+      "conf0.7",
+      "full"
+    ],
+    [
+      "gsm8k",
+      "gate0.5",
+      "full",
+      {
+        "oracle_kv": true
+      }
+    ],
+    [
+      "gsm8k",
+      "gate0.5",
+      "full"
+    ],
+    [
+      "gsm8k",
+      "conf0.5",
+      "full"
+    ]
+  ],
+  "argv": [
+    "06_runs/hpc/run009_ee_sweep.py",
+    "A"
+  ],
+  "summary_keys": [
+    "gsm8k__full_always2",
+    "gsm8k__full_always3",
+    "gsm8k__full_conf0.5",
+    "gsm8k__full_conf0.7",
+    "gsm8k__full_conf0.7_oraclekv",
+    "gsm8k__full_gate0.5",
+    "gsm8k__full_gate0.5_oraclekv"
+  ]
+}

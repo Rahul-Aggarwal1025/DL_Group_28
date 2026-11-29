@@ -1,0 +1,7 @@
+S ok: tiny (8 configs x 2 items)
+S ok: always3 (3 configs x 2 items)
+S ok: v5 (8 configs x 2 items)
+S ok: always4 (4 configs x 2 items)
+S ok: cfstrict (4 configs x 2 items)
+max GPU memory 4.7 GB
+SMOKE PASSED

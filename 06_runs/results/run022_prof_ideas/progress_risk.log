@@ -1,0 +1,8 @@
+  risk fit: batch 1/300 | 780 confident tokens | 0.0 min
+  risk fit: batch 50/300 | 37735 confident tokens | 1.1 min
+  risk fit: batch 100/300 | 74842 confident tokens | 2.1 min
+  risk fit: batch 150/300 | 112507 confident tokens | 3.2 min
+  risk fit: batch 200/300 | 149896 confident tokens | 4.3 min
+  risk fit: batch 250/300 | 187561 confident tokens | 5.3 min
+  risk fit: batch 300/300 | 224377 confident tokens | 6.3 min
+  risk head: {'n_train_conf_tokens': 224377, 'n_val_tokens': 44119, 'n_val_conf_tokens': 32466, 'frac_conf_val': 0.7359, 'corr_all': 0.88, 'corr_conf': 0.907, 'corr_negp1_conf': -0.202, 'risk_q': {'50': 11.723752975463867, '60': 11.808773040771484, '70': 11.90838623046875, '75': 11.975111961364746, '80': 12.061683654785156, '90': 12.355494499206543}, 'error_share_vetoed': {'10': 0.224, '25': 0.429, '50': 0.659}}

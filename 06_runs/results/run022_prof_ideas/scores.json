@@ -1,0 +1,1069 @@
+{
+ "scores": {
+  "gsm8k-dev__full_always1": {
+   "n": 200,
+   "acc": 32.5,
+   "src": "run016_translator_v6_context/graded/gsm8k-dev__full_always1.jsonl",
+   "avg_loops": 1.0,
+   "exit_share": {
+    "1": 100.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0
+   },
+   "translator_cost": 0.0,
+   "check_cost": 0.0,
+   "loop_equiv": 1.0
+  },
+  "gsm8k-dev__full_always2": {
+   "n": 200,
+   "acc": 77.5,
+   "src": "run015_translator_v5/graded/gsm8k-dev__full_always2.jsonl",
+   "avg_loops": 2.0,
+   "exit_share": {
+    "1": 0.0,
+    "2": 100.0,
+    "3": 0.0,
+    "4": 0.0
+   },
+   "translator_cost": 0.0,
+   "check_cost": 0.0,
+   "loop_equiv": 2.0
+  },
+  "gsm8k-dev__full_always3": {
+   "n": 200,
+   "acc": 84.0,
+   "src": "run016_translator_v6_context/graded/gsm8k-dev__full_always3.jsonl",
+   "avg_loops": 3.0,
+   "exit_share": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 100.0,
+    "4": 0.0
+   },
+   "translator_cost": 0.0,
+   "check_cost": 0.0,
+   "loop_equiv": 3.0
+  },
+  "gsm8k-dev__full_conf0.9_tr7t_r64nh": {
+   "n": 200,
+   "acc": 72.0,
+   "src": "run018_translator_small/graded/gsm8k-dev__full_conf0.9_tr7t_r64nh.jsonl",
+   "avg_loops": 1.755,
+   "exit_share": {
+    "1": 69.9,
+    "2": 6.5,
+    "3": 2.0,
+    "4": 21.7
+   },
+   "translator_cost": 0.023,
+   "check_cost": 0.062,
+   "loop_equiv": 1.84,
+   "fixed_line_at_equiv": 70.3,
+   "gap_vs_fixed_line": 1.7
+  },
+  "gsm8k-dev__full_conf0.9first0.995_tr7t_r64nh": {
+   "n": 200,
+   "acc": 81.5,
+   "src": "run018_translator_small/graded/gsm8k-dev__full_conf0.9first0.995_tr7t_r64nh.jsonl",
+   "avg_loops": 2.006,
+   "exit_share": {
+    "1": 49.0,
+    "2": 24.9,
+    "3": 2.6,
+    "4": 23.5
+   },
+   "translator_cost": 0.021,
+   "check_cost": 0.083,
+   "loop_equiv": 2.11,
+   "fixed_line_at_equiv": 78.2,
+   "gap_vs_fixed_line": 3.3
+  },
+  "gsm8k-dev__full_conf0.9_tr9k_r64nh_kv": {
+   "n": 200,
+   "acc": 73.5,
+   "src": "run022_prof_ideas/graded/gsm8k-dev__full_conf0.9_tr9k_r64nh_kv.jsonl",
+   "avg_loops": 1.765,
+   "exit_share": {
+    "1": 69.4,
+    "2": 6.6,
+    "3": 2.0,
+    "4": 22.0
+   },
+   "translator_cost": 0.023,
+   "check_cost": 0.063,
+   "loop_equiv": 1.851,
+   "fixed_line_at_equiv": 70.8,
+   "gap_vs_fixed_line": 2.7
+  },
+  "gsm8k-dev__full_conf0.9first0.995_tr9k_r64nh_kv": {
+   "n": 200,
+   "acc": 80.0,
+   "src": "run022_prof_ideas/graded/gsm8k-dev__full_conf0.9first0.995_tr9k_r64nh_kv.jsonl",
+   "avg_loops": 2.012,
+   "exit_share": {
+    "1": 48.7,
+    "2": 25.1,
+    "3": 2.5,
+    "4": 23.7
+   },
+   "translator_cost": 0.021,
+   "check_cost": 0.083,
+   "loop_equiv": 2.115,
+   "fixed_line_at_equiv": 78.2,
+   "gap_vs_fixed_line": 1.8
+  },
+  "gsm8k-dev__full_conf0.9_tr9e_r64nh_evo": {
+   "n": 200,
+   "acc": 72.0,
+   "src": "run022_prof_ideas/graded/gsm8k-dev__full_conf0.9_tr9e_r64nh_evo.jsonl",
+   "avg_loops": 1.755,
+   "exit_share": {
+    "1": 69.9,
+    "2": 6.5,
+    "3": 2.0,
+    "4": 21.7
+   },
+   "translator_cost": 0.024,
+   "check_cost": 0.062,
+   "loop_equiv": 1.841,
+   "fixed_line_at_equiv": 70.3,
+   "gap_vs_fixed_line": 1.7
+  },
+  "gsm8k-dev__full_conf0.9first0.995_tr9e_r64nh_evo": {
+   "n": 200,
+   "acc": 81.5,
+   "src": "run022_prof_ideas/graded/gsm8k-dev__full_conf0.9first0.995_tr9e_r64nh_evo.jsonl",
+   "avg_loops": 2.006,
+   "exit_share": {
+    "1": 49.0,
+    "2": 24.9,
+    "3": 2.6,
+    "4": 23.5
+   },
+   "translator_cost": 0.023,
+   "check_cost": 0.083,
+   "loop_equiv": 2.112,
+   "fixed_line_at_equiv": 78.2,
+   "gap_vs_fixed_line": 3.3
+  },
+  "gsm8k-dev__full_conf0.9memq75_tr7t_r64nh": {
+   "n": 200,
+   "acc": 74.0,
+   "src": "run022_prof_ideas/graded/gsm8k-dev__full_conf0.9memq75_tr7t_r64nh.jsonl",
+   "avg_loops": 1.914,
+   "exit_share": {
+    "1": 53.6,
+    "2": 22.9,
+    "3": 1.9,
+    "4": 21.6
+   },
+   "translator_cost": 0.022,
+   "check_cost": 0.075,
+   "loop_equiv": 2.01,
+   "fixed_line_at_equiv": 77.6,
+   "gap_vs_fixed_line": -3.6
+  },
+  "gsm8k-dev__full_conf0.9rv25_tr7t_r64nh": {
+   "n": 200,
+   "acc": 76.5,
+   "src": "run022_prof_ideas/graded/gsm8k-dev__full_conf0.9rv25_tr7t_r64nh.jsonl",
+   "avg_loops": 1.933,
+   "exit_share": {
+    "1": 52.7,
+    "2": 23.3,
+    "3": 2.1,
+    "4": 21.9
+   },
+   "translator_cost": 0.021,
+   "check_cost": 0.076,
+   "loop_equiv": 2.031,
+   "fixed_line_at_equiv": 77.7,
+   "gap_vs_fixed_line": -1.2
+  },
+  "gsm8k-dev__full_conf0.9memq50_tr7t_r64nh": {
+   "n": 200,
+   "acc": 79.0,
+   "src": "run022_prof_ideas/graded/gsm8k-dev__full_conf0.9memq50_tr7t_r64nh.jsonl",
+   "avg_loops": 2.13,
+   "exit_share": {
+    "1": 33.4,
+    "2": 42.2,
+    "3": 2.2,
+    "4": 22.1
+   },
+   "translator_cost": 0.019,
+   "check_cost": 0.093,
+   "loop_equiv": 2.242,
+   "fixed_line_at_equiv": 79.1,
+   "gap_vs_fixed_line": -0.1
+  },
+  "gsm8k-dev__full_conf0.9rv50_tr7t_r64nh": {
+   "n": 200,
+   "acc": 80.0,
+   "src": "run022_prof_ideas/graded/gsm8k-dev__full_conf0.9rv50_tr7t_r64nh.jsonl",
+   "avg_loops": 2.113,
+   "exit_share": {
+    "1": 35.5,
+    "2": 40.1,
+    "3": 2.2,
+    "4": 22.3
+   },
+   "translator_cost": 0.02,
+   "check_cost": 0.091,
+   "loop_equiv": 2.224,
+   "fixed_line_at_equiv": 79.0,
+   "gap_vs_fixed_line": 1.0
+  },
+  "gsm8k-dev__full_conf0.9_nm7r": {
+   "n": 200,
+   "acc": 73.0,
+   "src": "run019_nativemem/graded/gsm8k-dev__full_conf0.9_nm7r.jsonl",
+   "avg_loops": 1.751,
+   "exit_share": {
+    "1": 70.1,
+    "2": 6.3,
+    "3": 2.1,
+    "4": 21.6
+   },
+   "translator_cost": 0.033,
+   "check_cost": 0.062,
+   "loop_equiv": 1.845,
+   "fixed_line_at_equiv": 70.5,
+   "gap_vs_fixed_line": 2.5
+  },
+  "gsm8k-dev__full_conf0.9first0.995_nm7r": {
+   "n": 200,
+   "acc": 82.5,
+   "src": "run019_nativemem/graded/gsm8k-dev__full_conf0.9first0.995_nm7r.jsonl",
+   "avg_loops": 2.004,
+   "exit_share": {
+    "1": 48.9,
+    "2": 25.0,
+    "3": 2.8,
+    "4": 23.3
+   },
+   "translator_cost": 0.03,
+   "check_cost": 0.082,
+   "loop_equiv": 2.116,
+   "fixed_line_at_equiv": 78.3,
+   "gap_vs_fixed_line": 4.2
+  },
+  "gsm8k-dev__full_conf0.9mem75_nm7r": {
+   "n": 200,
+   "acc": 75.0,
+   "src": "run019_nativemem/graded/gsm8k-dev__full_conf0.9mem75_nm7r.jsonl",
+   "avg_loops": 1.893,
+   "exit_share": {
+    "1": 56.2,
+    "2": 20.0,
+    "3": 2.1,
+    "4": 21.7
+   },
+   "translator_cost": 0.031,
+   "check_cost": 0.073,
+   "loop_equiv": 1.998,
+   "fixed_line_at_equiv": 77.4,
+   "gap_vs_fixed_line": -2.4
+  },
+  "math500-dev__full_always1": {
+   "n": 100,
+   "acc": 30.0,
+   "src": "run016_translator_v6_context/graded/math500-dev__full_always1.jsonl",
+   "avg_loops": 1.0,
+   "exit_share": {
+    "1": 100.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0
+   },
+   "translator_cost": 0.0,
+   "check_cost": 0.0,
+   "loop_equiv": 1.0
+  },
+  "math500-dev__full_always2": {
+   "n": 100,
+   "acc": 54.0,
+   "src": "run015_translator_v5/graded/math500-dev__full_always2.jsonl",
+   "avg_loops": 2.0,
+   "exit_share": {
+    "1": 0.0,
+    "2": 100.0,
+    "3": 0.0,
+    "4": 0.0
+   },
+   "translator_cost": 0.0,
+   "check_cost": 0.0,
+   "loop_equiv": 2.0
+  },
+  "math500-dev__full_always3": {
+   "n": 100,
+   "acc": 54.0,
+   "src": "run016_translator_v6_context/graded/math500-dev__full_always3.jsonl",
+   "avg_loops": 3.0,
+   "exit_share": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 100.0,
+    "4": 0.0
+   },
+   "translator_cost": 0.0,
+   "check_cost": 0.0,
+   "loop_equiv": 3.0
+  },
+  "math500-dev__full_conf0.9_tr7t_r64nh": {
+   "n": 100,
+   "acc": 53.0,
+   "src": "run018_translator_small/graded/math500-dev__full_conf0.9_tr7t_r64nh.jsonl",
+   "avg_loops": 1.605,
+   "exit_share": {
+    "1": 75.9,
+    "2": 5.3,
+    "3": 1.4,
+    "4": 17.5
+   },
+   "translator_cost": 0.025,
+   "check_cost": 0.05,
+   "loop_equiv": 1.679,
+   "fixed_line_at_equiv": 46.3,
+   "gap_vs_fixed_line": 6.7
+  },
+  "math500-dev__full_conf0.9first0.995_tr7t_r64nh": {
+   "n": 100,
+   "acc": 56.0,
+   "src": "run018_translator_small/graded/math500-dev__full_conf0.9first0.995_tr7t_r64nh.jsonl",
+   "avg_loops": 1.777,
+   "exit_share": {
+    "1": 59.4,
+    "2": 21.2,
+    "3": 1.7,
+    "4": 17.7
+   },
+   "translator_cost": 0.023,
+   "check_cost": 0.064,
+   "loop_equiv": 1.864,
+   "fixed_line_at_equiv": 50.7,
+   "gap_vs_fixed_line": 5.3
+  },
+  "math500-dev__full_conf0.9_tr9k_r64nh_kv": {
+   "n": 100,
+   "acc": 55.0,
+   "src": "run022_prof_ideas/graded/math500-dev__full_conf0.9_tr9k_r64nh_kv.jsonl",
+   "avg_loops": 1.614,
+   "exit_share": {
+    "1": 75.3,
+    "2": 5.7,
+    "3": 1.5,
+    "4": 17.6
+   },
+   "translator_cost": 0.025,
+   "check_cost": 0.05,
+   "loop_equiv": 1.689,
+   "fixed_line_at_equiv": 46.5,
+   "gap_vs_fixed_line": 8.5
+  },
+  "math500-dev__full_conf0.9first0.995_tr9k_r64nh_kv": {
+   "n": 100,
+   "acc": 55.0,
+   "src": "run022_prof_ideas/graded/math500-dev__full_conf0.9first0.995_tr9k_r64nh_kv.jsonl",
+   "avg_loops": 1.797,
+   "exit_share": {
+    "1": 58.4,
+    "2": 21.7,
+    "3": 1.7,
+    "4": 18.2
+   },
+   "translator_cost": 0.023,
+   "check_cost": 0.065,
+   "loop_equiv": 1.885,
+   "fixed_line_at_equiv": 51.2,
+   "gap_vs_fixed_line": 3.8
+  },
+  "math500-dev__full_conf0.9_tr9e_r64nh_evo": {
+   "n": 100,
+   "acc": 53.0,
+   "src": "run022_prof_ideas/graded/math500-dev__full_conf0.9_tr9e_r64nh_evo.jsonl",
+   "avg_loops": 1.605,
+   "exit_share": {
+    "1": 75.9,
+    "2": 5.3,
+    "3": 1.4,
+    "4": 17.5
+   },
+   "translator_cost": 0.025,
+   "check_cost": 0.05,
+   "loop_equiv": 1.68,
+   "fixed_line_at_equiv": 46.3,
+   "gap_vs_fixed_line": 6.7
+  },
+  "math500-dev__full_conf0.9first0.995_tr9e_r64nh_evo": {
+   "n": 100,
+   "acc": 56.0,
+   "src": "run022_prof_ideas/graded/math500-dev__full_conf0.9first0.995_tr9e_r64nh_evo.jsonl",
+   "avg_loops": 1.777,
+   "exit_share": {
+    "1": 59.4,
+    "2": 21.2,
+    "3": 1.7,
+    "4": 17.7
+   },
+   "translator_cost": 0.025,
+   "check_cost": 0.064,
+   "loop_equiv": 1.866,
+   "fixed_line_at_equiv": 50.8,
+   "gap_vs_fixed_line": 5.2
+  },
+  "math500-dev__full_conf0.9memq75_tr7t_r64nh": {
+   "n": 100,
+   "acc": 55.0,
+   "src": "run022_prof_ideas/graded/math500-dev__full_conf0.9memq75_tr7t_r64nh.jsonl",
+   "avg_loops": 1.804,
+   "exit_share": {
+    "1": 56.3,
+    "2": 24.6,
+    "3": 1.4,
+    "4": 17.7
+   },
+   "translator_cost": 0.023,
+   "check_cost": 0.066,
+   "loop_equiv": 1.893,
+   "fixed_line_at_equiv": 51.4,
+   "gap_vs_fixed_line": 3.6
+  },
+  "math500-dev__full_conf0.9rv25_tr7t_r64nh": {
+   "n": 100,
+   "acc": 57.0,
+   "src": "run022_prof_ideas/graded/math500-dev__full_conf0.9rv25_tr7t_r64nh.jsonl",
+   "avg_loops": 1.815,
+   "exit_share": {
+    "1": 56.0,
+    "2": 24.5,
+    "3": 1.5,
+    "4": 18.0
+   },
+   "translator_cost": 0.023,
+   "check_cost": 0.067,
+   "loop_equiv": 1.904,
+   "fixed_line_at_equiv": 51.7,
+   "gap_vs_fixed_line": 5.3
+  },
+  "math500-dev__full_conf0.9memq50_tr7t_r64nh": {
+   "n": 100,
+   "acc": 54.0,
+   "src": "run022_prof_ideas/graded/math500-dev__full_conf0.9memq50_tr7t_r64nh.jsonl",
+   "avg_loops": 1.967,
+   "exit_share": {
+    "1": 38.5,
+    "2": 43.1,
+    "3": 1.5,
+    "4": 16.9
+   },
+   "translator_cost": 0.021,
+   "check_cost": 0.079,
+   "loop_equiv": 2.068,
+   "fixed_line_at_equiv": 54.0,
+   "gap_vs_fixed_line": 0.0
+  },
+  "math500-dev__full_conf0.9rv50_tr7t_r64nh": {
+   "n": 100,
+   "acc": 62.0,
+   "src": "run022_prof_ideas/graded/math500-dev__full_conf0.9rv50_tr7t_r64nh.jsonl",
+   "avg_loops": 1.984,
+   "exit_share": {
+    "1": 37.7,
+    "2": 43.4,
+    "3": 1.6,
+    "4": 17.3
+   },
+   "translator_cost": 0.021,
+   "check_cost": 0.081,
+   "loop_equiv": 2.086,
+   "fixed_line_at_equiv": 54.0,
+   "gap_vs_fixed_line": 8.0
+  },
+  "math500-dev__full_conf0.9_nm7r": {
+   "n": 100,
+   "acc": 54.0,
+   "src": "run019_nativemem/graded/math500-dev__full_conf0.9_nm7r.jsonl",
+   "avg_loops": 1.601,
+   "exit_share": {
+    "1": 75.8,
+    "2": 5.4,
+    "3": 1.7,
+    "4": 17.1
+   },
+   "translator_cost": 0.034,
+   "check_cost": 0.049,
+   "loop_equiv": 1.684,
+   "fixed_line_at_equiv": 46.4,
+   "gap_vs_fixed_line": 7.6
+  },
+  "math500-dev__full_conf0.9first0.995_nm7r": {
+   "n": 100,
+   "acc": 55.0,
+   "src": "run019_nativemem/graded/math500-dev__full_conf0.9first0.995_nm7r.jsonl",
+   "avg_loops": 1.771,
+   "exit_share": {
+    "1": 59.7,
+    "2": 20.9,
+    "3": 2.0,
+    "4": 17.4
+   },
+   "translator_cost": 0.032,
+   "check_cost": 0.063,
+   "loop_equiv": 1.867,
+   "fixed_line_at_equiv": 50.8,
+   "gap_vs_fixed_line": 4.2
+  },
+  "math500-dev__full_conf0.9mem75_nm7r": {
+   "n": 100,
+   "acc": 53.0,
+   "src": "run019_nativemem/graded/math500-dev__full_conf0.9mem75_nm7r.jsonl",
+   "avg_loops": 1.808,
+   "exit_share": {
+    "1": 56.8,
+    "2": 23.5,
+    "3": 1.7,
+    "4": 17.9
+   },
+   "translator_cost": 0.032,
+   "check_cost": 0.066,
+   "loop_equiv": 1.906,
+   "fixed_line_at_equiv": 51.7,
+   "gap_vs_fixed_line": 1.3
+  },
+  "mbpp-dev__full_always1": {
+   "n": 100,
+   "acc": 29.0,
+   "src": "run016_translator_v6_context/graded/mbpp-dev__full_always1.jsonl",
+   "avg_loops": 1.0,
+   "exit_share": {
+    "1": 100.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0
+   },
+   "translator_cost": 0.0,
+   "check_cost": 0.0,
+   "loop_equiv": 1.0
+  },
+  "mbpp-dev__full_always2": {
+   "n": 100,
+   "acc": 53.0,
+   "src": "run015_translator_v5/graded/mbpp-dev__full_always2.jsonl",
+   "avg_loops": 2.0,
+   "exit_share": {
+    "1": 0.0,
+    "2": 100.0,
+    "3": 0.0,
+    "4": 0.0
+   },
+   "translator_cost": 0.0,
+   "check_cost": 0.0,
+   "loop_equiv": 2.0
+  },
+  "mbpp-dev__full_always3": {
+   "n": 100,
+   "acc": 49.0,
+   "src": "run016_translator_v6_context/graded/mbpp-dev__full_always3.jsonl",
+   "avg_loops": 3.0,
+   "exit_share": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 100.0,
+    "4": 0.0
+   },
+   "translator_cost": 0.0,
+   "check_cost": 0.0,
+   "loop_equiv": 3.0
+  },
+  "mbpp-dev__full_conf0.9_tr7t_r64nh": {
+   "n": 100,
+   "acc": 52.0,
+   "src": "run018_translator_small/graded/mbpp-dev__full_conf0.9_tr7t_r64nh.jsonl",
+   "avg_loops": 1.874,
+   "exit_share": {
+    "1": 67.7,
+    "2": 4.2,
+    "3": 1.1,
+    "4": 27.0
+   },
+   "translator_cost": 0.022,
+   "check_cost": 0.072,
+   "loop_equiv": 1.968,
+   "fixed_line_at_equiv": 52.2,
+   "gap_vs_fixed_line": -0.2
+  },
+  "mbpp-dev__full_conf0.9first0.995_tr7t_r64nh": {
+   "n": 100,
+   "acc": 48.0,
+   "src": "run018_translator_small/graded/mbpp-dev__full_conf0.9first0.995_tr7t_r64nh.jsonl",
+   "avg_loops": 2.195,
+   "exit_share": {
+    "1": 38.2,
+    "2": 32.1,
+    "3": 1.7,
+    "4": 28.0
+   },
+   "translator_cost": 0.019,
+   "check_cost": 0.098,
+   "loop_equiv": 2.312,
+   "fixed_line_at_equiv": 51.8,
+   "gap_vs_fixed_line": -3.8
+  },
+  "mbpp-dev__full_conf0.9_tr9k_r64nh_kv": {
+   "n": 100,
+   "acc": 50.0,
+   "src": "run022_prof_ideas/graded/mbpp-dev__full_conf0.9_tr9k_r64nh_kv.jsonl",
+   "avg_loops": 1.903,
+   "exit_share": {
+    "1": 66.5,
+    "2": 4.5,
+    "3": 1.1,
+    "4": 27.9
+   },
+   "translator_cost": 0.022,
+   "check_cost": 0.074,
+   "loop_equiv": 1.999,
+   "fixed_line_at_equiv": 53.0,
+   "gap_vs_fixed_line": -3.0
+  },
+  "mbpp-dev__full_conf0.9first0.995_tr9k_r64nh_kv": {
+   "n": 100,
+   "acc": 48.0,
+   "src": "run022_prof_ideas/graded/mbpp-dev__full_conf0.9first0.995_tr9k_r64nh_kv.jsonl",
+   "avg_loops": 2.256,
+   "exit_share": {
+    "1": 35.9,
+    "2": 32.5,
+    "3": 1.7,
+    "4": 29.9
+   },
+   "translator_cost": 0.018,
+   "check_cost": 0.103,
+   "loop_equiv": 2.377,
+   "fixed_line_at_equiv": 51.5,
+   "gap_vs_fixed_line": -3.5
+  },
+  "mbpp-dev__full_conf0.9_tr9e_r64nh_evo": {
+   "n": 100,
+   "acc": 52.0,
+   "src": "run022_prof_ideas/graded/mbpp-dev__full_conf0.9_tr9e_r64nh_evo.jsonl",
+   "avg_loops": 1.874,
+   "exit_share": {
+    "1": 67.7,
+    "2": 4.2,
+    "3": 1.1,
+    "4": 27.0
+   },
+   "translator_cost": 0.022,
+   "check_cost": 0.072,
+   "loop_equiv": 1.968,
+   "fixed_line_at_equiv": 52.2,
+   "gap_vs_fixed_line": -0.2
+  },
+  "mbpp-dev__full_conf0.9first0.995_tr9e_r64nh_evo": {
+   "n": 100,
+   "acc": 48.0,
+   "src": "run022_prof_ideas/graded/mbpp-dev__full_conf0.9first0.995_tr9e_r64nh_evo.jsonl",
+   "avg_loops": 2.195,
+   "exit_share": {
+    "1": 38.2,
+    "2": 32.1,
+    "3": 1.7,
+    "4": 28.0
+   },
+   "translator_cost": 0.022,
+   "check_cost": 0.098,
+   "loop_equiv": 2.315,
+   "fixed_line_at_equiv": 51.7,
+   "gap_vs_fixed_line": -3.7
+  },
+  "mbpp-dev__full_conf0.9memq75_tr7t_r64nh": {
+   "n": 100,
+   "acc": 49.0,
+   "src": "run022_prof_ideas/graded/mbpp-dev__full_conf0.9memq75_tr7t_r64nh.jsonl",
+   "avg_loops": 2.011,
+   "exit_share": {
+    "1": 54.1,
+    "2": 17.7,
+    "3": 1.1,
+    "4": 27.1
+   },
+   "translator_cost": 0.021,
+   "check_cost": 0.083,
+   "loop_equiv": 2.115,
+   "fixed_line_at_equiv": 52.5,
+   "gap_vs_fixed_line": -3.5
+  },
+  "mbpp-dev__full_conf0.9rv25_tr7t_r64nh": {
+   "n": 100,
+   "acc": 50.0,
+   "src": "run022_prof_ideas/graded/mbpp-dev__full_conf0.9rv25_tr7t_r64nh.jsonl",
+   "avg_loops": 2.028,
+   "exit_share": {
+    "1": 51.0,
+    "2": 21.5,
+    "3": 1.2,
+    "4": 26.3
+   },
+   "translator_cost": 0.02,
+   "check_cost": 0.084,
+   "loop_equiv": 2.133,
+   "fixed_line_at_equiv": 52.5,
+   "gap_vs_fixed_line": -2.5
+  },
+  "mbpp-dev__full_conf0.9memq50_tr7t_r64nh": {
+   "n": 100,
+   "acc": 51.0,
+   "src": "run022_prof_ideas/graded/mbpp-dev__full_conf0.9memq50_tr7t_r64nh.jsonl",
+   "avg_loops": 2.147,
+   "exit_share": {
+    "1": 41.1,
+    "2": 30.4,
+    "3": 1.2,
+    "4": 27.3
+   },
+   "translator_cost": 0.019,
+   "check_cost": 0.094,
+   "loop_equiv": 2.26,
+   "fixed_line_at_equiv": 52.0,
+   "gap_vs_fixed_line": -1.0
+  },
+  "mbpp-dev__full_conf0.9rv50_tr7t_r64nh": {
+   "n": 100,
+   "acc": 50.0,
+   "src": "run022_prof_ideas/graded/mbpp-dev__full_conf0.9rv50_tr7t_r64nh.jsonl",
+   "avg_loops": 2.208,
+   "exit_share": {
+    "1": 34.3,
+    "2": 37.5,
+    "3": 1.3,
+    "4": 26.9
+   },
+   "translator_cost": 0.019,
+   "check_cost": 0.099,
+   "loop_equiv": 2.326,
+   "fixed_line_at_equiv": 51.7,
+   "gap_vs_fixed_line": -1.7
+  },
+  "mbpp-dev__full_conf0.9_nm7r": {
+   "n": 100,
+   "acc": 48.0,
+   "src": "run019_nativemem/graded/mbpp-dev__full_conf0.9_nm7r.jsonl",
+   "avg_loops": 1.895,
+   "exit_share": {
+    "1": 66.8,
+    "2": 4.4,
+    "3": 1.2,
+    "4": 27.6
+   },
+   "translator_cost": 0.031,
+   "check_cost": 0.073,
+   "loop_equiv": 1.999,
+   "fixed_line_at_equiv": 53.0,
+   "gap_vs_fixed_line": -5.0
+  },
+  "mbpp-dev__full_conf0.9first0.995_nm7r": {
+   "n": 100,
+   "acc": 49.0,
+   "src": "run019_nativemem/graded/mbpp-dev__full_conf0.9first0.995_nm7r.jsonl",
+   "avg_loops": 2.22,
+   "exit_share": {
+    "1": 36.0,
+    "2": 34.1,
+    "3": 1.8,
+    "4": 28.1
+   },
+   "translator_cost": 0.027,
+   "check_cost": 0.1,
+   "loop_equiv": 2.348,
+   "fixed_line_at_equiv": 51.6,
+   "gap_vs_fixed_line": -2.6
+  },
+  "mbpp-dev__full_conf0.9mem75_nm7r": {
+   "n": 100,
+   "acc": 48.0,
+   "src": "run019_nativemem/graded/mbpp-dev__full_conf0.9mem75_nm7r.jsonl",
+   "avg_loops": 2.077,
+   "exit_share": {
+    "1": 50.0,
+    "2": 20.5,
+    "3": 1.4,
+    "4": 28.1
+   },
+   "translator_cost": 0.029,
+   "check_cost": 0.088,
+   "loop_equiv": 2.194,
+   "fixed_line_at_equiv": 52.2,
+   "gap_vs_fixed_line": -4.2
+  }
+ },
+ "paired_sign_tests": {
+  "gsm8k-dev__full_conf0.9memq75_tr7t_r64nh vs conf0.9rv25_tr7t_r64nh": {
+   "n_paired": 200,
+   "a_only": 8,
+   "b_only": 13,
+   "p": 0.3833
+  },
+  "math500-dev__full_conf0.9memq75_tr7t_r64nh vs conf0.9rv25_tr7t_r64nh": {
+   "n_paired": 100,
+   "a_only": 4,
+   "b_only": 6,
+   "p": 0.7539
+  },
+  "mbpp-dev__full_conf0.9memq75_tr7t_r64nh vs conf0.9rv25_tr7t_r64nh": {
+   "n_paired": 100,
+   "a_only": 1,
+   "b_only": 2,
+   "p": 1.0
+  },
+  "POOLED conf0.9memq75_tr7t_r64nh vs conf0.9rv25_tr7t_r64nh": {
+   "n_paired": 400,
+   "a_only": 13,
+   "b_only": 21,
+   "p": 0.2295
+  },
+  "gsm8k-dev__full_conf0.9memq50_tr7t_r64nh vs conf0.9rv50_tr7t_r64nh": {
+   "n_paired": 200,
+   "a_only": 6,
+   "b_only": 8,
+   "p": 0.7905
+  },
+  "math500-dev__full_conf0.9memq50_tr7t_r64nh vs conf0.9rv50_tr7t_r64nh": {
+   "n_paired": 100,
+   "a_only": 3,
+   "b_only": 11,
+   "p": 0.0574
+  },
+  "mbpp-dev__full_conf0.9memq50_tr7t_r64nh vs conf0.9rv50_tr7t_r64nh": {
+   "n_paired": 100,
+   "a_only": 2,
+   "b_only": 1,
+   "p": 1.0
+  },
+  "POOLED conf0.9memq50_tr7t_r64nh vs conf0.9rv50_tr7t_r64nh": {
+   "n_paired": 400,
+   "a_only": 11,
+   "b_only": 20,
+   "p": 0.1496
+  },
+  "gsm8k-dev__full_conf0.9memq75_tr7t_r64nh vs conf0.9_tr7t_r64nh": {
+   "n_paired": 200,
+   "a_only": 10,
+   "b_only": 6,
+   "p": 0.4545
+  },
+  "math500-dev__full_conf0.9memq75_tr7t_r64nh vs conf0.9_tr7t_r64nh": {
+   "n_paired": 100,
+   "a_only": 10,
+   "b_only": 8,
+   "p": 0.8145
+  },
+  "mbpp-dev__full_conf0.9memq75_tr7t_r64nh vs conf0.9_tr7t_r64nh": {
+   "n_paired": 100,
+   "a_only": 0,
+   "b_only": 3,
+   "p": 0.25
+  },
+  "POOLED conf0.9memq75_tr7t_r64nh vs conf0.9_tr7t_r64nh": {
+   "n_paired": 400,
+   "a_only": 20,
+   "b_only": 17,
+   "p": 0.7428
+  },
+  "gsm8k-dev__full_conf0.9memq50_tr7t_r64nh vs conf0.9first0.995_tr7t_r64nh": {
+   "n_paired": 200,
+   "a_only": 9,
+   "b_only": 14,
+   "p": 0.4049
+  },
+  "math500-dev__full_conf0.9memq50_tr7t_r64nh vs conf0.9first0.995_tr7t_r64nh": {
+   "n_paired": 100,
+   "a_only": 5,
+   "b_only": 7,
+   "p": 0.7744
+  },
+  "mbpp-dev__full_conf0.9memq50_tr7t_r64nh vs conf0.9first0.995_tr7t_r64nh": {
+   "n_paired": 100,
+   "a_only": 3,
+   "b_only": 0,
+   "p": 0.25
+  },
+  "POOLED conf0.9memq50_tr7t_r64nh vs conf0.9first0.995_tr7t_r64nh": {
+   "n_paired": 400,
+   "a_only": 17,
+   "b_only": 21,
+   "p": 0.6271
+  },
+  "gsm8k-dev__full_conf0.9_tr9k_r64nh_kv vs conf0.9_tr7t_r64nh": {
+   "n_paired": 200,
+   "a_only": 8,
+   "b_only": 5,
+   "p": 0.5811
+  },
+  "math500-dev__full_conf0.9_tr9k_r64nh_kv vs conf0.9_tr7t_r64nh": {
+   "n_paired": 100,
+   "a_only": 7,
+   "b_only": 5,
+   "p": 0.7744
+  },
+  "mbpp-dev__full_conf0.9_tr9k_r64nh_kv vs conf0.9_tr7t_r64nh": {
+   "n_paired": 100,
+   "a_only": 0,
+   "b_only": 2,
+   "p": 0.5
+  },
+  "POOLED conf0.9_tr9k_r64nh_kv vs conf0.9_tr7t_r64nh": {
+   "n_paired": 400,
+   "a_only": 15,
+   "b_only": 12,
+   "p": 0.7011
+  },
+  "gsm8k-dev__full_conf0.9first0.995_tr9k_r64nh_kv vs conf0.9first0.995_tr7t_r64nh": {
+   "n_paired": 200,
+   "a_only": 3,
+   "b_only": 6,
+   "p": 0.5078
+  },
+  "math500-dev__full_conf0.9first0.995_tr9k_r64nh_kv vs conf0.9first0.995_tr7t_r64nh": {
+   "n_paired": 100,
+   "a_only": 4,
+   "b_only": 5,
+   "p": 1.0
+  },
+  "mbpp-dev__full_conf0.9first0.995_tr9k_r64nh_kv vs conf0.9first0.995_tr7t_r64nh": {
+   "n_paired": 100,
+   "a_only": 1,
+   "b_only": 1,
+   "p": 1.0
+  },
+  "POOLED conf0.9first0.995_tr9k_r64nh_kv vs conf0.9first0.995_tr7t_r64nh": {
+   "n_paired": 400,
+   "a_only": 8,
+   "b_only": 12,
+   "p": 0.5034
+  },
+  "gsm8k-dev__full_conf0.9_tr9e_r64nh_evo vs conf0.9_tr7t_r64nh": {
+   "n_paired": 200,
+   "a_only": 0,
+   "b_only": 0,
+   "p": 1.0
+  },
+  "math500-dev__full_conf0.9_tr9e_r64nh_evo vs conf0.9_tr7t_r64nh": {
+   "n_paired": 100,
+   "a_only": 0,
+   "b_only": 0,
+   "p": 1.0
+  },
+  "mbpp-dev__full_conf0.9_tr9e_r64nh_evo vs conf0.9_tr7t_r64nh": {
+   "n_paired": 100,
+   "a_only": 0,
+   "b_only": 0,
+   "p": 1.0
+  },
+  "POOLED conf0.9_tr9e_r64nh_evo vs conf0.9_tr7t_r64nh": {
+   "n_paired": 400,
+   "a_only": 0,
+   "b_only": 0,
+   "p": 1.0
+  },
+  "gsm8k-dev__full_conf0.9first0.995_tr9e_r64nh_evo vs conf0.9first0.995_tr7t_r64nh": {
+   "n_paired": 200,
+   "a_only": 0,
+   "b_only": 0,
+   "p": 1.0
+  },
+  "math500-dev__full_conf0.9first0.995_tr9e_r64nh_evo vs conf0.9first0.995_tr7t_r64nh": {
+   "n_paired": 100,
+   "a_only": 0,
+   "b_only": 0,
+   "p": 1.0
+  },
+  "mbpp-dev__full_conf0.9first0.995_tr9e_r64nh_evo vs conf0.9first0.995_tr7t_r64nh": {
+   "n_paired": 100,
+   "a_only": 0,
+   "b_only": 0,
+   "p": 1.0
+  },
+  "POOLED conf0.9first0.995_tr9e_r64nh_evo vs conf0.9first0.995_tr7t_r64nh": {
+   "n_paired": 400,
+   "a_only": 0,
+   "b_only": 0,
+   "p": 1.0
+  },
+  "gsm8k-dev__full_conf0.9_nm7r vs conf0.9_tr7t_r64nh": {
+   "n_paired": 200,
+   "a_only": 10,
+   "b_only": 8,
+   "p": 0.8145
+  },
+  "math500-dev__full_conf0.9_nm7r vs conf0.9_tr7t_r64nh": {
+   "n_paired": 100,
+   "a_only": 8,
+   "b_only": 7,
+   "p": 1.0
+  },
+  "mbpp-dev__full_conf0.9_nm7r vs conf0.9_tr7t_r64nh": {
+   "n_paired": 100,
+   "a_only": 1,
+   "b_only": 5,
+   "p": 0.2188
+  },
+  "POOLED conf0.9_nm7r vs conf0.9_tr7t_r64nh": {
+   "n_paired": 400,
+   "a_only": 19,
+   "b_only": 20,
+   "p": 1.0
+  },
+  "gsm8k-dev__full_conf0.9first0.995_nm7r vs conf0.9first0.995_tr7t_r64nh": {
+   "n_paired": 200,
+   "a_only": 12,
+   "b_only": 10,
+   "p": 0.8318
+  },
+  "math500-dev__full_conf0.9first0.995_nm7r vs conf0.9first0.995_tr7t_r64nh": {
+   "n_paired": 100,
+   "a_only": 7,
+   "b_only": 8,
+   "p": 1.0
+  },
+  "mbpp-dev__full_conf0.9first0.995_nm7r vs conf0.9first0.995_tr7t_r64nh": {
+   "n_paired": 100,
+   "a_only": 3,
+   "b_only": 2,
+   "p": 1.0
+  },
+  "POOLED conf0.9first0.995_nm7r vs conf0.9first0.995_tr7t_r64nh": {
+   "n_paired": 400,
+   "a_only": 22,
+   "b_only": 20,
+   "p": 0.8776
+  },
+  "gsm8k-dev__full_conf0.9mem75_nm7r vs conf0.9_nm7r": {
+   "n_paired": 200,
+   "a_only": 8,
+   "b_only": 4,
+   "p": 0.3877
+  },
+  "math500-dev__full_conf0.9mem75_nm7r vs conf0.9_nm7r": {
+   "n_paired": 100,
+   "a_only": 6,
+   "b_only": 7,
+   "p": 1.0
+  },
+  "mbpp-dev__full_conf0.9mem75_nm7r vs conf0.9_nm7r": {
+   "n_paired": 100,
+   "a_only": 2,
+   "b_only": 2,
+   "p": 1.0
+  },
+  "POOLED conf0.9mem75_nm7r vs conf0.9_nm7r": {
+   "n_paired": 400,
+   "a_only": 16,
+   "b_only": 13,
+   "p": 0.7111
+  }
+ },
+ "note": "DEV sets (GSM8K 200, MATH 100, MBPP+ 100). Same grading/cost rules as run020 scores.json; risk head / random veto cost ~0 (2K-param linear on h_1). tiny = run018 tr7t_r64nh; kv = tiny recipe + 0.1 KV loss (tr9k); evo = tiny + zero-init loop-2 KV branch (tr9e, best ckpt = step 0); memqXX = MemAware risk veto at risk quantile XX; rvYY = RandomVeto YY% (control); nm7r = v7 NativeMem (Run 019)."
+}

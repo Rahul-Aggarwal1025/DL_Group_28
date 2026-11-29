@@ -1,0 +1,98 @@
+{
+  "part": "B",
+  "status": "done",
+  "start": "2026-11-04 22:39:15",
+  "end": "2026-11-04 23:03:17",
+  "slurm_job_id": "10601",
+  "slurm_job_name": "r009B",
+  "partition": "rtx",
+  "node": "cn03",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+  "gpu_mem_gb": 23.6,
+  "python": "3.12.9",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "code_fingerprint": "ce340d3c27c6",
+  "code_files": {
+    "early_exit.py": "a26396efff4e",
+    "eval_pipeline.py": "088466fed380",
+    "grade_run.py": "512bcdd83256",
+    "grading.py": "7b88facee7b4",
+    "hpc_utils.py": "467d76bfcb6f",
+    "ouro_utils.py": "c0cb72ece2c0",
+    "prompts.py": "364a6e3fd7b4",
+    "run_registry.py": "d3bbb2c29b17"
+  },
+  "plan": [
+    [
+      "mbpp",
+      "always2",
+      "full"
+    ],
+    [
+      "mbpp",
+      "always4",
+      "full"
+    ],
+    [
+      "mbpp",
+      "conf0.7",
+      "full",
+      {
+        "oracle_kv": true
+      }
+    ],
+    [
+      "mbpp",
+      "conf0.7",
+      "full"
+    ],
+    [
+      "mbpp",
+      "conf0.5",
+      "full",
+      {
+        "oracle_kv": true
+      }
+    ],
+    [
+      "mbpp",
+      "conf0.5",
+      "full"
+    ],
+    [
+      "mbpp",
+      "gate0.5",
+      "full",
+      {
+        "oracle_kv": true
+      }
+    ],
+    [
+      "mbpp",
+      "gate0.5",
+      "full"
+    ]
+  ],
+  "argv": [
+    "06_runs/hpc/run009_ee_sweep.py",
+    "B"
+  ],
+  "summary_keys": [
+    "gsm8k__full_always2",
+    "gsm8k__full_always3",
+    "gsm8k__full_conf0.5",
+    "gsm8k__full_conf0.7",
+    "gsm8k__full_conf0.7_oraclekv",
+    "gsm8k__full_gate0.5",
+    "gsm8k__full_gate0.5_oraclekv",
+    "mbpp__full_always2",
+    "mbpp__full_always4",
+    "mbpp__full_conf0.5",
+    "mbpp__full_conf0.5_oraclekv",
+    "mbpp__full_conf0.7",
+    "mbpp__full_conf0.7_oraclekv",
+    "mbpp__full_gate0.5",
+    "mbpp__full_gate0.5_oraclekv"
+  ]
+}

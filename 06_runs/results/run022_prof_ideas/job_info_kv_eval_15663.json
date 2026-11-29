@@ -1,0 +1,66 @@
+{
+  "part": "kv_eval",
+  "status": "done",
+  "start": "2026-11-22 20:41:54",
+  "end": "2026-11-22 21:17:07",
+  "slurm_job_id": "15663",
+  "slurm_job_name": "r022_kv_eval",
+  "partition": "rtx",
+  "node": "cn03",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+  "gpu_mem_gb": 23.6,
+  "python": "3.12.9",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "code_fingerprint": "2899bc50c15d",
+  "code_files": {
+    "early_exit.py": "78b08f4b9f9a",
+    "eval_pipeline.py": "458a73529491",
+    "grade_run.py": "512bcdd83256",
+    "grading.py": "7b88facee7b4",
+    "hpc_utils.py": "467d76bfcb6f",
+    "kv_translator.py": "51cc19132cac",
+    "native_mem.py": "021d8d11b4bd",
+    "ouro_utils.py": "c0cb72ece2c0",
+    "prof_ideas.py": "c84978f57921",
+    "prompts.py": "2b11c0bade4a",
+    "run_registry.py": "d3bbb2c29b17"
+  },
+  "plan": [
+    [
+      "gsm8k-dev",
+      "conf0.9first0.995",
+      "tr9k_r64nh_kv"
+    ],
+    [
+      "math500-dev",
+      "conf0.9first0.995",
+      "tr9k_r64nh_kv"
+    ],
+    [
+      "mbpp-dev",
+      "conf0.9first0.995",
+      "tr9k_r64nh_kv"
+    ],
+    [
+      "gsm8k-dev",
+      "conf0.9",
+      "tr9k_r64nh_kv"
+    ],
+    [
+      "math500-dev",
+      "conf0.9",
+      "tr9k_r64nh_kv"
+    ],
+    [
+      "mbpp-dev",
+      "conf0.9",
+      "tr9k_r64nh_kv"
+    ]
+  ],
+  "argv": [
+    "06_runs/hpc/run022_prof_ideas.py",
+    "kv_eval"
+  ],
+  "translator": "tr9k_r64nh_kv"
+}

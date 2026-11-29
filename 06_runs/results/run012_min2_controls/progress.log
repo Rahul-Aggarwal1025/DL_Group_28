@@ -1,0 +1,23 @@
+===== run012_min2_controls start 2026-11-12 15:28:31 | plan [('math500', 'conf0.9min2', 'full'), ('mbpp', 'conf0.9min2', 'full')] | limit None
+[2026-11-12 15:28:31] EE math500 [full_conf0.9min2]: 100 items, 0 done, 100 to run
+  [2026-11-12 15:29:20] EE math500 [full_conf0.9min2] 16/100 | batch 16 49s | avg exit 2.46 | batch loops 3.03 | ETA 4 min
+  [2026-11-12 15:30:11] EE math500 [full_conf0.9min2] 32/100 | batch 16 51s | avg exit 2.31 | batch loops 3.19 | ETA 4 min
+  [2026-11-12 15:31:04] EE math500 [full_conf0.9min2] 48/100 | batch 16 52s | avg exit 2.45 | batch loops 3.29 | ETA 3 min
+  [2026-11-12 15:32:04] EE math500 [full_conf0.9min2] 64/100 | batch 16 60s | avg exit 2.32 | batch loops 3.70 | ETA 2 min
+  [2026-11-12 15:33:00] EE math500 [full_conf0.9min2] 80/100 | batch 16 56s | avg exit 2.34 | batch loops 3.31 | ETA 1 min
+  [2026-11-12 15:34:17] EE math500 [full_conf0.9min2] 96/100 | batch 16 77s | avg exit 2.47 | batch loops 3.86 | ETA 0 min
+  [2026-11-12 15:34:52] EE math500 [full_conf0.9min2] 100/100 | batch 4 35s | avg exit 2.54 | batch loops 3.29 | ETA 0 min
+== done math500 [full_conf0.9min2]: {"n": 100, "gen_tokens": 32853, "avg_exit_per_token": 2.356, "avg_batch_loops": 3.394, "hit_max": 29, "avg_gen_len": 328.5, "minutes": 6.3, "acc_live": 0.57}
+[2026-11-12 15:34:52] EE mbpp [full_conf0.9min2]: 150 items, 0 done, 150 to run
+  [2026-11-12 15:35:10] EE mbpp [full_conf0.9min2] 16/150 | batch 16 18s | avg exit 2.72 | batch loops 3.37 | ETA 2 min
+  [2026-11-12 15:35:28] EE mbpp [full_conf0.9min2] 32/150 | batch 16 18s | avg exit 2.74 | batch loops 3.44 | ETA 2 min
+  [2026-11-12 15:35:47] EE mbpp [full_conf0.9min2] 48/150 | batch 16 19s | avg exit 2.82 | batch loops 3.51 | ETA 2 min
+  [2026-11-12 15:36:03] EE mbpp [full_conf0.9min2] 64/150 | batch 16 16s | avg exit 2.74 | batch loops 3.05 | ETA 2 min
+  [2026-11-12 15:36:22] EE mbpp [full_conf0.9min2] 80/150 | batch 16 19s | avg exit 2.64 | batch loops 3.49 | ETA 1 min
+  [2026-11-12 15:36:41] EE mbpp [full_conf0.9min2] 96/150 | batch 16 19s | avg exit 2.71 | batch loops 3.40 | ETA 1 min
+  [2026-11-12 15:37:01] EE mbpp [full_conf0.9min2] 112/150 | batch 16 20s | avg exit 2.65 | batch loops 3.55 | ETA 1 min
+  [2026-11-12 15:37:21] EE mbpp [full_conf0.9min2] 128/150 | batch 16 20s | avg exit 2.65 | batch loops 3.58 | ETA 0 min
+  [2026-11-12 15:37:43] EE mbpp [full_conf0.9min2] 144/150 | batch 16 22s | avg exit 2.65 | batch loops 3.62 | ETA 0 min
+  [2026-11-12 15:37:57] EE mbpp [full_conf0.9min2] 150/150 | batch 6 13s | avg exit 2.46 | batch loops 3.27 | ETA 0 min
+== done mbpp [full_conf0.9min2]: {"n": 150, "gen_tokens": 19405, "avg_exit_per_token": 2.581, "avg_batch_loops": 3.439, "hit_max": 29, "avg_gen_len": 129.4, "minutes": 3.1}
+===== run012_min2_controls finished 2026-11-12 15:37:57

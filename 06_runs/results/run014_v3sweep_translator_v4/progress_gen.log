@@ -1,0 +1,6 @@
+train-data generation: 800 prompts, 0 done, 800 to run
+  gen 160/800 | 6.5 min | ETA 26 min
+  gen 320/800 | 13.6 min | ETA 20 min
+  gen 480/800 | 20.8 min | ETA 14 min
+  gen 640/800 | 28.4 min | ETA 7 min
+  gen 800/800 | 37.3 min | ETA 0 min

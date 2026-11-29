@@ -1,0 +1,49 @@
+===== smoke_eval start 2026-11-22 18:26:14 | plan [('gsm8k-dev', 'conf0.9memq75', 'full', {'translator': KVTranslator(tr7t_r64nh, rank=64, pairs=6)}), ('math500-dev', 'conf0.9memq75', 'full', {'translator': KVTranslator(tr7t_r64nh, rank=64, pairs=6)}), ('mbpp-dev', 'conf0.9memq75', 'full', {'translator': KVTranslator(tr7t_r64nh, rank=64, pairs=6)}), ('gsm8k-dev', 'conf0.9memq50', 'full', {'translator': KVTranslator(tr7t_r64nh, rank=64, pairs=6)}), ('math500-dev', 'conf0.9memq50', 'full', {'translator': KVTranslator(tr7t_r64nh, rank=64, pairs=6)}), ('mbpp-dev', 'conf0.9memq50', 'full', {'translator': KVTranslator(tr7t_r64nh, rank=64, pairs=6)}), ('gsm8k-dev', 'conf0.9rv25', 'full', {'translator': KVTranslator(tr7t_r64nh, rank=64, pairs=6)}), ('math500-dev', 'conf0.9rv25', 'full', {'translator': KVTranslator(tr7t_r64nh, rank=64, pairs=6)}), ('mbpp-dev', 'conf0.9rv25', 'full', {'translator': KVTranslator(tr7t_r64nh, rank=64, pairs=6)}), ('gsm8k-dev', 'conf0.9rv50', 'full', {'translator': KVTranslator(tr7t_r64nh, rank=64, pairs=6)}), ('math500-dev', 'conf0.9rv50', 'full', {'translator': KVTranslator(tr7t_r64nh, rank=64, pairs=6)}), ('mbpp-dev', 'conf0.9rv50', 'full', {'translator': KVTranslator(tr7t_r64nh, rank=64, pairs=6)})] | limit 2
+[2026-11-22 18:26:14] EE gsm8k-dev [full_conf0.9memq75_tr7t_r64nh]: 2 items, 0 done, 2 to run
+  [2026-11-22 18:26:27] EE gsm8k-dev [full_conf0.9memq75_tr7t_r64nh] 2/2 | batch 2 13s | avg exit 2.10 | batch loops 2.31 | ETA 0 min
+== done gsm8k-dev [full_conf0.9memq75_tr7t_r64nh]: {"n": 2, "gen_tokens": 325, "avg_exit_per_token": 2.092, "avg_batch_loops": 2.305, "hit_max": 0, "avg_gen_len": 162.5, "minutes": 0.2, "acc_live": 0.5}
+[2026-11-22 18:26:27] EE math500-dev [full_conf0.9memq75_tr7t_r64nh]: 2 items, 0 done, 2 to run
+  [2026-11-22 18:26:36] EE math500-dev [full_conf0.9memq75_tr7t_r64nh] 2/2 | batch 2 8s | avg exit 2.08 | batch loops 2.28 | ETA 0 min
+== done math500-dev [full_conf0.9memq75_tr7t_r64nh]: {"n": 2, "gen_tokens": 218, "avg_exit_per_token": 2.037, "avg_batch_loops": 2.275, "hit_max": 0, "avg_gen_len": 109.0, "minutes": 0.1, "acc_live": 1.0}
+[2026-11-22 18:26:36] EE mbpp-dev [full_conf0.9memq75_tr7t_r64nh]: 2 items, 0 done, 2 to run
+  [2026-11-22 18:26:47] EE mbpp-dev [full_conf0.9memq75_tr7t_r64nh] 2/2 | batch 2 12s | avg exit 2.20 | batch loops 2.34 | ETA 0 min
+== done mbpp-dev [full_conf0.9memq75_tr7t_r64nh]: {"n": 2, "gen_tokens": 269, "avg_exit_per_token": 2.119, "avg_batch_loops": 2.338, "hit_max": 0, "avg_gen_len": 134.5, "minutes": 0.2}
+[2026-11-22 18:26:47] EE gsm8k-dev [full_conf0.9memq50_tr7t_r64nh]: 2 items, 0 done, 2 to run
+  [2026-11-22 18:27:02] EE gsm8k-dev [full_conf0.9memq50_tr7t_r64nh] 2/2 | batch 2 14s | avg exit 2.26 | batch loops 2.55 | ETA 0 min
+== done gsm8k-dev [full_conf0.9memq50_tr7t_r64nh]: {"n": 2, "gen_tokens": 363, "avg_exit_per_token": 2.256, "avg_batch_loops": 2.548, "hit_max": 0, "avg_gen_len": 181.5, "minutes": 0.2, "acc_live": 1.0}
+[2026-11-22 18:27:02] EE math500-dev [full_conf0.9memq50_tr7t_r64nh]: 2 items, 0 done, 2 to run
+  [2026-11-22 18:27:10] EE math500-dev [full_conf0.9memq50_tr7t_r64nh] 2/2 | batch 2 8s | avg exit 2.10 | batch loops 2.30 | ETA 0 min
+== done math500-dev [full_conf0.9memq50_tr7t_r64nh]: {"n": 2, "gen_tokens": 204, "avg_exit_per_token": 2.103, "avg_batch_loops": 2.301, "hit_max": 0, "avg_gen_len": 102.0, "minutes": 0.1, "acc_live": 1.0}
+[2026-11-22 18:27:10] EE mbpp-dev [full_conf0.9memq50_tr7t_r64nh]: 2 items, 0 done, 2 to run
+  [2026-11-22 18:27:21] EE mbpp-dev [full_conf0.9memq50_tr7t_r64nh] 2/2 | batch 2 11s | avg exit 2.25 | batch loops 2.34 | ETA 0 min
+== done mbpp-dev [full_conf0.9memq50_tr7t_r64nh]: {"n": 2, "gen_tokens": 257, "avg_exit_per_token": 2.132, "avg_batch_loops": 2.344, "hit_max": 0, "avg_gen_len": 128.5, "minutes": 0.2}
+[2026-11-22 18:27:21] EE gsm8k-dev [full_conf0.9rv25_tr7t_r64nh]: 2 items, 0 done, 2 to run
+  [2026-11-22 18:27:35] EE gsm8k-dev [full_conf0.9rv25_tr7t_r64nh] 2/2 | batch 2 14s | avg exit 2.19 | batch loops 2.46 | ETA 0 min
+== done gsm8k-dev [full_conf0.9rv25_tr7t_r64nh]: {"n": 2, "gen_tokens": 352, "avg_exit_per_token": 2.188, "avg_batch_loops": 2.461, "hit_max": 0, "avg_gen_len": 176.0, "minutes": 0.2, "acc_live": 1.0}
+[2026-11-22 18:27:35] EE math500-dev [full_conf0.9rv25_tr7t_r64nh]: 2 items, 0 done, 2 to run
+  [2026-11-22 18:27:42] EE math500-dev [full_conf0.9rv25_tr7t_r64nh] 2/2 | batch 2 7s | avg exit 2.11 | batch loops 2.32 | ETA 0 min
+== done math500-dev [full_conf0.9rv25_tr7t_r64nh]: {"n": 2, "gen_tokens": 173, "avg_exit_per_token": 2.046, "avg_batch_loops": 2.318, "hit_max": 0, "avg_gen_len": 86.5, "minutes": 0.1, "acc_live": 1.0}
+[2026-11-22 18:27:42] EE mbpp-dev [full_conf0.9rv25_tr7t_r64nh]: 2 items, 0 done, 2 to run
+  [2026-11-22 18:27:51] EE mbpp-dev [full_conf0.9rv25_tr7t_r64nh] 2/2 | batch 2 9s | avg exit 2.18 | batch loops 2.36 | ETA 0 min
+== done mbpp-dev [full_conf0.9rv25_tr7t_r64nh]: {"n": 2, "gen_tokens": 207, "avg_exit_per_token": 2.092, "avg_batch_loops": 2.36, "hit_max": 0, "avg_gen_len": 103.5, "minutes": 0.1}
+[2026-11-22 18:27:51] EE gsm8k-dev [full_conf0.9rv50_tr7t_r64nh]: 2 items, 0 done, 2 to run
+  [2026-11-22 18:28:04] EE gsm8k-dev [full_conf0.9rv50_tr7t_r64nh] 2/2 | batch 2 13s | avg exit 2.33 | batch loops 2.62 | ETA 0 min
+== done gsm8k-dev [full_conf0.9rv50_tr7t_r64nh]: {"n": 2, "gen_tokens": 339, "avg_exit_per_token": 2.328, "avg_batch_loops": 2.617, "hit_max": 0, "avg_gen_len": 169.5, "minutes": 0.2, "acc_live": 1.0}
+[2026-11-22 18:28:04] EE math500-dev [full_conf0.9rv50_tr7t_r64nh]: 2 items, 0 done, 2 to run
+  [2026-11-22 18:28:13] EE math500-dev [full_conf0.9rv50_tr7t_r64nh] 2/2 | batch 2 9s | avg exit 2.08 | batch loops 2.38 | ETA 0 min
+== done math500-dev [full_conf0.9rv50_tr7t_r64nh]: {"n": 2, "gen_tokens": 204, "avg_exit_per_token": 2.093, "avg_batch_loops": 2.382, "hit_max": 0, "avg_gen_len": 102.0, "minutes": 0.1, "acc_live": 1.0}
+[2026-11-22 18:28:13] EE mbpp-dev [full_conf0.9rv50_tr7t_r64nh]: 2 items, 0 done, 2 to run
+  [2026-11-22 18:28:21] EE mbpp-dev [full_conf0.9rv50_tr7t_r64nh] 2/2 | batch 2 9s | avg exit 2.33 | batch loops 2.50 | ETA 0 min
+== done mbpp-dev [full_conf0.9rv50_tr7t_r64nh]: {"n": 2, "gen_tokens": 207, "avg_exit_per_token": 2.242, "avg_batch_loops": 2.504, "hit_max": 0, "avg_gen_len": 103.5, "minutes": 0.1}
+===== smoke_eval finished 2026-11-22 18:28:21
+===== smoke_eval start 2026-11-22 18:30:02 | plan [('gsm8k-dev', 'conf0.9first0.995', 'full', {'translator': EvoKVTranslator(tr9e_r64nh_evo, rank=64, use_h=False, evo pairs=3)}), ('math500-dev', 'conf0.9first0.995', 'full', {'translator': EvoKVTranslator(tr9e_r64nh_evo, rank=64, use_h=False, evo pairs=3)}), ('mbpp-dev', 'conf0.9first0.995', 'full', {'translator': EvoKVTranslator(tr9e_r64nh_evo, rank=64, use_h=False, evo pairs=3)})] | limit 2
+[2026-11-22 18:30:02] EE gsm8k-dev [full_conf0.9first0.995_tr9e_r64nh_evo]: 2 items, 0 done, 2 to run
+  [2026-11-22 18:30:16] EE gsm8k-dev [full_conf0.9first0.995_tr9e_r64nh_evo] 2/2 | batch 2 14s | avg exit 2.30 | batch loops 2.71 | ETA 0 min
+== done gsm8k-dev [full_conf0.9first0.995_tr9e_r64nh_evo]: {"n": 2, "gen_tokens": 345, "avg_exit_per_token": 2.305, "avg_batch_loops": 2.707, "hit_max": 0, "avg_gen_len": 172.5, "minutes": 0.2, "acc_live": 1.0}
+[2026-11-22 18:30:16] EE math500-dev [full_conf0.9first0.995_tr9e_r64nh_evo]: 2 items, 0 done, 2 to run
+  [2026-11-22 18:30:24] EE math500-dev [full_conf0.9first0.995_tr9e_r64nh_evo] 2/2 | batch 2 8s | avg exit 2.03 | batch loops 2.36 | ETA 0 min
+== done math500-dev [full_conf0.9first0.995_tr9e_r64nh_evo]: {"n": 2, "gen_tokens": 196, "avg_exit_per_token": 2.005, "avg_batch_loops": 2.364, "hit_max": 0, "avg_gen_len": 98.0, "minutes": 0.1, "acc_live": 1.0}
+[2026-11-22 18:30:24] EE mbpp-dev [full_conf0.9first0.995_tr9e_r64nh_evo]: 2 items, 0 done, 2 to run
+  [2026-11-22 18:30:38] EE mbpp-dev [full_conf0.9first0.995_tr9e_r64nh_evo] 2/2 | batch 2 14s | avg exit 2.36 | batch loops 2.32 | ETA 0 min
+== done mbpp-dev [full_conf0.9first0.995_tr9e_r64nh_evo]: {"n": 2, "gen_tokens": 302, "avg_exit_per_token": 2.235, "avg_batch_loops": 2.316, "hit_max": 0, "avg_gen_len": 151.0, "minutes": 0.2}
+===== smoke_eval finished 2026-11-22 18:30:38

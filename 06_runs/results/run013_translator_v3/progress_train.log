@@ -1,0 +1,63 @@
+e2e translator tr3_r256e (init tr2_r256w) | 378.1M params | train seqs 2467 val 129 | 617 steps/epoch x 2 = 1234 steps | rules ['conf0.9', 'conf0.9', 'conf0.9', 'conf0.7'] | lr 0.0001
+  val, copy-forward memory (rule conf0.9): {'kl_deep': 0.2269, 'agree_deep': 0.8135, 'agree_all': 0.9397, 'avg_loops': 1.818}
+  val step 0 (init = tr2_r256w): {'kl_deep': 0.0759, 'agree_deep': 0.9, 'agree_all': 0.9667, 'avg_loops': 1.788}
+  step 1/1234 ep 1 | conf0.9 | kl 0.0551 | agree deep 0.940 all 0.977 | loops 1.99 | 0.1 min | ETA 86 min
+  step 25/1234 ep 1 | conf0.9 | kl 0.0586 | agree deep 0.911 all 0.971 | loops 1.77 | 1.4 min | ETA 66 min
+  step 50/1234 ep 1 | conf0.9 | kl 0.1027 | agree deep 0.877 all 0.958 | loops 1.76 | 2.7 min | ETA 65 min
+  step 75/1234 ep 1 | conf0.9 | kl 0.0355 | agree deep 0.946 all 0.970 | loops 2.48 | 4.0 min | ETA 63 min
+  step 100/1234 ep 1 | conf0.9 | kl 0.0943 | agree deep 0.931 all 0.975 | loops 1.77 | 5.4 min | ETA 61 min
+  step 125/1234 ep 1 | conf0.9 | kl 0.0886 | agree deep 0.907 all 0.976 | loops 1.64 | 6.8 min | ETA 60 min
+  step 150/1234 ep 1 | conf0.9 | kl 0.1060 | agree deep 0.891 all 0.974 | loops 1.59 | 8.1 min | ETA 59 min
+  val step 150: {'kl_deep': 0.0839, 'agree_deep': 0.8948, 'agree_all': 0.9651, 'avg_loops': 1.805}
+  step 175/1234 ep 1 | conf0.7 | kl 0.1570 | agree deep 0.830 all 0.955 | loops 1.45 | 9.7 min | ETA 59 min
+  step 200/1234 ep 1 | conf0.9 | kl 0.1552 | agree deep 0.916 all 0.974 | loops 1.70 | 11.1 min | ETA 57 min
+  step 225/1234 ep 1 | conf0.7 | kl 0.0869 | agree deep 0.908 all 0.975 | loops 1.38 | 12.4 min | ETA 56 min
+  step 250/1234 ep 1 | conf0.9 | kl 0.0522 | agree deep 0.838 all 0.946 | loops 1.89 | 13.8 min | ETA 54 min
+  step 275/1234 ep 1 | conf0.7 | kl 0.0827 | agree deep 0.937 all 0.964 | loops 1.58 | 15.2 min | ETA 53 min
+  step 300/1234 ep 1 | conf0.9 | kl 0.0603 | agree deep 0.906 all 0.978 | loops 1.62 | 16.6 min | ETA 52 min
+  val step 300: {'kl_deep': 0.0715, 'agree_deep': 0.9084, 'agree_all': 0.9693, 'avg_loops': 1.798}
+  step 325/1234 ep 1 | conf0.7 | kl 0.1760 | agree deep 0.844 all 0.956 | loops 1.35 | 18.2 min | ETA 51 min
+  step 350/1234 ep 1 | conf0.9 | kl 0.0345 | agree deep 0.907 all 0.969 | loops 1.85 | 19.5 min | ETA 49 min
+  step 375/1234 ep 1 | conf0.7 | kl 0.0826 | agree deep 0.912 all 0.970 | loops 1.34 | 20.9 min | ETA 48 min
+  step 400/1234 ep 1 | conf0.9 | kl 0.0703 | agree deep 0.901 all 0.974 | loops 1.64 | 22.3 min | ETA 46 min
+  step 425/1234 ep 1 | conf0.9 | kl 0.0996 | agree deep 0.876 all 0.961 | loops 1.84 | 23.6 min | ETA 45 min
+  step 450/1234 ep 1 | conf0.9 | kl 0.0481 | agree deep 0.904 all 0.968 | loops 1.87 | 25.0 min | ETA 44 min
+  val step 450: {'kl_deep': 0.0665, 'agree_deep': 0.9096, 'agree_all': 0.9697, 'avg_loops': 1.792}
+  step 475/1234 ep 1 | conf0.9 | kl 0.0641 | agree deep 0.906 all 0.975 | loops 1.64 | 26.6 min | ETA 43 min
+  step 500/1234 ep 1 | conf0.9 | kl 0.0135 | agree deep 0.919 all 0.965 | loops 2.24 | 28.0 min | ETA 41 min
+  step 525/1234 ep 1 | conf0.9 | kl 0.0318 | agree deep 0.918 all 0.968 | loops 2.07 | 29.4 min | ETA 40 min
+  step 550/1234 ep 1 | conf0.7 | kl 0.0688 | agree deep 0.842 all 0.949 | loops 1.71 | 30.7 min | ETA 38 min
+  step 575/1234 ep 1 | conf0.9 | kl 0.0663 | agree deep 0.896 all 0.962 | loops 1.85 | 32.1 min | ETA 37 min
+  step 600/1234 ep 1 | conf0.7 | kl 0.0872 | agree deep 0.866 all 0.972 | loops 1.34 | 33.5 min | ETA 35 min
+  val step 600: {'kl_deep': 0.0624, 'agree_deep': 0.9129, 'agree_all': 0.9707, 'avg_loops': 1.789}
+  step 625/1234 ep 2 | conf0.9 | kl 0.0301 | agree deep 0.972 all 0.988 | loops 1.64 | 35.1 min | ETA 34 min
+  step 650/1234 ep 2 | conf0.7 | kl 0.0707 | agree deep 0.877 all 0.959 | loops 1.39 | 36.5 min | ETA 33 min
+  step 675/1234 ep 2 | conf0.7 | kl 0.1469 | agree deep 0.898 all 0.971 | loops 1.34 | 37.9 min | ETA 31 min
+  step 700/1234 ep 2 | conf0.9 | kl 0.0251 | agree deep 0.926 all 0.969 | loops 2.04 | 39.3 min | ETA 30 min
+  step 725/1234 ep 2 | conf0.9 | kl 0.0392 | agree deep 0.941 all 0.981 | loops 1.65 | 40.7 min | ETA 29 min
+  step 750/1234 ep 2 | conf0.7 | kl 0.0604 | agree deep 0.861 all 0.963 | loops 1.42 | 42.0 min | ETA 27 min
+  val step 750: {'kl_deep': 0.0594, 'agree_deep': 0.916, 'agree_all': 0.9717, 'avg_loops': 1.781}
+  step 775/1234 ep 2 | conf0.9 | kl 0.0308 | agree deep 0.961 all 0.988 | loops 1.72 | 43.6 min | ETA 26 min
+  step 800/1234 ep 2 | conf0.7 | kl 0.0968 | agree deep 0.877 all 0.967 | loops 1.33 | 45.0 min | ETA 24 min
+  step 825/1234 ep 2 | conf0.7 | kl 0.0747 | agree deep 0.902 all 0.964 | loops 1.51 | 46.4 min | ETA 23 min
+  step 850/1234 ep 2 | conf0.7 | kl 0.1018 | agree deep 0.875 all 0.952 | loops 1.52 | 47.7 min | ETA 22 min
+  step 875/1234 ep 2 | conf0.9 | kl 0.0474 | agree deep 0.960 all 0.987 | loops 1.51 | 49.1 min | ETA 20 min
+  step 900/1234 ep 2 | conf0.9 | kl 0.0389 | agree deep 0.902 all 0.964 | loops 1.87 | 50.4 min | ETA 19 min
+  val step 900: {'kl_deep': 0.0576, 'agree_deep': 0.9205, 'agree_all': 0.9731, 'avg_loops': 1.781}
+  step 925/1234 ep 2 | conf0.9 | kl 0.0459 | agree deep 0.889 all 0.967 | loops 1.71 | 52.0 min | ETA 17 min
+  step 950/1234 ep 2 | conf0.7 | kl 0.0401 | agree deep 0.950 all 0.984 | loops 1.53 | 53.4 min | ETA 16 min
+  step 975/1234 ep 2 | conf0.9 | kl 0.0420 | agree deep 0.938 all 0.975 | loops 1.95 | 54.8 min | ETA 15 min
+  step 1000/1234 ep 2 | conf0.9 | kl 0.0310 | agree deep 0.948 all 0.983 | loops 1.90 | 56.1 min | ETA 13 min
+  step 1025/1234 ep 2 | conf0.9 | kl 0.0453 | agree deep 0.969 all 0.991 | loops 1.80 | 57.5 min | ETA 12 min
+  step 1050/1234 ep 2 | conf0.9 | kl 0.0296 | agree deep 0.930 all 0.980 | loops 1.70 | 58.9 min | ETA 10 min
+  val step 1050: {'kl_deep': 0.0569, 'agree_deep': 0.9181, 'agree_all': 0.9724, 'avg_loops': 1.78}
+  step 1075/1234 ep 2 | conf0.9 | kl 0.0417 | agree deep 0.962 all 0.985 | loops 1.79 | 60.5 min | ETA 9 min
+  step 1100/1234 ep 2 | conf0.9 | kl 0.0403 | agree deep 0.946 all 0.978 | loops 1.86 | 61.9 min | ETA 8 min
+  step 1125/1234 ep 2 | conf0.9 | kl 0.0527 | agree deep 0.937 all 0.980 | loops 1.65 | 63.3 min | ETA 6 min
+  step 1150/1234 ep 2 | conf0.9 | kl 0.0498 | agree deep 0.915 all 0.970 | loops 1.81 | 64.6 min | ETA 5 min
+  step 1175/1234 ep 2 | conf0.9 | kl 0.0339 | agree deep 0.906 all 0.972 | loops 1.78 | 66.0 min | ETA 3 min
+  step 1200/1234 ep 2 | conf0.7 | kl 0.0666 | agree deep 0.924 all 0.978 | loops 1.43 | 67.4 min | ETA 2 min
+  val step 1200: {'kl_deep': 0.057, 'agree_deep': 0.9191, 'agree_all': 0.9727, 'avg_loops': 1.781}
+  step 1225/1234 ep 2 | conf0.7 | kl 0.0846 | agree deep 0.913 all 0.977 | loops 1.36 | 69.0 min | ETA 1 min
+  val final (step 1234): {'kl_deep': 0.0568, 'agree_deep': 0.9199, 'agree_all': 0.9729, 'avg_loops': 1.781} | copy-forward: {'kl_deep': 0.2269, 'agree_deep': 0.8135, 'agree_all': 0.9397, 'avg_loops': 1.818} | skipped batches 0
+saved ~/dl_project/09_checkpoints/run013_translator_v3/translator_v3_r256e.pt

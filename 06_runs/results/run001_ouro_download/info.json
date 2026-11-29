@@ -1,0 +1,14 @@
+{
+  "python": "3.12.3",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.6",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "load_s": 8.1,
+  "vram_after_load_GB": 2.87,
+  "config_loops": 4,
+  "gen_s": 13.9,
+  "new_tokens": 59,
+  "tokens_per_s": 4.2,
+  "peak_vram_GB": 2.96,
+  "sample_output": " The cost of 7 pens is 7 \u00d7 12 = 84 rupees. Ravi pays 100 rupees, so the change is 100 \u2212 84 = 16 rupees. The answer is (A)."
+}

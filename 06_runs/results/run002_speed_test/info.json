@@ -1,0 +1,59 @@
+{
+  "batch": {
+    "1": {
+      "seconds": 13.6,
+      "new_tokens": 72,
+      "tokens_per_s": 5.3,
+      "peak_vram_GB": 3.0
+    },
+    "4": {
+      "seconds": 32.9,
+      "new_tokens": 319,
+      "tokens_per_s": 9.7,
+      "peak_vram_GB": 3.56
+    },
+    "8": {
+      "seconds": 34.0,
+      "new_tokens": 823,
+      "tokens_per_s": 24.2,
+      "peak_vram_GB": 4.46
+    },
+    "16": {
+      "seconds": 57.3,
+      "new_tokens": 1734,
+      "tokens_per_s": 30.3,
+      "peak_vram_GB": 6.09
+    }
+  },
+  "loops": {
+    "1": {
+      "seconds": 9.4,
+      "new_tokens": 976,
+      "tokens_per_s": 103.9,
+      "peak_vram_GB": 3.29,
+      "sample_q0": " 1. **Total eggs per day**: 16.\n2. **Number of eggs eaten for breakfast**: 3.\n3. **Number of eggs sold for the day**: 16 - 3 = 13.\n4. **Number of days in a week**: 7.\n5. **Total number of days in a year**: 52.\n6. **Total number of days in a year with 13 eggs per day**: 52 \u00d7 13 = 684.\n7. **Total numb"
+    },
+    "2": {
+      "seconds": 18.0,
+      "new_tokens": 800,
+      "tokens_per_s": 44.4,
+      "peak_vram_GB": 3.68,
+      "sample_q0": " First, calculate the total number of eggs laid per day: 16 eggs. Next, subtract the eggs eaten for breakfast: 16 - 3 = 13 eggs. Then, subtract the eggs used for muffins: 13 - 4 = 9 eggs. Finally, multiply the remaining eggs by the price per egg: 9 * 2 = 18. The answer is 18."
+    },
+    "3": {
+      "seconds": 26.4,
+      "new_tokens": 814,
+      "tokens_per_s": 30.8,
+      "peak_vram_GB": 4.07,
+      "sample_q0": " Janet's ducks lay 16 eggs per day. She eats 3 for breakfast and bakes 4 for her friends, so the total number of eggs used is 3 + 4 = 7. The remaining eggs are 16 - 7 = 9. She sells these 9 eggs at $2 per egg, so her daily earnings are 9 \u00d7 $2 = $18. The answer is (B)."
+    },
+    "4": {
+      "seconds": 36.6,
+      "new_tokens": 823,
+      "tokens_per_s": 22.5,
+      "peak_vram_GB": 4.47,
+      "sample_q0": " Janet's ducks lay 16 eggs per day. She eats 3 for breakfast and bakes 4 for her friends, so the number of eggs sold is 16 - 3 - 4 = 9. At $2 per egg, her daily earnings are 9 * 2 = 18. The answer is (C)."
+    }
+  },
+  "batched_matches_single": false
+}

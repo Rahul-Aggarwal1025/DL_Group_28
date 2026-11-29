@@ -1,0 +1,89 @@
+{
+  "gsm8k-dev__full_conf0.9_nm7s": {
+    "n": 2,
+    "gen_tokens": 253,
+    "avg_exit_per_token": 2.063,
+    "avg_batch_loops": 2.605,
+    "hit_max": 0,
+    "avg_gen_len": 126.5,
+    "minutes": 0.1,
+    "acc_live": 0.5
+  },
+  "gsm8k-dev__full_conf0.9first0.995_nm7s": {
+    "n": 2,
+    "gen_tokens": 255,
+    "avg_exit_per_token": 2.337,
+    "avg_batch_loops": 2.828,
+    "hit_max": 0,
+    "avg_gen_len": 127.5,
+    "minutes": 0.1,
+    "acc_live": 0.5
+  },
+  "gsm8k-dev__full_conf0.9mems_nm7s": {
+    "n": 2,
+    "gen_tokens": 201,
+    "avg_exit_per_token": 2.279,
+    "avg_batch_loops": 2.616,
+    "hit_max": 0,
+    "avg_gen_len": 100.5,
+    "minutes": 0.1,
+    "acc_live": 1.0
+  },
+  "math500-dev__full_conf0.9_nm7s": {
+    "n": 2,
+    "gen_tokens": 254,
+    "avg_exit_per_token": 1.709,
+    "avg_batch_loops": 1.975,
+    "hit_max": 0,
+    "avg_gen_len": 127.0,
+    "minutes": 0.1,
+    "acc_live": 1.0
+  },
+  "math500-dev__full_conf0.9first0.995_nm7s": {
+    "n": 2,
+    "gen_tokens": 306,
+    "avg_exit_per_token": 1.732,
+    "avg_batch_loops": 1.824,
+    "hit_max": 0,
+    "avg_gen_len": 153.0,
+    "minutes": 0.2,
+    "acc_live": 1.0
+  },
+  "math500-dev__full_conf0.9mems_nm7s": {
+    "n": 2,
+    "gen_tokens": 269,
+    "avg_exit_per_token": 2.16,
+    "avg_batch_loops": 2.765,
+    "hit_max": 0,
+    "avg_gen_len": 134.5,
+    "minutes": 0.2,
+    "acc_live": 1.0
+  },
+  "mbpp-dev__full_conf0.9_nm7s": {
+    "n": 2,
+    "gen_tokens": 424,
+    "avg_exit_per_token": 1.7,
+    "avg_batch_loops": 1.976,
+    "hit_max": 1,
+    "avg_gen_len": 212.0,
+    "minutes": 0.2
+  },
+  "mbpp-dev__full_conf0.9first0.995_nm7s": {
+    "n": 2,
+    "gen_tokens": 275,
+    "avg_exit_per_token": 2.298,
+    "avg_batch_loops": 2.382,
+    "hit_max": 0,
+    "avg_gen_len": 137.5,
+    "minutes": 0.2
+  },
+  "mbpp-dev__full_conf0.9mems_nm7s": {
+    "n": 2,
+    "gen_tokens": 471,
+    "avg_exit_per_token": 1.824,
+    "avg_batch_loops": 2.267,
+    "hit_max": 1,
+    "avg_gen_len": 235.5,
+    "minutes": 0.3
+  }
+}

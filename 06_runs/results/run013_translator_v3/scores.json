@@ -1,0 +1,89 @@
+{
+ "scores": {
+  "gsm8k__full_always4_cd0.3": {
+   "n": 300,
+   "acc": 85.33,
+   "avg_loops": 4.0
+  },
+  "gsm8k__full_conf0.9_tr3_r256e": {
+   "n": 300,
+   "acc": 76.67,
+   "avg_loops": 1.732
+  },
+  "gsm8k__full_conf0.9first0.98": {
+   "n": 300,
+   "acc": 68.33,
+   "avg_loops": 1.94
+  },
+  "gsm8k__full_conf0.9first0.98_tr3_r256e": {
+   "n": 300,
+   "acc": 78.0,
+   "avg_loops": 1.884
+  },
+  "gsm8k__full_conf0.9first0.995_tr3_r256e": {
+   "n": 300,
+   "acc": 81.0,
+   "avg_loops": 1.991
+  },
+  "gsm8k__full_conf0.9min2_cd0.3": {
+   "n": 300,
+   "acc": 82.0,
+   "avg_loops": 2.499
+  },
+  "humaneval@instruct__full_always4_cd0.3": {
+   "n": 163,
+   "acc": 63.8,
+   "avg_loops": 4.0
+  },
+  "humaneval@instruct__full_conf0.9_tr3_r256e": {
+   "n": 163,
+   "acc": 56.44,
+   "avg_loops": 1.293
+  },
+  "humaneval@instruct__full_conf0.9first0.98_tr3_r256e": {
+   "n": 163,
+   "acc": 53.99,
+   "avg_loops": 1.381
+  },
+  "humaneval@instruct__full_conf0.9min2_cd0.3": {
+   "n": 163,
+   "acc": 65.64,
+   "avg_loops": 2.232
+  },
+  "math500__full_conf0.9_tr3_r256e": {
+   "n": 100,
+   "acc": 40.0,
+   "avg_loops": 1.603
+  },
+  "mbpp__full_conf0.9_tr3_r256e": {
+   "n": 150,
+   "acc": 54.0,
+   "avg_loops": 1.875
+  }
+ },
+ "paired_sign_tests": {
+  "gsm8k__full_conf0.9_tr3_r256e vs gsm8k__full_always2": "76.7 vs 75.7 (n=300, +29/-26, p=0.788)",
+  "gsm8k__full_conf0.9_tr3_r256e vs gsm8k__full_conf0.9": "missing",
+  "gsm8k__full_conf0.9_tr3_r256e vs gsm8k__full_conf0.9_tr2_r256w": "76.7 vs 72.3 (n=300, +25/-12, p=0.047)",
+  "gsm8k__full_conf0.9_tr3_r256e vs gsm8k__full_conf0.9_tr_r128": "76.7 vs 71.0 (n=300, +28/-11, p=0.009)",
+  "humaneval@instruct__full_conf0.9_tr3_r256e vs humaneval@instruct__full_always2": "56.4 vs 57.7 (n=163, +13/-15, p=0.851)",
+  "humaneval@instruct__full_conf0.9_tr3_r256e vs humaneval@instruct__full_conf0.9": "56.4 vs 31.9 (n=163, +44/-4, p=0.000)",
+  "humaneval@instruct__full_conf0.9_tr3_r256e vs humaneval@instruct__full_conf0.9_tr2_r256w": "56.4 vs 49.1 (n=163, +16/-4, p=0.012)",
+  "humaneval@instruct__full_conf0.9_tr3_r256e vs humaneval@instruct__full_conf0.9_tr_r128": "56.4 vs 48.5 (n=163, +18/-5, p=0.011)",
+  "math500__full_conf0.9_tr3_r256e vs math500__full_always2": "40.0 vs 54.0 (n=100, +2/-16, p=0.001)",
+  "math500__full_conf0.9_tr3_r256e vs math500__full_conf0.9": "40.0 vs 36.0 (n=100, +9/-5, p=0.424)",
+  "math500__full_conf0.9_tr3_r256e vs math500__full_conf0.9_tr2_r256w": "40.0 vs 44.0 (n=100, +4/-8, p=0.388)",
+  "mbpp__full_conf0.9_tr3_r256e vs mbpp__full_always2": "54.0 vs 58.0 (n=150, +5/-11, p=0.210)",
+  "mbpp__full_conf0.9_tr3_r256e vs mbpp__full_conf0.9": "missing",
+  "mbpp__full_conf0.9_tr3_r256e vs mbpp__full_conf0.9_tr2_r256w": "54.0 vs 56.0 (n=150, +3/-6, p=0.508)",
+  "gsm8k__full_conf0.9first0.98_tr3_r256e vs gsm8k__full_conf0.9first0.98": "78.0 vs 68.3 (n=300, +43/-14, p=0.000)",
+  "gsm8k__full_conf0.9first0.995_tr3_r256e vs gsm8k__full_always2": "81.0 vs 75.7 (n=300, +36/-20, p=0.044)",
+  "gsm8k__full_conf0.9first0.995_tr3_r256e vs gsm8k__full_always3": "81.0 vs 84.3 (n=300, +12/-22, p=0.121)",
+  "gsm8k__full_conf0.9min2_cd0.3 vs gsm8k__full_conf0.9min2": "82.0 vs 83.0 (n=300, +14/-17, p=0.720)",
+  "gsm8k__full_always4_cd0.3 vs gsm8k__full_always4": "missing",
+  "humaneval@instruct__full_conf0.9min2_cd0.3 vs humaneval@instruct__full_conf0.9min2": "65.6 vs 63.2 (n=163, +9/-5, p=0.424)",
+  "humaneval@instruct__full_always4_cd0.3 vs humaneval@instruct__full_always4": "63.8 vs 62.6 (n=163, +9/-7, p=0.804)",
+  "humaneval@instruct__full_conf0.9first0.98_tr3_r256e vs humaneval@instruct__full_always2": "54.0 vs 57.7 (n=163, +11/-17, p=0.345)"
+ },
+ "note": "code = EvalPlus plus pass@1 (HumanEval/32 excluded); maths = math-verify; gsm8k = live exact"
+}

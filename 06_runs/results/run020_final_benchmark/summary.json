@@ -1,0 +1,258 @@
+{
+  "gsm8k__full_conf0.9first0.995_tr7t_r64nh": {
+    "n": 300,
+    "gen_tokens": 33354,
+    "avg_exit_per_token": 1.986,
+    "avg_batch_loops": 3.163,
+    "hit_max": 5,
+    "avg_gen_len": 111.2,
+    "minutes": 7.5,
+    "acc_live": 0.8067
+  },
+  "math500__full_conf0.9first0.995_tr7t_r64nh": {
+    "n": 100,
+    "gen_tokens": 33587,
+    "avg_exit_per_token": 1.802,
+    "avg_batch_loops": 3.472,
+    "hit_max": 29,
+    "avg_gen_len": 335.9,
+    "minutes": 9.3,
+    "acc_live": 0.5
+  },
+  "humaneval@instruct__full_conf0.9first0.995_tr7t_r64nh": {
+    "n": 164,
+    "gen_tokens": 19911,
+    "avg_exit_per_token": 1.534,
+    "avg_batch_loops": 2.764,
+    "hit_max": 12,
+    "avg_gen_len": 121.4,
+    "minutes": 5.0
+  },
+  "mbpp__full_conf0.9first0.995_tr7t_r64nh": {
+    "n": 150,
+    "gen_tokens": 18586,
+    "avg_exit_per_token": 2.248,
+    "avg_batch_loops": 3.339,
+    "hit_max": 26,
+    "avg_gen_len": 123.9,
+    "minutes": 4.9
+  },
+  "gsm8k__full_conf0.9_tr7t_r64nh": {
+    "n": 300,
+    "gen_tokens": 33540,
+    "avg_exit_per_token": 1.736,
+    "avg_batch_loops": 2.99,
+    "hit_max": 3,
+    "avg_gen_len": 111.8,
+    "minutes": 6.9,
+    "acc_live": 0.7533
+  },
+  "math500__full_conf0.9_tr7t_r64nh": {
+    "n": 100,
+    "gen_tokens": 32680,
+    "avg_exit_per_token": 1.619,
+    "avg_batch_loops": 3.327,
+    "hit_max": 29,
+    "avg_gen_len": 326.8,
+    "minutes": 8.7,
+    "acc_live": 0.48
+  },
+  "humaneval@instruct__full_conf0.9_tr7t_r64nh": {
+    "n": 164,
+    "gen_tokens": 21628,
+    "avg_exit_per_token": 1.318,
+    "avg_batch_loops": 2.461,
+    "hit_max": 11,
+    "avg_gen_len": 131.9,
+    "minutes": 4.6
+  },
+  "mbpp__full_conf0.9_tr7t_r64nh": {
+    "n": 150,
+    "gen_tokens": 18673,
+    "avg_exit_per_token": 1.951,
+    "avg_batch_loops": 3.256,
+    "hit_max": 28,
+    "avg_gen_len": 124.5,
+    "minutes": 4.6
+  },
+  "math500__full_always3": {
+    "n": 100,
+    "gen_tokens": 38604,
+    "avg_exit_per_token": 3.0,
+    "avg_batch_loops": 3.0,
+    "hit_max": 35,
+    "avg_gen_len": 386.0,
+    "minutes": 5.8,
+    "acc_live": 0.56
+  },
+  "humaneval@instruct__full_always3": {
+    "n": 164,
+    "gen_tokens": 19327,
+    "avg_exit_per_token": 3.0,
+    "avg_batch_loops": 3.0,
+    "hit_max": 12,
+    "avg_gen_len": 117.8,
+    "minutes": 3.5
+  },
+  "mbpp__full_always3": {
+    "n": 150,
+    "gen_tokens": 18927,
+    "avg_exit_per_token": 3.0,
+    "avg_batch_loops": 3.0,
+    "hit_max": 35,
+    "avg_gen_len": 126.2,
+    "minutes": 2.8
+  },
+  "gsm8k__full_conf0.9first0.995_tr5_r256e": {
+    "n": 300,
+    "gen_tokens": 33623,
+    "avg_exit_per_token": 1.994,
+    "avg_batch_loops": 3.192,
+    "hit_max": 4,
+    "avg_gen_len": 112.1,
+    "minutes": 7.8,
+    "acc_live": 0.8
+  },
+  "math500__full_conf0.9first0.995_tr5_r256e": {
+    "n": 100,
+    "gen_tokens": 32574,
+    "avg_exit_per_token": 1.806,
+    "avg_batch_loops": 3.421,
+    "hit_max": 28,
+    "avg_gen_len": 325.7,
+    "minutes": 9.3,
+    "acc_live": 0.54
+  },
+  "humaneval@instruct__full_conf0.9first0.995_tr5_r256e": {
+    "n": 164,
+    "gen_tokens": 20606,
+    "avg_exit_per_token": 1.535,
+    "avg_batch_loops": 2.762,
+    "hit_max": 11,
+    "avg_gen_len": 125.6,
+    "minutes": 5.2
+  },
+  "mbpp__full_conf0.9first0.995_tr5_r256e": {
+    "n": 150,
+    "gen_tokens": 19239,
+    "avg_exit_per_token": 2.228,
+    "avg_batch_loops": 3.353,
+    "hit_max": 28,
+    "avg_gen_len": 128.3,
+    "minutes": 5.1
+  },
+  "gsm8k__full_conf0.9_tr5_r256e": {
+    "n": 300,
+    "gen_tokens": 33019,
+    "avg_exit_per_token": 1.73,
+    "avg_batch_loops": 2.897,
+    "hit_max": 2,
+    "avg_gen_len": 110.1,
+    "minutes": 7.0,
+    "acc_live": 0.74
+  },
+  "math500__full_conf0.9_tr5_r256e": {
+    "n": 100,
+    "gen_tokens": 32668,
+    "avg_exit_per_token": 1.617,
+    "avg_batch_loops": 3.29,
+    "hit_max": 26,
+    "avg_gen_len": 326.7,
+    "minutes": 8.6,
+    "acc_live": 0.49
+  },
+  "humaneval@instruct__full_conf0.9_tr5_r256e": {
+    "n": 164,
+    "gen_tokens": 21918,
+    "avg_exit_per_token": 1.297,
+    "avg_batch_loops": 2.376,
+    "hit_max": 10,
+    "avg_gen_len": 133.6,
+    "minutes": 4.6
+  },
+  "mbpp__full_conf0.9_tr5_r256e": {
+    "n": 150,
+    "gen_tokens": 18167,
+    "avg_exit_per_token": 1.932,
+    "avg_batch_loops": 3.147,
+    "hit_max": 27,
+    "avg_gen_len": 121.1,
+    "minutes": 4.6
+  },
+  "gsm8k__full_always4": {
+    "n": 300,
+    "gen_tokens": 34091,
+    "avg_exit_per_token": 4.0,
+    "avg_batch_loops": 4.0,
+    "hit_max": 3,
+    "avg_gen_len": 113.6,
+    "minutes": 6.1,
+    "acc_live": 0.8633
+  },
+  "math500__full_always4": {
+    "n": 100,
+    "gen_tokens": 33342,
+    "avg_exit_per_token": 4.0,
+    "avg_batch_loops": 4.0,
+    "hit_max": 31,
+    "avg_gen_len": 333.4,
+    "minutes": 7.4,
+    "acc_live": 0.54
+  },
+  "humaneval@instruct__full_always4": {
+    "n": 164,
+    "gen_tokens": 18956,
+    "avg_exit_per_token": 4.0,
+    "avg_batch_loops": 4.0,
+    "hit_max": 11,
+    "avg_gen_len": 115.6,
+    "minutes": 4.1
+  },
+  "mbpp__full_always4": {
+    "n": 150,
+    "gen_tokens": 20375,
+    "avg_exit_per_token": 4.0,
+    "avg_batch_loops": 4.0,
+    "hit_max": 37,
+    "avg_gen_len": 135.8,
+    "minutes": 3.5
+  },
+  "gsm8k__full_conf0.9first0.995": {
+    "n": 300,
+    "gen_tokens": 32869,
+    "avg_exit_per_token": 2.039,
+    "avg_batch_loops": 3.175,
+    "hit_max": 4,
+    "avg_gen_len": 109.6,
+    "minutes": 4.8,
+    "acc_live": 0.7367
+  },
+  "math500__full_conf0.9first0.995": {
+    "n": 100,
+    "gen_tokens": 35270,
+    "avg_exit_per_token": 1.878,
+    "avg_batch_loops": 3.638,
+    "hit_max": 42,
+    "avg_gen_len": 352.7,
+    "minutes": 6.7,
+    "acc_live": 0.34
+  },
+  "humaneval@instruct__full_conf0.9first0.995": {
+    "n": 164,
+    "gen_tokens": 17252,
+    "avg_exit_per_token": 1.865,
+    "avg_batch_loops": 3.041,
+    "hit_max": 11,
+    "avg_gen_len": 105.2,
+    "minutes": 3.7
+  },
+  "mbpp__full_conf0.9first0.995": {
+    "n": 150,
+    "gen_tokens": 22710,
+    "avg_exit_per_token": 2.328,
+    "avg_batch_loops": 3.736,
+    "hit_max": 52,
+    "avg_gen_len": 151.4,
+    "minutes": 3.3
+  }
+}

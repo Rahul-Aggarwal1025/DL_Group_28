@@ -1,0 +1,95 @@
+{
+  "part": "deveval",
+  "status": "done",
+  "start": "2026-11-18 00:28:27",
+  "end": "2026-11-18 01:22:53",
+  "slurm_job_id": "14415",
+  "slurm_job_name": "r016deveval",
+  "partition": "rtx",
+  "node": "cn03",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+  "gpu_mem_gb": 23.6,
+  "python": "3.12.9",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "code_fingerprint": "b0c7dd1324b6",
+  "code_files": {
+    "early_exit.py": "ab27a87cd1a0",
+    "eval_pipeline.py": "458a73529491",
+    "grade_run.py": "512bcdd83256",
+    "grading.py": "7b88facee7b4",
+    "hpc_utils.py": "467d76bfcb6f",
+    "kv_translator.py": "f7a64dd83a67",
+    "ouro_utils.py": "c0cb72ece2c0",
+    "prompts.py": "2b11c0bade4a",
+    "run_registry.py": "d3bbb2c29b17"
+  },
+  "plan": [
+    [
+      "gsm8k-dev",
+      "conf0.9first0.995"
+    ],
+    [
+      "math500-dev",
+      "conf0.9first0.995"
+    ],
+    [
+      "mbpp-dev",
+      "conf0.9first0.995"
+    ],
+    [
+      "gsm8k-dev",
+      "conf0.9"
+    ],
+    [
+      "math500-dev",
+      "conf0.9"
+    ],
+    [
+      "mbpp-dev",
+      "conf0.9"
+    ],
+    [
+      "gsm8k-dev",
+      "always1"
+    ],
+    [
+      "math500-dev",
+      "always1"
+    ],
+    [
+      "mbpp-dev",
+      "always1"
+    ],
+    [
+      "gsm8k-dev",
+      "always3"
+    ],
+    [
+      "math500-dev",
+      "always3"
+    ],
+    [
+      "mbpp-dev",
+      "always3"
+    ]
+  ],
+  "argv": [
+    "06_runs/hpc/run016_translator_v6_context.py",
+    "deveval"
+  ],
+  "summary_keys": [
+    "gsm8k-dev__full_always1",
+    "gsm8k-dev__full_always3",
+    "gsm8k-dev__full_conf0.9_tr6_r256c",
+    "gsm8k-dev__full_conf0.9first0.995_tr6_r256c",
+    "math500-dev__full_always1",
+    "math500-dev__full_always3",
+    "math500-dev__full_conf0.9_tr6_r256c",
+    "math500-dev__full_conf0.9first0.995_tr6_r256c",
+    "mbpp-dev__full_always1",
+    "mbpp-dev__full_always3",
+    "mbpp-dev__full_conf0.9_tr6_r256c",
+    "mbpp-dev__full_conf0.9first0.995_tr6_r256c"
+  ]
+}

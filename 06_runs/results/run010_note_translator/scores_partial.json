@@ -1,0 +1,21 @@
+{
+  "gsm8k__full_conf0.7_tr_r128": {
+    "n": 300,
+    "acc": 0.6733,
+    "avg_gen_len": 105.6,
+    "hit_max": 1
+  },
+  "gsm8k__full_conf0.9_tr_r128": {
+    "n": 300,
+    "acc": 0.71,
+    "avg_gen_len": 106.5,
+    "hit_max": 2
+  },
+  "mbpp__full_conf0.9_tr_r128": {
+    "n": 150,
+    "pass@1_base": 0.6667,
+    "pass@1_plus": 0.54,
+    "avg_gen_len": 127.2,
+    "hit_max": 29
+  }
+}

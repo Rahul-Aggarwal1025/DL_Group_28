@@ -1,0 +1,45 @@
+{
+  "gsm8k__full_conf0.9_tr_r128": {
+    "n": 300,
+    "acc": 0.71,
+    "loops": 1.749
+  },
+  "gsm8k__full_conf0.7_tr_r128": {
+    "n": 300,
+    "acc": 0.6733,
+    "loops": 1.457
+  },
+  "gsm8k__full_conf0.5_tr_r128": {
+    "n": 300,
+    "acc": 0.5667,
+    "loops": 1.252
+  },
+  "gsm8k__full_gate0.5_tr_r128": {
+    "n": 300,
+    "acc": 0.8633,
+    "loops": 3.107
+  },
+  "mbpp__full_conf0.9_tr_r128": {
+    "n": 150,
+    "pass@1_base": 0.6667,
+    "pass@1_plus": 0.54,
+    "loops": 1.892
+  },
+  "mbpp__full_conf0.7_tr_r128": {
+    "n": 150,
+    "pass@1_base": 0.6267,
+    "pass@1_plus": 0.5067,
+    "loops": 1.511
+  },
+  "humaneval@instruct__full_conf0.9_tr_r128": {
+    "n": 163,
+    "pass@1_base": 0.5276,
+    "pass@1_plus": 0.4847,
+    "loops": 1.257
+  },
+  "math500__full_conf0.9_tr_r128": {
+    "n": 100,
+    "acc": 0.42,
+    "loops": 1.629
+  }
+}

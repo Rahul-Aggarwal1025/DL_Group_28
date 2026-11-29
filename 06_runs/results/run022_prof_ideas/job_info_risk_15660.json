@@ -1,0 +1,63 @@
+{
+  "part": "risk",
+  "status": "done",
+  "start": "2026-11-22 18:30:51",
+  "end": "2026-11-22 19:49:26",
+  "slurm_job_id": "15660",
+  "slurm_job_name": "r022_risk",
+  "partition": "rtx",
+  "node": "cn03",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+  "gpu_mem_gb": 23.6,
+  "python": "3.12.9",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "code_fingerprint": "2899bc50c15d",
+  "code_files": {
+    "early_exit.py": "78b08f4b9f9a",
+    "eval_pipeline.py": "458a73529491",
+    "grade_run.py": "512bcdd83256",
+    "grading.py": "7b88facee7b4",
+    "hpc_utils.py": "467d76bfcb6f",
+    "kv_translator.py": "51cc19132cac",
+    "native_mem.py": "021d8d11b4bd",
+    "ouro_utils.py": "c0cb72ece2c0",
+    "prof_ideas.py": "c84978f57921",
+    "prompts.py": "2b11c0bade4a",
+    "run_registry.py": "d3bbb2c29b17"
+  },
+  "plan": [
+    "IDEA 3: risk head for tiny + MemAware q75/q50 + RandomVeto 25/50 on the dev sets",
+    {
+      "n_train_batches": 300,
+      "seqs": 8,
+      "tokens_per_batch": 1024
+    }
+  ],
+  "argv": [
+    "06_runs/hpc/run022_prof_ideas.py",
+    "risk"
+  ],
+  "risk_stats": {
+    "n_train_conf_tokens": 224377,
+    "n_val_tokens": 44119,
+    "n_val_conf_tokens": 32466,
+    "frac_conf_val": 0.7359,
+    "corr_all": 0.88,
+    "corr_conf": 0.907,
+    "corr_negp1_conf": -0.202,
+    "risk_q": {
+      "50": 11.723752975463867,
+      "60": 11.808773040771484,
+      "70": 11.90838623046875,
+      "75": 11.975111961364746,
+      "80": 12.061683654785156,
+      "90": 12.355494499206543
+    },
+    "error_share_vetoed": {
+      "10": 0.224,
+      "25": 0.429,
+      "50": 0.659
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "math500__full_conf0.9min2": {
+    "acc": 0.59,
+    "loops": 2.356
+  },
+  "mbpp__full_conf0.9min2": {
+    "base": 0.68,
+    "plus": 0.5667,
+    "loops": 2.581
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "gsm8k__full_conf0.9min2": {
+    "acc": 0.83,
+    "loops": 2.486
+  },
+  "gsm8k__full_conf0.9min2_tr2_r256w": {
+    "acc": 0.83,
+    "loops": 2.473
+  },
+  "gsm8k__full_conf0.9min2_tr_r128": {
+    "acc": 0.8233,
+    "loops": 2.48
+  },
+  "gsm8k__full_conf0.7min2_tr2_r256w": {
+    "acc": 0.8067,
+    "loops": 2.266
+  },
+  "gsm8k__full_conf0.9_tr2_r256w": {
+    "acc": 0.7233,
+    "loops": 1.747
+  },
+  "humaneval@instruct__full_conf0.9min2": {
+    "base": 0.6687,
+    "plus": 0.6319,
+    "loops": 2.195
+  },
+  "humaneval@instruct__full_conf0.9min2_tr2_r256w": {
+    "base": 0.6319,
+    "plus": 0.5951,
+    "loops": 2.197
+  },
+  "humaneval@instruct__full_conf0.9_tr2_r256w": {
+    "base": 0.5276,
+    "plus": 0.4908,
+    "loops": 1.264
+  },
+  "mbpp__full_conf0.9min2_tr2_r256w": {
+    "base": 0.6867,
+    "plus": 0.5733,
+    "loops": 2.598
+  },
+  "mbpp__full_conf0.9_tr2_r256w": {
+    "base": 0.68,
+    "plus": 0.56,
+    "loops": 1.92
+  },
+  "math500__full_conf0.9min2_tr2_r256w": {
+    "acc": 0.59,
+    "loops": 2.359
+  },
+  "math500__full_conf0.9_tr2_r256w": {
+    "acc": 0.44,
+    "loops": 1.611
+  }
+}

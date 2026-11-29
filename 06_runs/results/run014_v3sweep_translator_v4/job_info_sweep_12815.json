@@ -1,0 +1,126 @@
+{
+  "part": "sweep",
+  "status": "done",
+  "start": "2026-11-12 21:09:43",
+  "end": "2026-11-12 22:07:58",
+  "slurm_job_id": "12815",
+  "slurm_job_name": "r014sweep",
+  "partition": "rtx",
+  "node": "cn03",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+  "gpu_mem_gb": 23.6,
+  "python": "3.12.9",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "code_fingerprint": "367c9b306606",
+  "code_files": {
+    "early_exit.py": "847a06dc98b2",
+    "eval_pipeline.py": "088466fed380",
+    "grade_run.py": "512bcdd83256",
+    "grading.py": "7b88facee7b4",
+    "hpc_utils.py": "467d76bfcb6f",
+    "kv_translator.py": "713ad2042742",
+    "ouro_utils.py": "c0cb72ece2c0",
+    "prompts.py": "364a6e3fd7b4",
+    "run_registry.py": "d3bbb2c29b17"
+  },
+  "plan": [
+    [
+      "math500",
+      "conf0.9first0.995",
+      "full",
+      {
+        "translator": "tr3_r256e"
+      }
+    ],
+    [
+      "humaneval@instruct",
+      "conf0.9first0.995",
+      "full",
+      {
+        "translator": "tr3_r256e"
+      }
+    ],
+    [
+      "mbpp",
+      "conf0.9first0.995",
+      "full",
+      {
+        "translator": "tr3_r256e"
+      }
+    ],
+    [
+      "gsm8k",
+      "always1",
+      "full",
+      {}
+    ],
+    [
+      "humaneval@instruct",
+      "always1",
+      "full",
+      {}
+    ],
+    [
+      "math500",
+      "always1",
+      "full",
+      {}
+    ],
+    [
+      "mbpp",
+      "always1",
+      "full",
+      {}
+    ],
+    [
+      "gsm8k",
+      "conf0.9first0.99",
+      "full",
+      {
+        "translator": "tr3_r256e"
+      }
+    ],
+    [
+      "gsm8k",
+      "conf0.9first0.999",
+      "full",
+      {
+        "translator": "tr3_r256e"
+      }
+    ],
+    [
+      "math500",
+      "conf0.9first0.99",
+      "full",
+      {
+        "translator": "tr3_r256e"
+      }
+    ],
+    [
+      "humaneval@instruct",
+      "conf0.9first0.999",
+      "full",
+      {
+        "translator": "tr3_r256e"
+      }
+    ]
+  ],
+  "argv": [
+    "06_runs/hpc/run014_v3sweep_translator_v4.py",
+    "sweep"
+  ],
+  "summary_keys": [
+    "gsm8k__full_always1",
+    "gsm8k__full_conf0.9first0.999_tr3_r256e",
+    "gsm8k__full_conf0.9first0.99_tr3_r256e",
+    "humaneval@instruct__full_always1",
+    "humaneval@instruct__full_conf0.9first0.995_tr3_r256e",
+    "humaneval@instruct__full_conf0.9first0.999_tr3_r256e",
+    "math500__full_always1",
+    "math500__full_conf0.9first0.995_tr3_r256e",
+    "math500__full_conf0.9first0.99_tr3_r256e",
+    "mbpp__full_always1",
+    "mbpp__full_conf0.9first0.995_tr3_r256e"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "humaneval@instruct_L1": {
+    "n": 163,
+    "pass@1_base": 0.3374,
+    "pass@1_plus": 0.3067,
+    "avg_gen_len": 156.5,
+    "hit_max": 24
+  },
+  "humaneval@instruct_L2": {
+    "n": 163,
+    "pass@1_base": 0.6012,
+    "pass@1_plus": 0.5644,
+    "avg_gen_len": 131.9,
+    "hit_max": 14
+  },
+  "humaneval@instruct_L3": {
+    "n": 163,
+    "pass@1_base": 0.6871,
+    "pass@1_plus": 0.6564,
+    "avg_gen_len": 117.7,
+    "hit_max": 13
+  },
+  "humaneval@instruct_L4": {
+    "n": 163,
+    "pass@1_base": 0.681,
+    "pass@1_plus": 0.6319,
+    "avg_gen_len": 115.2,
+    "hit_max": 11
+  }
+}

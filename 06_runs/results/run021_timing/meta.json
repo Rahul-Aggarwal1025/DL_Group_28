@@ -1,0 +1,7 @@
+{
+ "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+ "torch": "2.14.1+cu130",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "n_per_bench": 20,
+ "batch_size": 1
+}

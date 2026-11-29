@@ -1,0 +1,134 @@
+===== run016_translator_v6_context start 2026-11-18 00:28:28 | plan [('gsm8k-dev', 'conf0.9first0.995', 'full', {'translator': ContextKVTranslator(tr6_r256c, rank=256, ctx_dim=64, window=64)}), ('math500-dev', 'conf0.9first0.995', 'full', {'translator': ContextKVTranslator(tr6_r256c, rank=256, ctx_dim=64, window=64)}), ('mbpp-dev', 'conf0.9first0.995', 'full', {'translator': ContextKVTranslator(tr6_r256c, rank=256, ctx_dim=64, window=64)}), ('gsm8k-dev', 'conf0.9', 'full', {'translator': ContextKVTranslator(tr6_r256c, rank=256, ctx_dim=64, window=64)}), ('math500-dev', 'conf0.9', 'full', {'translator': ContextKVTranslator(tr6_r256c, rank=256, ctx_dim=64, window=64)}), ('mbpp-dev', 'conf0.9', 'full', {'translator': ContextKVTranslator(tr6_r256c, rank=256, ctx_dim=64, window=64)}), ('gsm8k-dev', 'always1', 'full'), ('math500-dev', 'always1', 'full'), ('mbpp-dev', 'always1', 'full'), ('gsm8k-dev', 'always3', 'full'), ('math500-dev', 'always3', 'full'), ('mbpp-dev', 'always3', 'full')] | limit None
+[2026-11-18 00:28:28] EE gsm8k-dev [full_conf0.9first0.995_tr6_r256c]: 200 items, 0 done, 200 to run
+  [2026-11-18 00:28:53] EE gsm8k-dev [full_conf0.9first0.995_tr6_r256c] 16/200 | batch 16 25s | avg exit 2.00 | batch loops 2.72 | ETA 5 min
+  [2026-11-18 00:29:10] EE gsm8k-dev [full_conf0.9first0.995_tr6_r256c] 32/200 | batch 16 17s | avg exit 2.00 | batch loops 3.16 | ETA 4 min
+  [2026-11-18 00:29:34] EE gsm8k-dev [full_conf0.9first0.995_tr6_r256c] 48/200 | batch 16 24s | avg exit 1.99 | batch loops 2.87 | ETA 3 min
+  [2026-11-18 00:29:55] EE gsm8k-dev [full_conf0.9first0.995_tr6_r256c] 64/200 | batch 16 21s | avg exit 2.00 | batch loops 3.19 | ETA 3 min
+  [2026-11-18 00:30:27] EE gsm8k-dev [full_conf0.9first0.995_tr6_r256c] 80/200 | batch 16 32s | avg exit 1.95 | batch loops 3.03 | ETA 3 min
+  [2026-11-18 00:30:51] EE gsm8k-dev [full_conf0.9first0.995_tr6_r256c] 96/200 | batch 16 23s | avg exit 2.04 | batch loops 3.25 | ETA 3 min
+  [2026-11-18 00:31:19] EE gsm8k-dev [full_conf0.9first0.995_tr6_r256c] 112/200 | batch 16 28s | avg exit 2.17 | batch loops 3.01 | ETA 2 min
+  [2026-11-18 00:31:40] EE gsm8k-dev [full_conf0.9first0.995_tr6_r256c] 128/200 | batch 16 21s | avg exit 2.06 | batch loops 3.56 | ETA 2 min
+  [2026-11-18 00:32:13] EE gsm8k-dev [full_conf0.9first0.995_tr6_r256c] 144/200 | batch 16 33s | avg exit 1.94 | batch loops 3.16 | ETA 1 min
+  [2026-11-18 00:32:38] EE gsm8k-dev [full_conf0.9first0.995_tr6_r256c] 160/200 | batch 16 25s | avg exit 2.00 | batch loops 3.29 | ETA 1 min
+  [2026-11-18 00:33:16] EE gsm8k-dev [full_conf0.9first0.995_tr6_r256c] 176/200 | batch 16 38s | avg exit 2.09 | batch loops 3.27 | ETA 1 min
+  [2026-11-18 00:33:46] EE gsm8k-dev [full_conf0.9first0.995_tr6_r256c] 192/200 | batch 16 30s | avg exit 2.06 | batch loops 3.71 | ETA 0 min
+  [2026-11-18 00:34:19] EE gsm8k-dev [full_conf0.9first0.995_tr6_r256c] 200/200 | batch 8 33s | avg exit 1.97 | batch loops 3.22 | ETA 0 min
+== done gsm8k-dev [full_conf0.9first0.995_tr6_r256c]: {"n": 200, "gen_tokens": 22623, "avg_exit_per_token": 2.001, "avg_batch_loops": 3.186, "hit_max": 2, "avg_gen_len": 113.1, "minutes": 5.8, "acc_live": 0.81}
+[2026-11-18 00:34:19] EE math500-dev [full_conf0.9first0.995_tr6_r256c]: 100 items, 0 done, 100 to run
+  [2026-11-18 00:35:33] EE math500-dev [full_conf0.9first0.995_tr6_r256c] 16/100 | batch 16 75s | avg exit 1.83 | batch loops 2.86 | ETA 7 min
+  [2026-11-18 00:36:57] EE math500-dev [full_conf0.9first0.995_tr6_r256c] 32/100 | batch 16 84s | avg exit 1.80 | batch loops 3.24 | ETA 6 min
+  [2026-11-18 00:38:17] EE math500-dev [full_conf0.9first0.995_tr6_r256c] 48/100 | batch 16 80s | avg exit 1.74 | batch loops 3.43 | ETA 4 min
+  [2026-11-18 00:39:51] EE math500-dev [full_conf0.9first0.995_tr6_r256c] 64/100 | batch 16 94s | avg exit 1.73 | batch loops 3.75 | ETA 3 min
+  [2026-11-18 00:41:30] EE math500-dev [full_conf0.9first0.995_tr6_r256c] 80/100 | batch 16 99s | avg exit 1.82 | batch loops 3.92 | ETA 2 min
+  [2026-11-18 00:43:20] EE math500-dev [full_conf0.9first0.995_tr6_r256c] 96/100 | batch 16 110s | avg exit 1.85 | batch loops 3.90 | ETA 0 min
+  [2026-11-18 00:44:24] EE math500-dev [full_conf0.9first0.995_tr6_r256c] 100/100 | batch 4 63s | avg exit 1.93 | batch loops 3.08 | ETA 0 min
+== done math500-dev [full_conf0.9first0.995_tr6_r256c]: {"n": 100, "gen_tokens": 37077, "avg_exit_per_token": 1.776, "avg_batch_loops": 3.5, "hit_max": 36, "avg_gen_len": 370.8, "minutes": 10.1, "acc_live": 0.48}
+[2026-11-18 00:44:24] EE mbpp-dev [full_conf0.9first0.995_tr6_r256c]: 100 items, 0 done, 100 to run
+  [2026-11-18 00:44:59] EE mbpp-dev [full_conf0.9first0.995_tr6_r256c] 16/100 | batch 16 35s | avg exit 2.49 | batch loops 3.46 | ETA 3 min
+  [2026-11-18 00:45:30] EE mbpp-dev [full_conf0.9first0.995_tr6_r256c] 32/100 | batch 16 32s | avg exit 2.35 | batch loops 2.87 | ETA 2 min
+  [2026-11-18 00:46:03] EE mbpp-dev [full_conf0.9first0.995_tr6_r256c] 48/100 | batch 16 33s | avg exit 2.46 | batch loops 3.23 | ETA 2 min
+  [2026-11-18 00:46:40] EE mbpp-dev [full_conf0.9first0.995_tr6_r256c] 64/100 | batch 16 37s | avg exit 2.36 | batch loops 3.61 | ETA 1 min
+  [2026-11-18 00:47:17] EE mbpp-dev [full_conf0.9first0.995_tr6_r256c] 80/100 | batch 16 37s | avg exit 2.32 | batch loops 3.52 | ETA 1 min
+  [2026-11-18 00:47:56] EE mbpp-dev [full_conf0.9first0.995_tr6_r256c] 96/100 | batch 16 38s | avg exit 2.28 | batch loops 3.63 | ETA 0 min
+  [2026-11-18 00:48:13] EE mbpp-dev [full_conf0.9first0.995_tr6_r256c] 100/100 | batch 4 17s | avg exit 2.66 | batch loops 2.98 | ETA 0 min
+== done mbpp-dev [full_conf0.9first0.995_tr6_r256c]: {"n": 100, "gen_tokens": 13237, "avg_exit_per_token": 2.222, "avg_batch_loops": 3.372, "hit_max": 23, "avg_gen_len": 132.4, "minutes": 3.8}
+[2026-11-18 00:48:13] EE gsm8k-dev [full_conf0.9_tr6_r256c]: 200 items, 0 done, 200 to run
+  [2026-11-18 00:48:35] EE gsm8k-dev [full_conf0.9_tr6_r256c] 16/200 | batch 16 23s | avg exit 1.70 | batch loops 2.27 | ETA 4 min
+  [2026-11-18 00:48:48] EE gsm8k-dev [full_conf0.9_tr6_r256c] 32/200 | batch 16 13s | avg exit 1.77 | batch loops 3.22 | ETA 3 min
+  [2026-11-18 00:49:06] EE gsm8k-dev [full_conf0.9_tr6_r256c] 48/200 | batch 16 18s | avg exit 1.71 | batch loops 3.06 | ETA 3 min
+  [2026-11-18 00:49:26] EE gsm8k-dev [full_conf0.9_tr6_r256c] 64/200 | batch 16 19s | avg exit 1.71 | batch loops 2.95 | ETA 3 min
+  [2026-11-18 00:49:52] EE gsm8k-dev [full_conf0.9_tr6_r256c] 80/200 | batch 16 26s | avg exit 1.66 | batch loops 2.80 | ETA 2 min
+  [2026-11-18 00:50:15] EE gsm8k-dev [full_conf0.9_tr6_r256c] 96/200 | batch 16 24s | avg exit 1.80 | batch loops 2.75 | ETA 2 min
+  [2026-11-18 00:50:46] EE gsm8k-dev [full_conf0.9_tr6_r256c] 112/200 | batch 16 30s | avg exit 1.87 | batch loops 2.88 | ETA 2 min
+  [2026-11-18 00:51:04] EE gsm8k-dev [full_conf0.9_tr6_r256c] 128/200 | batch 16 18s | avg exit 1.80 | batch loops 3.27 | ETA 2 min
+  [2026-11-18 00:51:35] EE gsm8k-dev [full_conf0.9_tr6_r256c] 144/200 | batch 16 31s | avg exit 1.68 | batch loops 3.09 | ETA 1 min
+  [2026-11-18 00:52:01] EE gsm8k-dev [full_conf0.9_tr6_r256c] 160/200 | batch 16 26s | avg exit 1.76 | batch loops 3.07 | ETA 1 min
+  [2026-11-18 00:52:37] EE gsm8k-dev [full_conf0.9_tr6_r256c] 176/200 | batch 16 36s | avg exit 1.76 | batch loops 3.06 | ETA 1 min
+  [2026-11-18 00:53:07] EE gsm8k-dev [full_conf0.9_tr6_r256c] 192/200 | batch 16 30s | avg exit 1.81 | batch loops 3.25 | ETA 0 min
+  [2026-11-18 00:53:39] EE gsm8k-dev [full_conf0.9_tr6_r256c] 200/200 | batch 8 32s | avg exit 1.84 | batch loops 3.24 | ETA 0 min
+== done gsm8k-dev [full_conf0.9_tr6_r256c]: {"n": 200, "gen_tokens": 22554, "avg_exit_per_token": 1.746, "avg_batch_loops": 2.983, "hit_max": 2, "avg_gen_len": 112.8, "minutes": 5.4, "acc_live": 0.71}
+[2026-11-18 00:53:39] EE math500-dev [full_conf0.9_tr6_r256c]: 100 items, 0 done, 100 to run
+  [2026-11-18 00:54:51] EE math500-dev [full_conf0.9_tr6_r256c] 16/100 | batch 16 72s | avg exit 1.59 | batch loops 2.81 | ETA 6 min
+  [2026-11-18 00:56:11] EE math500-dev [full_conf0.9_tr6_r256c] 32/100 | batch 16 80s | avg exit 1.64 | batch loops 3.19 | ETA 5 min
+  [2026-11-18 00:57:36] EE math500-dev [full_conf0.9_tr6_r256c] 48/100 | batch 16 84s | avg exit 1.56 | batch loops 3.47 | ETA 4 min
+  [2026-11-18 00:59:05] EE math500-dev [full_conf0.9_tr6_r256c] 64/100 | batch 16 89s | avg exit 1.53 | batch loops 3.67 | ETA 3 min
+  [2026-11-18 01:00:39] EE math500-dev [full_conf0.9_tr6_r256c] 80/100 | batch 16 94s | avg exit 1.65 | batch loops 3.82 | ETA 2 min
+  [2026-11-18 01:02:25] EE math500-dev [full_conf0.9_tr6_r256c] 96/100 | batch 16 106s | avg exit 1.68 | batch loops 3.88 | ETA 0 min
+  [2026-11-18 01:03:23] EE math500-dev [full_conf0.9_tr6_r256c] 100/100 | batch 4 58s | avg exit 2.04 | batch loops 2.92 | ETA 0 min
+== done math500-dev [full_conf0.9_tr6_r256c]: {"n": 100, "gen_tokens": 37034, "avg_exit_per_token": 1.617, "avg_batch_loops": 3.45, "hit_max": 34, "avg_gen_len": 370.3, "minutes": 9.7, "acc_live": 0.48}
+[2026-11-18 01:03:23] EE mbpp-dev [full_conf0.9_tr6_r256c]: 100 items, 0 done, 100 to run
+  [2026-11-18 01:03:57] EE mbpp-dev [full_conf0.9_tr6_r256c] 16/100 | batch 16 33s | avg exit 2.13 | batch loops 3.59 | ETA 3 min
+  [2026-11-18 01:04:26] EE mbpp-dev [full_conf0.9_tr6_r256c] 32/100 | batch 16 29s | avg exit 2.02 | batch loops 2.75 | ETA 2 min
+  [2026-11-18 01:04:56] EE mbpp-dev [full_conf0.9_tr6_r256c] 48/100 | batch 16 30s | avg exit 2.07 | batch loops 3.05 | ETA 2 min
+  [2026-11-18 01:05:30] EE mbpp-dev [full_conf0.9_tr6_r256c] 64/100 | batch 16 34s | avg exit 2.04 | batch loops 3.46 | ETA 1 min
+  [2026-11-18 01:06:05] EE mbpp-dev [full_conf0.9_tr6_r256c] 80/100 | batch 16 35s | avg exit 1.93 | batch loops 3.59 | ETA 1 min
+  [2026-11-18 01:06:39] EE mbpp-dev [full_conf0.9_tr6_r256c] 96/100 | batch 16 34s | avg exit 2.04 | batch loops 3.31 | ETA 0 min
+  [2026-11-18 01:06:59] EE mbpp-dev [full_conf0.9_tr6_r256c] 100/100 | batch 4 20s | avg exit 2.25 | batch loops 2.57 | ETA 0 min
+== done mbpp-dev [full_conf0.9_tr6_r256c]: {"n": 100, "gen_tokens": 13906, "avg_exit_per_token": 1.887, "avg_batch_loops": 3.261, "hit_max": 24, "avg_gen_len": 139.1, "minutes": 3.6}
+[2026-11-18 01:06:59] EE gsm8k-dev [full_always1]: 200 items, 0 done, 200 to run
+  [2026-11-18 01:07:07] EE gsm8k-dev [full_always1] 16/200 | batch 16 9s | avg exit 1.00 | batch loops 1.00 | ETA 2 min
+  [2026-11-18 01:07:11] EE gsm8k-dev [full_always1] 32/200 | batch 16 3s | avg exit 1.00 | batch loops 1.00 | ETA 1 min
+  [2026-11-18 01:07:16] EE gsm8k-dev [full_always1] 48/200 | batch 16 6s | avg exit 1.00 | batch loops 1.00 | ETA 1 min
+  [2026-11-18 01:07:25] EE gsm8k-dev [full_always1] 64/200 | batch 16 9s | avg exit 1.00 | batch loops 1.00 | ETA 1 min
+  [2026-11-18 01:07:34] EE gsm8k-dev [full_always1] 80/200 | batch 16 9s | avg exit 1.00 | batch loops 1.00 | ETA 1 min
+  [2026-11-18 01:07:43] EE gsm8k-dev [full_always1] 96/200 | batch 16 9s | avg exit 1.00 | batch loops 1.00 | ETA 1 min
+  [2026-11-18 01:07:52] EE gsm8k-dev [full_always1] 112/200 | batch 16 9s | avg exit 1.00 | batch loops 1.00 | ETA 1 min
+  [2026-11-18 01:08:01] EE gsm8k-dev [full_always1] 128/200 | batch 16 9s | avg exit 1.00 | batch loops 1.00 | ETA 1 min
+  [2026-11-18 01:08:10] EE gsm8k-dev [full_always1] 144/200 | batch 16 9s | avg exit 1.00 | batch loops 1.00 | ETA 0 min
+  [2026-11-18 01:08:19] EE gsm8k-dev [full_always1] 160/200 | batch 16 9s | avg exit 1.00 | batch loops 1.00 | ETA 0 min
+  [2026-11-18 01:08:28] EE gsm8k-dev [full_always1] 176/200 | batch 16 9s | avg exit 1.00 | batch loops 1.00 | ETA 0 min
+  [2026-11-18 01:08:38] EE gsm8k-dev [full_always1] 192/200 | batch 16 9s | avg exit 1.00 | batch loops 1.00 | ETA 0 min
+  [2026-11-18 01:08:44] EE gsm8k-dev [full_always1] 200/200 | batch 8 7s | avg exit 1.00 | batch loops 1.00 | ETA 0 min
+== done gsm8k-dev [full_always1]: {"n": 200, "gen_tokens": 25427, "avg_exit_per_token": 1.0, "avg_batch_loops": 1.0, "hit_max": 28, "avg_gen_len": 127.1, "minutes": 1.7, "acc_live": 0.325}
+[2026-11-18 01:08:44] EE math500-dev [full_always1]: 100 items, 0 done, 100 to run
+  [2026-11-18 01:09:07] EE math500-dev [full_always1] 16/100 | batch 16 23s | avg exit 1.00 | batch loops 1.00 | ETA 2 min
+  [2026-11-18 01:09:31] EE math500-dev [full_always1] 32/100 | batch 16 23s | avg exit 1.00 | batch loops 1.00 | ETA 2 min
+  [2026-11-18 01:09:54] EE math500-dev [full_always1] 48/100 | batch 16 23s | avg exit 1.00 | batch loops 1.00 | ETA 1 min
+  [2026-11-18 01:10:18] EE math500-dev [full_always1] 64/100 | batch 16 23s | avg exit 1.00 | batch loops 1.00 | ETA 1 min
+  [2026-11-18 01:10:42] EE math500-dev [full_always1] 80/100 | batch 16 24s | avg exit 1.00 | batch loops 1.00 | ETA 0 min
+  [2026-11-18 01:11:10] EE math500-dev [full_always1] 96/100 | batch 16 27s | avg exit 1.00 | batch loops 1.00 | ETA 0 min
+  [2026-11-18 01:11:22] EE math500-dev [full_always1] 100/100 | batch 4 12s | avg exit 1.00 | batch loops 1.00 | ETA 0 min
+== done math500-dev [full_always1]: {"n": 100, "gen_tokens": 40465, "avg_exit_per_token": 1.0, "avg_batch_loops": 1.0, "hit_max": 43, "avg_gen_len": 404.6, "minutes": 2.6, "acc_live": 0.27}
+[2026-11-18 01:11:22] EE mbpp-dev [full_always1]: 100 items, 0 done, 100 to run
+  [2026-11-18 01:11:29] EE mbpp-dev [full_always1] 16/100 | batch 16 7s | avg exit 1.00 | batch loops 1.00 | ETA 1 min
+  [2026-11-18 01:11:36] EE mbpp-dev [full_always1] 32/100 | batch 16 7s | avg exit 1.00 | batch loops 1.00 | ETA 1 min
+  [2026-11-18 01:11:44] EE mbpp-dev [full_always1] 48/100 | batch 16 7s | avg exit 1.00 | batch loops 1.00 | ETA 0 min
+  [2026-11-18 01:11:51] EE mbpp-dev [full_always1] 64/100 | batch 16 7s | avg exit 1.00 | batch loops 1.00 | ETA 0 min
+  [2026-11-18 01:11:59] EE mbpp-dev [full_always1] 80/100 | batch 16 8s | avg exit 1.00 | batch loops 1.00 | ETA 0 min
+  [2026-11-18 01:12:07] EE mbpp-dev [full_always1] 96/100 | batch 16 8s | avg exit 1.00 | batch loops 1.00 | ETA 0 min
+  [2026-11-18 01:12:09] EE mbpp-dev [full_always1] 100/100 | batch 4 2s | avg exit 1.00 | batch loops 1.00 | ETA 0 min
+== done mbpp-dev [full_always1]: {"n": 100, "gen_tokens": 9165, "avg_exit_per_token": 1.0, "avg_batch_loops": 1.0, "hit_max": 13, "avg_gen_len": 91.7, "minutes": 0.8}
+[2026-11-18 01:12:09] EE gsm8k-dev [full_always3]: 200 items, 0 done, 200 to run
+  [2026-11-18 01:12:21] EE gsm8k-dev [full_always3] 16/200 | batch 16 12s | avg exit 3.00 | batch loops 3.00 | ETA 2 min
+  [2026-11-18 01:12:30] EE gsm8k-dev [full_always3] 32/200 | batch 16 9s | avg exit 3.00 | batch loops 3.00 | ETA 2 min
+  [2026-11-18 01:12:39] EE gsm8k-dev [full_always3] 48/200 | batch 16 10s | avg exit 3.00 | batch loops 3.00 | ETA 2 min
+  [2026-11-18 01:12:50] EE gsm8k-dev [full_always3] 64/200 | batch 16 11s | avg exit 3.00 | batch loops 3.00 | ETA 1 min
+  [2026-11-18 01:13:10] EE gsm8k-dev [full_always3] 80/200 | batch 16 20s | avg exit 3.00 | batch loops 3.00 | ETA 2 min
+  [2026-11-18 01:13:22] EE gsm8k-dev [full_always3] 96/200 | batch 16 12s | avg exit 3.00 | batch loops 3.00 | ETA 1 min
+  [2026-11-18 01:13:39] EE gsm8k-dev [full_always3] 112/200 | batch 16 17s | avg exit 3.00 | batch loops 3.00 | ETA 1 min
+  [2026-11-18 01:13:49] EE gsm8k-dev [full_always3] 128/200 | batch 16 10s | avg exit 3.00 | batch loops 3.00 | ETA 1 min
+  [2026-11-18 01:14:09] EE gsm8k-dev [full_always3] 144/200 | batch 16 20s | avg exit 3.00 | batch loops 3.00 | ETA 1 min
+  [2026-11-18 01:14:24] EE gsm8k-dev [full_always3] 160/200 | batch 16 15s | avg exit 3.00 | batch loops 3.00 | ETA 1 min
+  [2026-11-18 01:14:40] EE gsm8k-dev [full_always3] 176/200 | batch 16 16s | avg exit 3.00 | batch loops 3.00 | ETA 0 min
+  [2026-11-18 01:15:02] EE gsm8k-dev [full_always3] 192/200 | batch 16 22s | avg exit 3.00 | batch loops 3.00 | ETA 0 min
+  [2026-11-18 01:15:16] EE gsm8k-dev [full_always3] 200/200 | batch 8 14s | avg exit 3.00 | batch loops 3.00 | ETA 0 min
+== done gsm8k-dev [full_always3]: {"n": 200, "gen_tokens": 22318, "avg_exit_per_token": 3.0, "avg_batch_loops": 3.0, "hit_max": 3, "avg_gen_len": 111.6, "minutes": 3.1, "acc_live": 0.84}
+[2026-11-18 01:15:16] EE math500-dev [full_always3]: 100 items, 0 done, 100 to run
+  [2026-11-18 01:16:04] EE math500-dev [full_always3] 16/100 | batch 16 49s | avg exit 3.00 | batch loops 3.00 | ETA 4 min
+  [2026-11-18 01:16:54] EE math500-dev [full_always3] 32/100 | batch 16 49s | avg exit 3.00 | batch loops 3.00 | ETA 3 min
+  [2026-11-18 01:17:43] EE math500-dev [full_always3] 48/100 | batch 16 50s | avg exit 3.00 | batch loops 3.00 | ETA 3 min
+  [2026-11-18 01:18:34] EE math500-dev [full_always3] 64/100 | batch 16 50s | avg exit 3.00 | batch loops 3.00 | ETA 2 min
+  [2026-11-18 01:19:26] EE math500-dev [full_always3] 80/100 | batch 16 52s | avg exit 3.00 | batch loops 3.00 | ETA 1 min
+  [2026-11-18 01:20:27] EE math500-dev [full_always3] 96/100 | batch 16 60s | avg exit 3.00 | batch loops 3.00 | ETA 0 min
+  [2026-11-18 01:20:59] EE math500-dev [full_always3] 100/100 | batch 4 32s | avg exit 3.00 | batch loops 3.00 | ETA 0 min
+== done math500-dev [full_always3]: {"n": 100, "gen_tokens": 38624, "avg_exit_per_token": 3.0, "avg_batch_loops": 3.0, "hit_max": 38, "avg_gen_len": 386.2, "minutes": 5.7, "acc_live": 0.51}
+[2026-11-18 01:20:59] EE mbpp-dev [full_always3]: 100 items, 0 done, 100 to run
+  [2026-11-18 01:21:15] EE mbpp-dev [full_always3] 16/100 | batch 16 16s | avg exit 3.00 | batch loops 3.00 | ETA 1 min
+  [2026-11-18 01:21:32] EE mbpp-dev [full_always3] 32/100 | batch 16 17s | avg exit 3.00 | batch loops 3.00 | ETA 1 min
+  [2026-11-18 01:21:48] EE mbpp-dev [full_always3] 48/100 | batch 16 17s | avg exit 3.00 | batch loops 3.00 | ETA 1 min
+  [2026-11-18 01:22:05] EE mbpp-dev [full_always3] 64/100 | batch 16 17s | avg exit 3.00 | batch loops 3.00 | ETA 1 min
+  [2026-11-18 01:22:23] EE mbpp-dev [full_always3] 80/100 | batch 16 18s | avg exit 3.00 | batch loops 3.00 | ETA 0 min
+  [2026-11-18 01:22:41] EE mbpp-dev [full_always3] 96/100 | batch 16 18s | avg exit 3.00 | batch loops 3.00 | ETA 0 min
+  [2026-11-18 01:22:53] EE mbpp-dev [full_always3] 100/100 | batch 4 12s | avg exit 3.00 | batch loops 3.00 | ETA 0 min
+== done mbpp-dev [full_always3]: {"n": 100, "gen_tokens": 12731, "avg_exit_per_token": 3.0, "avg_batch_loops": 3.0, "hit_max": 24, "avg_gen_len": 127.3, "minutes": 1.9}
+===== run016_translator_v6_context finished 2026-11-18 01:22:53

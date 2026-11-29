@@ -1,0 +1,119 @@
+{
+  "part": "eval",
+  "status": "done",
+  "start": "2026-11-12 13:42:04",
+  "end": "2026-11-12 14:56:05",
+  "slurm_job_id": "12627",
+  "slurm_job_name": "r011eval",
+  "partition": "rtx",
+  "node": "cn03",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+  "gpu_mem_gb": 23.6,
+  "python": "3.12.9",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "code_fingerprint": "0bb7b97e2f2f",
+  "code_files": {
+    "early_exit.py": "a907a9cc3c0f",
+    "eval_pipeline.py": "088466fed380",
+    "grade_run.py": "512bcdd83256",
+    "grading.py": "7b88facee7b4",
+    "hpc_utils.py": "467d76bfcb6f",
+    "kv_translator.py": "bc06bfe06a88",
+    "ouro_utils.py": "c0cb72ece2c0",
+    "prompts.py": "364a6e3fd7b4",
+    "run_registry.py": "d3bbb2c29b17"
+  },
+  "plan": [
+    [
+      "gsm8k",
+      "conf0.9min2",
+      "full",
+      "copy-forward"
+    ],
+    [
+      "gsm8k",
+      "conf0.9min2",
+      "full",
+      "tr2_r256w"
+    ],
+    [
+      "gsm8k",
+      "conf0.9",
+      "full",
+      "tr2_r256w"
+    ],
+    [
+      "humaneval@instruct",
+      "conf0.9min2",
+      "full",
+      "tr2_r256w"
+    ],
+    [
+      "mbpp",
+      "conf0.9min2",
+      "full",
+      "tr2_r256w"
+    ],
+    [
+      "math500",
+      "conf0.9min2",
+      "full",
+      "tr2_r256w"
+    ],
+    [
+      "humaneval@instruct",
+      "conf0.9",
+      "full",
+      "tr2_r256w"
+    ],
+    [
+      "math500",
+      "conf0.9",
+      "full",
+      "tr2_r256w"
+    ],
+    [
+      "gsm8k",
+      "conf0.9min2",
+      "full",
+      "tr_r128"
+    ],
+    [
+      "gsm8k",
+      "conf0.7min2",
+      "full",
+      "tr2_r256w"
+    ],
+    [
+      "humaneval@instruct",
+      "conf0.9min2",
+      "full",
+      "copy-forward"
+    ],
+    [
+      "mbpp",
+      "conf0.9",
+      "full",
+      "tr2_r256w"
+    ]
+  ],
+  "argv": [
+    "06_runs/hpc/run011_translator_v2.py",
+    "eval"
+  ],
+  "summary_keys": [
+    "gsm8k__full_conf0.7min2_tr2_r256w",
+    "gsm8k__full_conf0.9_tr2_r256w",
+    "gsm8k__full_conf0.9min2",
+    "gsm8k__full_conf0.9min2_tr2_r256w",
+    "gsm8k__full_conf0.9min2_tr_r128",
+    "humaneval@instruct__full_conf0.9_tr2_r256w",
+    "humaneval@instruct__full_conf0.9min2",
+    "humaneval@instruct__full_conf0.9min2_tr2_r256w",
+    "math500__full_conf0.9_tr2_r256w",
+    "math500__full_conf0.9min2_tr2_r256w",
+    "mbpp__full_conf0.9_tr2_r256w",
+    "mbpp__full_conf0.9min2_tr2_r256w"
+  ]
+}

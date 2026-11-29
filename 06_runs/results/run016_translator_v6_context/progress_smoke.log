@@ -1,0 +1,16 @@
+built translator_v6_init.pt from translator_v5_r256e.pt (ctx_dim 64, window 64)
+S0: ContextKVTranslator(tr6_init, rank=256, ctx_dim=64, window=64) | new context params 30.7M (base 378.1M)
+S1 ok: fresh v6 == v5 token for token (3 dev sets x 2 rules x 4 prompts x 48 tokens)
+e2e translator tr6s (init tr6_init) | 408.8M params | files ['s.jsonl'] | train seqs 8 val 4 | 4 steps/epoch x 1 = 2 steps | rules ['conf0.9', 'conf0.9first0.995'] | lr 0.0001
+  val, copy-forward memory (rule conf0.9): {'kl_deep': 0.2472, 'agree_deep': 0.8243, 'agree_all': 0.9542, 'avg_loops': 1.715}
+  val step 0 (init = tr6_init): {'kl_deep': 0.0218, 'agree_deep': 0.9324, 'agree_all': 0.9824, 'avg_loops': 1.673}
+  step 1/2 ep 1 | conf0.9first0.995 | kl 0.0051 | agree deep 1.000 all 1.000 | loops 1.96 | 0.0 min | ETA 0 min
+  val step 1: {'kl_deep': 0.0219, 'agree_deep': 0.9595, 'agree_all': 0.9894, 'avg_loops': 1.683}
+  resume point saved (step 1)
+  val step 2: {'kl_deep': 0.0212, 'agree_deep': 0.9459, 'agree_all': 0.9859, 'avg_loops': 1.683}
+  resume point saved (step 2)
+  val final (step 2): {'kl_deep': 0.0212, 'agree_deep': 0.9459, 'agree_all': 0.9859, 'avg_loops': 1.683} | copy-forward: {'kl_deep': 0.2472, 'agree_deep': 0.8243, 'agree_all': 0.9542, 'avg_loops': 1.715} | skipped batches 0
+saved ~/dl_project/06_runs/results/run016_translator_v6_context/smoke/v6s.pt
+S2 ok: 2 frozen-base training steps (context weights only)
+S3 ok: dev-set eval with v6 (gsm8k-dev / math500-dev / mbpp-dev)
+SMOKE PASSED

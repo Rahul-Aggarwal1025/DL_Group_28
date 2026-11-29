@@ -1,0 +1,9 @@
+on-policy generation (conf0.9first0.995, tr4_r256e): 600 prompts, 0 done, 600 to run
+  on-policy 80/600 | 1.8 min | ETA 12 min
+  on-policy 160/600 | 3.7 min | ETA 10 min
+  on-policy 232/600 | 5.8 min | ETA 9 min
+  on-policy 300/600 | 8.1 min | ETA 8 min
+  on-policy 380/600 | 14.6 min | ETA 8 min
+  on-policy 460/600 | 21.9 min | ETA 7 min
+  on-policy 532/600 | 27.2 min | ETA 3 min
+  on-policy 600/600 | 29.6 min | ETA 0 min

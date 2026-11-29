@@ -1,0 +1,29 @@
+===== smoke_eval start 2026-11-19 11:58:22 | plan [('gsm8k-dev', 'conf0.9', 'full', {'translator': NativeWriter(nm7s, r_enc=128, r_dec=96, exact_first=True)}), ('gsm8k-dev', 'conf0.9first0.995', 'full', {'translator': NativeWriter(nm7s, r_enc=128, r_dec=96, exact_first=True)}), ('gsm8k-dev', 'conf0.9mems', 'full', {'translator': NativeWriter(nm7s, r_enc=128, r_dec=96, exact_first=True)}), ('math500-dev', 'conf0.9', 'full', {'translator': NativeWriter(nm7s, r_enc=128, r_dec=96, exact_first=True)}), ('math500-dev', 'conf0.9first0.995', 'full', {'translator': NativeWriter(nm7s, r_enc=128, r_dec=96, exact_first=True)}), ('math500-dev', 'conf0.9mems', 'full', {'translator': NativeWriter(nm7s, r_enc=128, r_dec=96, exact_first=True)}), ('mbpp-dev', 'conf0.9', 'full', {'translator': NativeWriter(nm7s, r_enc=128, r_dec=96, exact_first=True)}), ('mbpp-dev', 'conf0.9first0.995', 'full', {'translator': NativeWriter(nm7s, r_enc=128, r_dec=96, exact_first=True)}), ('mbpp-dev', 'conf0.9mems', 'full', {'translator': NativeWriter(nm7s, r_enc=128, r_dec=96, exact_first=True)})] | limit 2
+[2026-11-19 11:58:22] EE gsm8k-dev [full_conf0.9_nm7s]: 2 items, 0 done, 2 to run
+  [2026-11-19 11:58:31] EE gsm8k-dev [full_conf0.9_nm7s] 2/2 | batch 2 9s | avg exit 2.06 | batch loops 2.60 | ETA 0 min
+== done gsm8k-dev [full_conf0.9_nm7s]: {"n": 2, "gen_tokens": 253, "avg_exit_per_token": 2.063, "avg_batch_loops": 2.605, "hit_max": 0, "avg_gen_len": 126.5, "minutes": 0.1, "acc_live": 0.5}
+[2026-11-19 11:58:31] EE gsm8k-dev [full_conf0.9first0.995_nm7s]: 2 items, 0 done, 2 to run
+  [2026-11-19 11:58:40] EE gsm8k-dev [full_conf0.9first0.995_nm7s] 2/2 | batch 2 9s | avg exit 2.34 | batch loops 2.83 | ETA 0 min
+== done gsm8k-dev [full_conf0.9first0.995_nm7s]: {"n": 2, "gen_tokens": 255, "avg_exit_per_token": 2.337, "avg_batch_loops": 2.828, "hit_max": 0, "avg_gen_len": 127.5, "minutes": 0.1, "acc_live": 0.5}
+[2026-11-19 11:58:40] EE gsm8k-dev [full_conf0.9mems_nm7s]: 2 items, 0 done, 2 to run
+  [2026-11-19 11:58:47] EE gsm8k-dev [full_conf0.9mems_nm7s] 2/2 | batch 2 7s | avg exit 2.31 | batch loops 2.62 | ETA 0 min
+== done gsm8k-dev [full_conf0.9mems_nm7s]: {"n": 2, "gen_tokens": 201, "avg_exit_per_token": 2.279, "avg_batch_loops": 2.616, "hit_max": 0, "avg_gen_len": 100.5, "minutes": 0.1, "acc_live": 1.0}
+[2026-11-19 11:58:47] EE math500-dev [full_conf0.9_nm7s]: 2 items, 0 done, 2 to run
+  [2026-11-19 11:58:55] EE math500-dev [full_conf0.9_nm7s] 2/2 | batch 2 9s | avg exit 1.75 | batch loops 1.97 | ETA 0 min
+== done math500-dev [full_conf0.9_nm7s]: {"n": 2, "gen_tokens": 254, "avg_exit_per_token": 1.709, "avg_batch_loops": 1.975, "hit_max": 0, "avg_gen_len": 127.0, "minutes": 0.1, "acc_live": 1.0}
+[2026-11-19 11:58:55] EE math500-dev [full_conf0.9first0.995_nm7s]: 2 items, 0 done, 2 to run
+  [2026-11-19 11:59:08] EE math500-dev [full_conf0.9first0.995_nm7s] 2/2 | batch 2 12s | avg exit 1.81 | batch loops 1.82 | ETA 0 min
+== done math500-dev [full_conf0.9first0.995_nm7s]: {"n": 2, "gen_tokens": 306, "avg_exit_per_token": 1.732, "avg_batch_loops": 1.824, "hit_max": 0, "avg_gen_len": 153.0, "minutes": 0.2, "acc_live": 1.0}
+[2026-11-19 11:59:08] EE math500-dev [full_conf0.9mems_nm7s]: 2 items, 0 done, 2 to run
+  [2026-11-19 11:59:17] EE math500-dev [full_conf0.9mems_nm7s] 2/2 | batch 2 9s | avg exit 2.16 | batch loops 2.76 | ETA 0 min
+== done math500-dev [full_conf0.9mems_nm7s]: {"n": 2, "gen_tokens": 269, "avg_exit_per_token": 2.16, "avg_batch_loops": 2.765, "hit_max": 0, "avg_gen_len": 134.5, "minutes": 0.2, "acc_live": 1.0}
+[2026-11-19 11:59:17] EE mbpp-dev [full_conf0.9_nm7s]: 2 items, 0 done, 2 to run
+  [2026-11-19 11:59:30] EE mbpp-dev [full_conf0.9_nm7s] 2/2 | batch 2 14s | avg exit 1.69 | batch loops 1.98 | ETA 0 min
+== done mbpp-dev [full_conf0.9_nm7s]: {"n": 2, "gen_tokens": 424, "avg_exit_per_token": 1.7, "avg_batch_loops": 1.976, "hit_max": 1, "avg_gen_len": 212.0, "minutes": 0.2}
+[2026-11-19 11:59:30] EE mbpp-dev [full_conf0.9first0.995_nm7s]: 2 items, 0 done, 2 to run
+  [2026-11-19 11:59:42] EE mbpp-dev [full_conf0.9first0.995_nm7s] 2/2 | batch 2 12s | avg exit 2.39 | batch loops 2.38 | ETA 0 min
+== done mbpp-dev [full_conf0.9first0.995_nm7s]: {"n": 2, "gen_tokens": 275, "avg_exit_per_token": 2.298, "avg_batch_loops": 2.382, "hit_max": 0, "avg_gen_len": 137.5, "minutes": 0.2}
+[2026-11-19 11:59:42] EE mbpp-dev [full_conf0.9mems_nm7s]: 2 items, 0 done, 2 to run
+  [2026-11-19 11:59:57] EE mbpp-dev [full_conf0.9mems_nm7s] 2/2 | batch 2 15s | avg exit 1.82 | batch loops 2.27 | ETA 0 min
+== done mbpp-dev [full_conf0.9mems_nm7s]: {"n": 2, "gen_tokens": 471, "avg_exit_per_token": 1.824, "avg_batch_loops": 2.267, "hit_max": 1, "avg_gen_len": 235.5, "minutes": 0.3}
+===== smoke_eval finished 2026-11-19 11:59:57

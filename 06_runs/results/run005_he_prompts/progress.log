@@ -1,0 +1,36 @@
+===== run005_he_prompts start 2026-11-02 00:09:00 | GPU NVIDIA GeForce RTX 4060 Laptop GPU | plan [('humaneval@oneshot_indent', 4), ('humaneval@oneshot_codeblock_indent', 4), ('humaneval@instruct', 4)] | limit 40
+[2026-11-02 00:09:00] humaneval@oneshot_indent L4: 40 items, 0 already done, 40 to run
+  [2026-11-02 00:10:19] humaneval@oneshot_indent L4 5/40 | batch 5 79s | 16.3 tok/s | ETA 9 min
+  [2026-11-02 00:11:42] humaneval@oneshot_indent L4 10/40 | batch 5 83s | 14.1 tok/s | ETA 8 min
+  [2026-11-02 00:13:09] humaneval@oneshot_indent L4 15/40 | batch 5 87s | 15.6 tok/s | ETA 7 min
+  [2026-11-02 00:14:34] humaneval@oneshot_indent L4 20/40 | batch 5 85s | 15.5 tok/s | ETA 6 min
+  [2026-11-02 00:16:09] humaneval@oneshot_indent L4 24/40 | batch 4 94s | 14.3 tok/s | ETA 5 min
+  [2026-11-02 00:17:24] humaneval@oneshot_indent L4 28/40 | batch 4 75s | 13.5 tok/s | ETA 4 min
+  [2026-11-02 00:18:08] humaneval@oneshot_indent L4 32/40 | batch 4 44s | 13.6 tok/s | ETA 2 min
+  [2026-11-02 00:18:53] humaneval@oneshot_indent L4 36/40 | batch 4 45s | 14.2 tok/s | ETA 1 min
+  [2026-11-02 00:19:50] humaneval@oneshot_indent L4 39/40 | batch 3 57s | 14.0 tok/s | ETA 0 min
+  [2026-11-02 00:20:30] humaneval@oneshot_indent L4 40/40 | batch 1 40s | 13.6 tok/s | ETA 0 min
+== done humaneval@oneshot_indent L4: {"bench": "humaneval", "loops": 4, "n": 40, "errors": 0, "gen_tokens": 9397, "prompt_tokens": 7669, "hit_max": 29, "avg_gen_len": 234.9, "approx_flops": 167929440000000.0, "wall_minutes": 11.5}
+[2026-11-02 00:20:30] humaneval@oneshot_codeblock_indent L4: 40 items, 0 already done, 40 to run
+  [2026-11-02 00:21:27] humaneval@oneshot_codeblock_indent L4 5/40 | batch 5 57s | 28.3 tok/s | ETA 7 min
+  [2026-11-02 00:22:53] humaneval@oneshot_codeblock_indent L4 10/40 | batch 5 86s | 19.1 tok/s | ETA 7 min
+  [2026-11-02 00:24:26] humaneval@oneshot_codeblock_indent L4 15/40 | batch 5 92s | 17.6 tok/s | ETA 7 min
+  [2026-11-02 00:25:55] humaneval@oneshot_codeblock_indent L4 20/40 | batch 5 89s | 17.1 tok/s | ETA 5 min
+  [2026-11-02 00:27:20] humaneval@oneshot_codeblock_indent L4 24/40 | batch 4 85s | 14.7 tok/s | ETA 5 min
+  [2026-11-02 00:28:45] humaneval@oneshot_codeblock_indent L4 28/40 | batch 4 86s | 13.3 tok/s | ETA 4 min
+  [2026-11-02 00:30:14] humaneval@oneshot_codeblock_indent L4 32/40 | batch 4 89s | 12.9 tok/s | ETA 2 min
+  [2026-11-02 00:31:36] humaneval@oneshot_codeblock_indent L4 36/40 | batch 4 82s | 12.8 tok/s | ETA 1 min
+  [2026-11-02 00:33:03] humaneval@oneshot_codeblock_indent L4 39/40 | batch 3 87s | 12.6 tok/s | ETA 0 min
+  [2026-11-02 00:34:21] humaneval@oneshot_codeblock_indent L4 40/40 | batch 1 78s | 11.8 tok/s | ETA 0 min
+== done humaneval@oneshot_codeblock_indent L4: {"bench": "humaneval", "loops": 4, "n": 40, "errors": 0, "gen_tokens": 9830, "prompt_tokens": 7789, "hit_max": 27, "avg_gen_len": 245.8, "approx_flops": 173370960000000.0, "wall_minutes": 13.9}
+[2026-11-02 00:34:21] humaneval@instruct L4: 40 items, 0 already done, 40 to run
+  [2026-11-02 00:34:44] humaneval@instruct L4 6/40 | batch 6 23s | 11.2 tok/s | ETA 2 min
+  [2026-11-02 00:35:08] humaneval@instruct L4 12/40 | batch 6 24s | 10.8 tok/s | ETA 2 min
+  [2026-11-02 00:35:50] humaneval@instruct L4 17/40 | batch 5 42s | 10.9 tok/s | ETA 2 min
+  [2026-11-02 00:36:20] humaneval@instruct L4 22/40 | batch 5 30s | 11.5 tok/s | ETA 2 min
+  [2026-11-02 00:36:56] humaneval@instruct L4 27/40 | batch 5 36s | 11.8 tok/s | ETA 1 min
+  [2026-11-02 00:37:46] humaneval@instruct L4 32/40 | batch 5 49s | 11.9 tok/s | ETA 1 min
+  [2026-11-02 00:38:34] humaneval@instruct L4 37/40 | batch 5 49s | 12.2 tok/s | ETA 0 min
+  [2026-11-02 00:39:54] humaneval@instruct L4 40/40 | batch 3 80s | 11.7 tok/s | ETA 0 min
+== done humaneval@instruct L4: {"bench": "humaneval", "loops": 4, "n": 40, "errors": 0, "gen_tokens": 3888, "prompt_tokens": 5207, "hit_max": 1, "avg_gen_len": 97.2, "approx_flops": 89494800000000.0, "wall_minutes": 5.5}
+===== run005_he_prompts finished 2026-11-02 00:39:54

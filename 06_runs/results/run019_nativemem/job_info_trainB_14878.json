@@ -1,0 +1,52 @@
+{
+  "part": "trainB",
+  "status": "running",
+  "start": "2026-11-19 14:14:43",
+  "end": null,
+  "slurm_job_id": "14878",
+  "slurm_job_name": "r019trB",
+  "partition": "rtx",
+  "node": "cn03",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+  "gpu_mem_gb": 23.6,
+  "python": "3.12.9",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "code_fingerprint": "84dd5305e20d",
+  "code_files": {
+    "early_exit.py": "9077a96ddfdd",
+    "eval_pipeline.py": "458a73529491",
+    "grade_run.py": "512bcdd83256",
+    "grading.py": "7b88facee7b4",
+    "hpc_utils.py": "467d76bfcb6f",
+    "kv_translator.py": "cbae187f69aa",
+    "native_mem.py": "021d8d11b4bd",
+    "ouro_utils.py": "c0cb72ece2c0",
+    "prompts.py": "2b11c0bade4a",
+    "run_registry.py": "d3bbb2c29b17"
+  },
+  "plan": [
+    "stage B end to end, reader=True",
+    {
+      "reader_rank": 16,
+      "steps": 2000,
+      "seqs_per_step": 4,
+      "max_tokens": 1600,
+      "lr_writer": 0.0001,
+      "lr_reader": 0.0002,
+      "wd": 0.01,
+      "lam_align": 1.0,
+      "lam_kv": 0.1,
+      "ema": 0.995,
+      "val_frac": 0.05,
+      "seed": 0,
+      "eval_every": 400,
+      "ckpt_every": 200,
+      "core_files": 6
+    }
+  ],
+  "argv": [
+    "06_runs/hpc/run019_nativemem.py",
+    "trainB"
+  ]
+}

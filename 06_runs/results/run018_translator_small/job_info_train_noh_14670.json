@@ -1,0 +1,46 @@
+{
+  "part": "train_noh",
+  "status": "failed",
+  "start": "2026-11-19 01:29:54",
+  "end": "2026-11-19 01:56:27",
+  "slurm_job_id": "14670",
+  "slurm_job_name": "r018tr_noh",
+  "partition": "rtx",
+  "node": "cn03",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+  "gpu_mem_gb": 23.6,
+  "python": "3.12.9",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "code_fingerprint": "be63dfbf5f4b",
+  "code_files": {
+    "early_exit.py": "ab27a87cd1a0",
+    "eval_pipeline.py": "458a73529491",
+    "grade_run.py": "512bcdd83256",
+    "grading.py": "7b88facee7b4",
+    "hpc_utils.py": "467d76bfcb6f",
+    "kv_translator.py": "31bc6974f4d6",
+    "ouro_utils.py": "c0cb72ece2c0",
+    "prompts.py": "2b11c0bade4a",
+    "run_registry.py": "d3bbb2c29b17"
+  },
+  "plan": [
+    "train noh translator from v5 ({'rank': 256, 'use_h': False, 'name': 'tr7h_r256nh'})",
+    {
+      "epochs": 2,
+      "max_steps": 1500,
+      "seqs_per_step": 4,
+      "max_tokens": 1600,
+      "lr": 0.0001,
+      "val_frac": 0.05,
+      "seed": 0,
+      "eval_every": 250,
+      "ckpt_every": 250
+    }
+  ],
+  "argv": [
+    "06_runs/hpc/run018_translator_small.py",
+    "train:noh"
+  ],
+  "error": "OSError(122, 'Disk quota exceeded')"
+}

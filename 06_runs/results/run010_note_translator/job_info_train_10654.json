@@ -1,0 +1,71 @@
+{
+  "part": "train",
+  "status": "done",
+  "start": "2026-11-05 01:32:03",
+  "end": "2026-11-05 01:55:04",
+  "slurm_job_id": "10654",
+  "slurm_job_name": "r010train",
+  "partition": "rtx",
+  "node": "cn03",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+  "gpu_mem_gb": 23.6,
+  "python": "3.12.9",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "code_fingerprint": "8d97a37fafa2",
+  "code_files": {
+    "early_exit.py": "3daae132ce68",
+    "eval_pipeline.py": "088466fed380",
+    "grade_run.py": "512bcdd83256",
+    "grading.py": "7b88facee7b4",
+    "hpc_utils.py": "467d76bfcb6f",
+    "kv_translator.py": "1e3b2dd17aa0",
+    "ouro_utils.py": "c0cb72ece2c0",
+    "prompts.py": "364a6e3fd7b4",
+    "run_registry.py": "d3bbb2c29b17"
+  },
+  "plan": [
+    "train translator",
+    {
+      "rank": 128,
+      "epochs": 4,
+      "seqs_per_step": 8,
+      "tokens_per_step": 1024,
+      "lr": 0.001,
+      "val_frac": 0.05,
+      "seed": 0,
+      "eval_every": 200
+    }
+  ],
+  "argv": [
+    "06_runs/hpc/run010_note_translator.py",
+    "train"
+  ],
+  "final_val": {
+    "step": 1236,
+    "1->2": [
+      0.4575,
+      0.5635
+    ],
+    "1->3": [
+      0.4578,
+      0.56
+    ],
+    "1->4": [
+      0.4455,
+      0.5442
+    ],
+    "2->3": [
+      0.5617,
+      0.6596
+    ],
+    "2->4": [
+      0.5508,
+      0.6464
+    ],
+    "3->4": [
+      0.6147,
+      0.7071
+    ]
+  }
+}

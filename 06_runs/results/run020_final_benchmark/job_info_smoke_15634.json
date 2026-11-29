@@ -1,0 +1,35 @@
+{
+  "part": "smoke",
+  "status": "done",
+  "start": "2026-11-22 17:20:31",
+  "end": "2026-11-22 17:24:29",
+  "slurm_job_id": "15634",
+  "slurm_job_name": "r020smoke",
+  "partition": "rtx",
+  "node": "cn03",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+  "gpu_mem_gb": 23.6,
+  "python": "3.12.9",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "code_fingerprint": "84dd5305e20d",
+  "code_files": {
+    "early_exit.py": "9077a96ddfdd",
+    "eval_pipeline.py": "458a73529491",
+    "grade_run.py": "512bcdd83256",
+    "grading.py": "7b88facee7b4",
+    "hpc_utils.py": "467d76bfcb6f",
+    "kv_translator.py": "cbae187f69aa",
+    "native_mem.py": "021d8d11b4bd",
+    "ouro_utils.py": "c0cb72ece2c0",
+    "prompts.py": "2b11c0bade4a",
+    "run_registry.py": "d3bbb2c29b17"
+  },
+  "plan": [
+    "smoke test of Run 020 (final benchmark)"
+  ],
+  "argv": [
+    "06_runs/hpc/run020_final_benchmark.py",
+    "smoke"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "humaneval@instruct_L4": {
+    "n": 39,
+    "pass@1_base": 0.9231,
+    "pass@1_plus": 0.8462,
+    "avg_gen_len": 91.5,
+    "hit_max": 0
+  },
+  "humaneval@oneshot_codeblock_indent_L4": {
+    "n": 39,
+    "pass@1_base": 0.4103,
+    "pass@1_plus": 0.3846,
+    "avg_gen_len": 243.8,
+    "hit_max": 26
+  },
+  "humaneval@oneshot_indent_L4": {
+    "n": 39,
+    "pass@1_base": 0.2821,
+    "pass@1_plus": 0.2564,
+    "avg_gen_len": 232.7,
+    "hit_max": 28
+  }
+}

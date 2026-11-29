@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.14.1+cu130",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "n_per_bench": 20,
+  "batch_size": 1
+ },
+ "translator_share": {
+  "tiny": 0.453,
+  "v5": 0.4623
+ },
+ "configs": {
+  "always1": {
+   "prompts": 40,
+   "tokens": 4582,
+   "seconds": 365.8,
+   "tok_per_s": 12.52,
+   "ms_per_token": 79.84,
+   "avg_exit": 1.0,
+   "speedup_vs_always4": 1.722
+  },
+  "always2": {
+   "prompts": 40,
+   "tokens": 4815,
+   "seconds": 749.0,
+   "tok_per_s": 6.43,
+   "ms_per_token": 155.55,
+   "avg_exit": 2.0,
+   "speedup_vs_always4": 0.884
+  },
+  "always3": {
+   "prompts": 40,
+   "tokens": 4205,
+   "seconds": 892.1,
+   "tok_per_s": 4.71,
+   "ms_per_token": 212.16,
+   "avg_exit": 3.0,
+   "speedup_vs_always4": 0.648
+  },
+  "always4": {
+   "prompts": 40,
+   "tokens": 4299,
+   "seconds": 591.1,
+   "tok_per_s": 7.27,
+   "ms_per_token": 137.5,
+   "avg_exit": 4.0,
+   "speedup_vs_always4": 1.0
+  },
+  "copyfwd_conf0.9": {
+   "prompts": 40,
+   "tokens": 5083,
+   "seconds": 338.7,
+   "tok_per_s": 15.01,
+   "ms_per_token": 66.64,
+   "avg_exit": 1.87,
+   "speedup_vs_always4": 2.063
+  },
+  "tiny_conf0.9": {
+   "prompts": 40,
+   "tokens": 4133,
+   "seconds": 693.3,
+   "tok_per_s": 5.96,
+   "ms_per_token": 167.75,
+   "avg_exit": 1.958,
+   "speedup_vs_always4": 0.82
+  },
+  "tiny_strict": {
+   "prompts": 40,
+   "tokens": 3872,
+   "seconds": 1062.7,
+   "tok_per_s": 3.64,
+   "ms_per_token": 274.45,
+   "avg_exit": 2.21,
+   "speedup_vs_always4": 0.501
+  },
+  "v5_conf0.9": {
+   "prompts": 40,
+   "tokens": 4468,
+   "seconds": 1232.6,
+   "tok_per_s": 3.62,
+   "ms_per_token": 275.87,
+   "avg_exit": 1.972,
+   "speedup_vs_always4": 0.498
+  },
+  "v5_strict": {
+   "prompts": 40,
+   "tokens": 4280,
+   "seconds": 1215.5,
+   "tok_per_s": 3.52,
+   "ms_per_token": 284.0,
+   "avg_exit": 2.168,
+   "speedup_vs_always4": 0.484
+  }
+ }
+}

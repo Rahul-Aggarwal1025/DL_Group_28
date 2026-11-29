@@ -1,0 +1,31 @@
+{
+  "gsm8k-dev__full_conf0.9first0.995_tr4_r256e": {
+    "n": 2,
+    "gen_tokens": 24,
+    "avg_exit_per_token": 2.708,
+    "avg_batch_loops": 3.182,
+    "hit_max": 2,
+    "avg_gen_len": 12.0,
+    "minutes": 0.0,
+    "acc_live": 0.0
+  },
+  "math500-dev__full_conf0.9_tr4_r256e": {
+    "n": 2,
+    "gen_tokens": 24,
+    "avg_exit_per_token": 2.209,
+    "avg_batch_loops": 2.636,
+    "hit_max": 2,
+    "avg_gen_len": 12.0,
+    "minutes": 0.0,
+    "acc_live": 0.0
+  },
+  "mbpp-dev__full_always2": {
+    "n": 2,
+    "gen_tokens": 24,
+    "avg_exit_per_token": 2.0,
+    "avg_batch_loops": 2.0,
+    "hit_max": 2,
+    "avg_gen_len": 12.0,
+    "minutes": 0.0
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "humaneval@instruct_L4": {
+    "bench": "humaneval",
+    "loops": 4,
+    "n": 164,
+    "errors": 0,
+    "gen_tokens": 19105,
+    "prompt_tokens": 26896,
+    "hit_max": 12,
+    "avg_gen_len": 116.5,
+    "approx_flops": 452649840000000.0,
+    "wall_minutes": 33.3
+  },
+  "humaneval@instruct_L2": {
+    "bench": "humaneval",
+    "loops": 2,
+    "n": 164,
+    "errors": 0,
+    "gen_tokens": 21823,
+    "prompt_tokens": 26896,
+    "hit_max": 15,
+    "avg_gen_len": 133.1,
+    "approx_flops": 239697480000000.0,
+    "wall_minutes": 11.0
+  },
+  "humaneval@instruct_L1": {
+    "bench": "humaneval",
+    "loops": 1,
+    "n": 164,
+    "errors": 0,
+    "gen_tokens": 25825,
+    "prompt_tokens": 26896,
+    "hit_max": 25,
+    "avg_gen_len": 157.5,
+    "approx_flops": 129693660000000.0,
+    "wall_minutes": 6.2
+  },
+  "humaneval@instruct_L3": {
+    "bench": "humaneval",
+    "loops": 3,
+    "n": 164,
+    "errors": 0,
+    "gen_tokens": 19510,
+    "prompt_tokens": 26896,
+    "hit_max": 14,
+    "avg_gen_len": 119.0,
+    "approx_flops": 342476280000000.0,
+    "wall_minutes": 11.6
+  }
+}

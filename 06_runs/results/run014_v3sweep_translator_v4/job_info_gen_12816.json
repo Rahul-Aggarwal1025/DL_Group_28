@@ -1,0 +1,36 @@
+{
+  "part": "gen",
+  "status": "done",
+  "start": "2026-11-12 22:08:35",
+  "end": "2026-11-12 22:45:52",
+  "slurm_job_id": "12816",
+  "slurm_job_name": "r014gen",
+  "partition": "rtx",
+  "node": "cn03",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+  "gpu_mem_gb": 23.6,
+  "python": "3.12.9",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "code_fingerprint": "367c9b306606",
+  "code_files": {
+    "early_exit.py": "847a06dc98b2",
+    "eval_pipeline.py": "088466fed380",
+    "grade_run.py": "512bcdd83256",
+    "grading.py": "7b88facee7b4",
+    "hpc_utils.py": "467d76bfcb6f",
+    "kv_translator.py": "713ad2042742",
+    "ouro_utils.py": "c0cb72ece2c0",
+    "prompts.py": "364a6e3fd7b4",
+    "run_registry.py": "d3bbb2c29b17"
+  },
+  "plan": [
+    "generate 4-loop MATH-train training text",
+    "translator_train_math.jsonl"
+  ],
+  "argv": [
+    "06_runs/hpc/run014_v3sweep_translator_v4.py",
+    "gen"
+  ],
+  "n_rows": 800
+}

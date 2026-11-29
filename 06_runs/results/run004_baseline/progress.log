@@ -1,0 +1,1030 @@
+===== run004_baseline start 2026-11-01 17:34:19 | GPU NVIDIA GeForce RTX 4060 Laptop GPU | plan [('gsm8k', 4), ('math500', 4), ('mbpp', 4), ('humaneval@codeblock', 4), ('humaneval@codeblock_indent', 4), ('humaneval@indent', 4), ('humaneval@raw', 4), ('gsm8k', 2), ('math500', 2), ('mbpp', 2), ('humaneval@codeblock', 2), ('humaneval@codeblock_indent', 2), ('humaneval@indent', 2), ('humaneval@raw', 2), ('gsm8k', 1), ('math500', 1), ('mbpp', 1), ('humaneval@codeblock', 1), ('humaneval@codeblock_indent', 1), ('humaneval@indent', 1), ('humaneval@raw', 1), ('gsm8k', 3), ('math500', 3), ('mbpp', 3), ('humaneval@codeblock', 3), ('humaneval@codeblock_indent', 3), ('humaneval@indent', 3), ('humaneval@raw', 3)] | limit None
+[2026-11-01 17:34:19] gsm8k L4: 300 items, 0 already done, 300 to run
+  [2026-11-01 17:34:55] gsm8k L4 9/300 | batch 9 36s | 19.1 tok/s | ETA 19 min
+  [2026-11-01 17:35:37] gsm8k L4 18/300 | batch 9 41s | 19.1 tok/s | ETA 20 min
+  [2026-11-01 17:35:57] gsm8k L4 27/300 | batch 9 21s | 21.4 tok/s | ETA 17 min
+  [2026-11-01 17:36:41] gsm8k L4 36/300 | batch 9 44s | 21.0 tok/s | ETA 17 min
+  [2026-11-01 17:37:23] gsm8k L4 45/300 | batch 9 42s | 21.0 tok/s | ETA 17 min
+  [2026-11-01 17:37:42] gsm8k L4 54/300 | batch 9 18s | 23.2 tok/s | ETA 15 min
+  [2026-11-01 17:38:03] gsm8k L4 63/300 | batch 9 21s | 25.4 tok/s | ETA 14 min
+  [2026-11-01 17:38:18] gsm8k L4 72/300 | batch 9 15s | 27.0 tok/s | ETA 13 min
+  [2026-11-01 17:38:39] gsm8k L4 81/300 | batch 9 21s | 28.0 tok/s | ETA 12 min
+  [2026-11-01 17:38:53] gsm8k L4 89/300 | batch 8 14s | 28.7 tok/s | ETA 11 min
+  [2026-11-01 17:39:16] gsm8k L4 97/300 | batch 8 23s | 29.3 tok/s | ETA 10 min
+  [2026-11-01 17:39:40] gsm8k L4 105/300 | batch 8 24s | 29.9 tok/s | ETA 10 min
+  [2026-11-01 17:39:55] gsm8k L4 113/300 | batch 8 15s | 30.7 tok/s | ETA 9 min
+  [2026-11-01 17:40:18] gsm8k L4 121/300 | batch 8 23s | 31.2 tok/s | ETA 9 min
+  [2026-11-01 17:40:41] gsm8k L4 129/300 | batch 8 23s | 31.9 tok/s | ETA 8 min
+  [2026-11-01 17:41:16] gsm8k L4 137/300 | batch 8 35s | 31.5 tok/s | ETA 8 min
+  [2026-11-01 17:41:40] gsm8k L4 145/300 | batch 8 24s | 32.0 tok/s | ETA 8 min
+  [2026-11-01 17:41:58] gsm8k L4 153/300 | batch 8 18s | 32.5 tok/s | ETA 7 min
+  [2026-11-01 17:42:33] gsm8k L4 161/300 | batch 8 35s | 32.1 tok/s | ETA 7 min
+  [2026-11-01 17:43:00] gsm8k L4 169/300 | batch 8 27s | 32.4 tok/s | ETA 7 min
+  [2026-11-01 17:43:22] gsm8k L4 177/300 | batch 8 22s | 32.8 tok/s | ETA 6 min
+  [2026-11-01 17:43:42] gsm8k L4 185/300 | batch 8 20s | 33.3 tok/s | ETA 6 min
+  [2026-11-01 17:44:04] gsm8k L4 193/300 | batch 8 22s | 33.5 tok/s | ETA 5 min
+  [2026-11-01 17:44:22] gsm8k L4 201/300 | batch 8 18s | 33.7 tok/s | ETA 5 min
+  [2026-11-01 17:45:02] gsm8k L4 209/300 | batch 8 39s | 33.5 tok/s | ETA 5 min
+  [2026-11-01 17:45:28] gsm8k L4 217/300 | batch 8 26s | 33.5 tok/s | ETA 4 min
+  [2026-11-01 17:45:57] gsm8k L4 225/300 | batch 8 29s | 33.7 tok/s | ETA 4 min
+  [2026-11-01 17:46:24] gsm8k L4 233/300 | batch 8 27s | 33.7 tok/s | ETA 3 min
+  [2026-11-01 17:46:57] gsm8k L4 241/300 | batch 8 34s | 33.8 tok/s | ETA 3 min
+  [2026-11-01 17:47:24] gsm8k L4 249/300 | batch 8 27s | 34.1 tok/s | ETA 3 min
+  [2026-11-01 17:47:47] gsm8k L4 257/300 | batch 8 23s | 34.3 tok/s | ETA 2 min
+  [2026-11-01 17:48:17] gsm8k L4 265/300 | batch 8 30s | 34.3 tok/s | ETA 2 min
+  [2026-11-01 17:49:05] gsm8k L4 273/300 | batch 8 48s | 33.8 tok/s | ETA 1 min
+  [2026-11-01 17:49:25] gsm8k L4 280/300 | batch 7 20s | 34.0 tok/s | ETA 1 min
+  [2026-11-01 17:49:53] gsm8k L4 287/300 | batch 7 28s | 34.0 tok/s | ETA 1 min
+  [2026-11-01 17:50:28] gsm8k L4 294/300 | batch 7 34s | 34.1 tok/s | ETA 0 min
+  [2026-11-01 17:51:03] gsm8k L4 300/300 | batch 6 35s | 33.8 tok/s | ETA 0 min
+== done gsm8k L4: {"bench": "gsm8k", "loops": 4, "n": 300, "errors": 0, "gen_tokens": 33972, "prompt_tokens": 54187, "hit_max": 6, "avg_gen_len": 113.2, "approx_flops": 867484560000000.0, "acc_live": 0.8833, "wall_minutes": 16.7}
+[2026-11-01 17:51:03] math500 L4: 100 items, 0 already done, 100 to run
+  [2026-11-01 17:52:27] math500 L4 6/100 | batch 6 84s | 13.6 tok/s | ETA 22 min
+  [2026-11-01 17:53:06] math500 L4 12/100 | batch 6 39s | 16.4 tok/s | ETA 15 min
+  [2026-11-01 17:54:23] math500 L4 18/100 | batch 6 77s | 19.5 tok/s | ETA 15 min
+  [2026-11-01 17:55:10] math500 L4 24/100 | batch 6 46s | 22.3 tok/s | ETA 13 min
+  [2026-11-01 17:56:39] math500 L4 30/100 | batch 6 89s | 22.3 tok/s | ETA 13 min
+  [2026-11-01 17:58:10] math500 L4 36/100 | batch 6 90s | 21.0 tok/s | ETA 13 min
+  [2026-11-01 17:59:10] math500 L4 41/100 | batch 5 60s | 21.6 tok/s | ETA 12 min
+  [2026-11-01 17:59:54] math500 L4 46/100 | batch 5 44s | 21.9 tok/s | ETA 10 min
+  [2026-11-01 18:01:07] math500 L4 51/100 | batch 5 73s | 22.0 tok/s | ETA 10 min
+  [2026-11-01 18:02:18] math500 L4 56/100 | batch 5 71s | 22.4 tok/s | ETA 9 min
+  [2026-11-01 18:03:29] math500 L4 61/100 | batch 5 71s | 22.9 tok/s | ETA 8 min
+  [2026-11-01 18:04:43] math500 L4 66/100 | batch 5 74s | 23.5 tok/s | ETA 7 min
+  [2026-11-01 18:05:56] math500 L4 71/100 | batch 5 73s | 23.7 tok/s | ETA 6 min
+  [2026-11-01 18:06:57] math500 L4 76/100 | batch 5 61s | 23.7 tok/s | ETA 5 min
+  [2026-11-01 18:08:13] math500 L4 81/100 | batch 5 76s | 24.1 tok/s | ETA 4 min
+  [2026-11-01 18:09:40] math500 L4 86/100 | batch 5 87s | 24.5 tok/s | ETA 3 min
+  [2026-11-01 18:10:50] math500 L4 90/100 | batch 4 70s | 24.3 tok/s | ETA 2 min
+  [2026-11-01 18:12:00] math500 L4 94/100 | batch 4 70s | 24.6 tok/s | ETA 1 min
+  [2026-11-01 18:13:12] math500 L4 98/100 | batch 4 71s | 24.6 tok/s | ETA 0 min
+  [2026-11-01 18:14:21] math500 L4 100/100 | batch 2 69s | 24.0 tok/s | ETA 0 min
+== done math500 L4: {"bench": "math500", "loops": 4, "n": 100, "errors": 0, "gen_tokens": 33481, "prompt_tokens": 15652, "hit_max": 29, "avg_gen_len": 334.8, "approx_flops": 483468720000000.0, "acc_live": 0.56, "wall_minutes": 23.3}
+[2026-11-01 18:14:21] mbpp L4: 150 items, 0 already done, 150 to run
+  [2026-11-01 18:15:06] mbpp L4 13/150 | batch 13 45s | 35.7 tok/s | ETA 8 min
+  [2026-11-01 18:15:50] mbpp L4 26/150 | batch 13 44s | 30.0 tok/s | ETA 7 min
+  [2026-11-01 18:16:29] mbpp L4 38/150 | batch 12 39s | 35.0 tok/s | ETA 6 min
+  [2026-11-01 18:17:08] mbpp L4 50/150 | batch 12 38s | 34.9 tok/s | ETA 6 min
+  [2026-11-01 18:17:48] mbpp L4 62/150 | batch 12 40s | 34.0 tok/s | ETA 5 min
+  [2026-11-01 18:18:27] mbpp L4 74/150 | batch 12 39s | 35.7 tok/s | ETA 4 min
+  [2026-11-01 18:19:08] mbpp L4 86/150 | batch 12 41s | 37.9 tok/s | ETA 4 min
+  [2026-11-01 18:19:52] mbpp L4 98/150 | batch 12 43s | 37.5 tok/s | ETA 3 min
+  [2026-11-01 18:20:32] mbpp L4 109/150 | batch 11 40s | 37.4 tok/s | ETA 2 min
+  [2026-11-01 18:21:12] mbpp L4 120/150 | batch 11 40s | 38.0 tok/s | ETA 2 min
+  [2026-11-01 18:22:03] mbpp L4 131/150 | batch 11 51s | 37.8 tok/s | ETA 1 min
+  [2026-11-01 18:22:40] mbpp L4 141/150 | batch 10 36s | 37.1 tok/s | ETA 1 min
+  [2026-11-01 18:23:49] mbpp L4 149/150 | batch 8 68s | 34.7 tok/s | ETA 0 min
+  [2026-11-01 18:24:54] mbpp L4 150/150 | batch 1 65s | 31.5 tok/s | ETA 0 min
+== done mbpp L4: {"bench": "mbpp", "loops": 4, "n": 150, "errors": 0, "gen_tokens": 19921, "prompt_tokens": 8303, "hit_max": 32, "avg_gen_len": 132.8, "approx_flops": 277724160000000.0, "wall_minutes": 10.6}
+[2026-11-01 18:24:55] humaneval@codeblock L4: 164 items, 0 already done, 164 to run
+  [2026-11-01 18:24:58] humaneval@codeblock L4 9/164 | batch 9 3s | 3.2 tok/s | ETA 1 min
+  [2026-11-01 18:25:00] humaneval@codeblock L4 18/164 | batch 9 3s | 3.3 tok/s | ETA 1 min
+  [2026-11-01 18:25:04] humaneval@codeblock L4 27/164 | batch 9 4s | 3.2 tok/s | ETA 1 min
+  [2026-11-01 18:25:07] humaneval@codeblock L4 36/164 | batch 9 3s | 3.1 tok/s | ETA 1 min
+  [2026-11-01 18:25:20] humaneval@codeblock L4 45/164 | batch 9 13s | 3.3 tok/s | ETA 1 min
+  [2026-11-01 18:25:23] humaneval@codeblock L4 53/164 | batch 8 3s | 3.3 tok/s | ETA 1 min
+  [2026-11-01 18:25:26] humaneval@codeblock L4 61/164 | batch 8 3s | 3.3 tok/s | ETA 1 min
+  [2026-11-01 18:25:29] humaneval@codeblock L4 69/164 | batch 8 3s | 3.2 tok/s | ETA 1 min
+  [2026-11-01 18:25:32] humaneval@codeblock L4 77/164 | batch 8 3s | 3.2 tok/s | ETA 1 min
+  [2026-11-01 18:25:34] humaneval@codeblock L4 85/164 | batch 8 2s | 3.2 tok/s | ETA 1 min
+  [2026-11-01 18:25:38] humaneval@codeblock L4 93/164 | batch 8 4s | 3.2 tok/s | ETA 1 min
+  [2026-11-01 18:25:42] humaneval@codeblock L4 101/164 | batch 8 4s | 3.1 tok/s | ETA 0 min
+  [2026-11-01 18:25:45] humaneval@codeblock L4 109/164 | batch 8 3s | 3.1 tok/s | ETA 0 min
+  [2026-11-01 18:25:48] humaneval@codeblock L4 116/164 | batch 7 3s | 3.1 tok/s | ETA 0 min
+  [2026-11-01 18:26:25] humaneval@codeblock L4 123/164 | batch 7 36s | 3.2 tok/s | ETA 1 min
+  [2026-11-01 18:26:28] humaneval@codeblock L4 130/164 | batch 7 3s | 3.1 tok/s | ETA 0 min
+  [2026-11-01 18:26:31] humaneval@codeblock L4 137/164 | batch 7 3s | 3.1 tok/s | ETA 0 min
+  [2026-11-01 18:26:34] humaneval@codeblock L4 143/164 | batch 6 3s | 3.1 tok/s | ETA 0 min
+  [2026-11-01 18:26:38] humaneval@codeblock L4 149/164 | batch 6 4s | 3.0 tok/s | ETA 0 min
+  [2026-11-01 18:26:42] humaneval@codeblock L4 155/164 | batch 6 4s | 3.0 tok/s | ETA 0 min
+  [2026-11-01 18:26:45] humaneval@codeblock L4 160/164 | batch 5 3s | 3.0 tok/s | ETA 0 min
+  [2026-11-01 18:26:49] humaneval@codeblock L4 164/164 | batch 4 3s | 2.9 tok/s | ETA 0 min
+== done humaneval@codeblock L4: {"bench": "humaneval", "loops": 4, "n": 164, "errors": 0, "gen_tokens": 336, "prompt_tokens": 23288, "hit_max": 0, "avg_gen_len": 2.0, "approx_flops": 232460160000000.0, "wall_minutes": 1.9}
+[2026-11-01 18:26:49] humaneval@codeblock_indent L4: 164 items, 0 already done, 164 to run
+  [2026-11-01 18:27:27] humaneval@codeblock_indent L4 9/164 | batch 9 38s | 3.8 tok/s | ETA 11 min
+  [2026-11-01 18:28:12] humaneval@codeblock_indent L4 18/164 | batch 9 45s | 5.0 tok/s | ETA 11 min
+  [2026-11-01 18:28:24] humaneval@codeblock_indent L4 27/164 | batch 9 11s | 5.2 tok/s | ETA 8 min
+  [2026-11-01 18:29:15] humaneval@codeblock_indent L4 36/164 | batch 9 51s | 6.4 tok/s | ETA 9 min
+  [2026-11-01 18:29:41] humaneval@codeblock_indent L4 45/164 | batch 9 26s | 6.6 tok/s | ETA 8 min
+  [2026-11-01 18:30:14] humaneval@codeblock_indent L4 53/164 | batch 8 33s | 6.7 tok/s | ETA 7 min
+  [2026-11-01 18:31:05] humaneval@codeblock_indent L4 61/164 | batch 8 52s | 7.9 tok/s | ETA 7 min
+  [2026-11-01 18:32:11] humaneval@codeblock_indent L4 69/164 | batch 8 65s | 7.3 tok/s | ETA 7 min
+  [2026-11-01 18:32:46] humaneval@codeblock_indent L4 77/164 | batch 8 35s | 7.2 tok/s | ETA 7 min
+  [2026-11-01 18:33:26] humaneval@codeblock_indent L4 85/164 | batch 8 40s | 7.1 tok/s | ETA 6 min
+  [2026-11-01 18:34:29] humaneval@codeblock_indent L4 93/164 | batch 8 63s | 7.1 tok/s | ETA 6 min
+  [2026-11-01 18:35:24] humaneval@codeblock_indent L4 101/164 | batch 8 55s | 7.3 tok/s | ETA 5 min
+  [2026-11-01 18:36:29] humaneval@codeblock_indent L4 109/164 | batch 8 65s | 7.5 tok/s | ETA 5 min
+  [2026-11-01 18:37:05] humaneval@codeblock_indent L4 116/164 | batch 7 36s | 7.4 tok/s | ETA 4 min
+  [2026-11-01 18:37:53] humaneval@codeblock_indent L4 123/164 | batch 7 48s | 7.6 tok/s | ETA 4 min
+  [2026-11-01 18:38:57] humaneval@codeblock_indent L4 130/164 | batch 7 64s | 7.5 tok/s | ETA 3 min
+  [2026-11-01 18:39:54] humaneval@codeblock_indent L4 137/164 | batch 7 57s | 7.4 tok/s | ETA 3 min
+  [2026-11-01 18:40:17] humaneval@codeblock_indent L4 143/164 | batch 6 23s | 7.4 tok/s | ETA 2 min
+  [2026-11-01 18:41:50] humaneval@codeblock_indent L4 149/164 | batch 6 93s | 7.8 tok/s | ETA 2 min
+  [2026-11-01 18:43:28] humaneval@codeblock_indent L4 155/164 | batch 6 98s | 7.9 tok/s | ETA 1 min
+  [2026-11-01 18:45:03] humaneval@codeblock_indent L4 160/164 | batch 5 95s | 7.9 tok/s | ETA 0 min
+  [2026-11-01 18:45:47] humaneval@codeblock_indent L4 164/164 | batch 4 44s | 7.8 tok/s | ETA 0 min
+== done humaneval@codeblock_indent L4: {"bench": "humaneval", "loops": 4, "n": 164, "errors": 0, "gen_tokens": 8875, "prompt_tokens": 23288, "hit_max": 2, "avg_gen_len": 54.1, "approx_flops": 316483920000000.0, "wall_minutes": 19.0}
+[2026-11-01 18:45:47] humaneval@indent L4: 164 items, 0 already done, 164 to run
+  [2026-11-01 18:46:30] humaneval@indent L4 10/164 | batch 10 43s | 5.3 tok/s | ETA 11 min
+  [2026-11-01 18:46:34] humaneval@indent L4 19/164 | batch 9 3s | 5.5 tok/s | ETA 6 min
+  [2026-11-01 18:47:07] humaneval@indent L4 28/164 | batch 9 33s | 5.0 tok/s | ETA 6 min
+  [2026-11-01 18:47:39] humaneval@indent L4 37/164 | batch 9 32s | 4.9 tok/s | ETA 6 min
+  [2026-11-01 18:48:08] humaneval@indent L4 46/164 | batch 9 29s | 5.3 tok/s | ETA 6 min
+  [2026-11-01 18:48:58] humaneval@indent L4 54/164 | batch 8 50s | 5.8 tok/s | ETA 6 min
+  [2026-11-01 18:49:34] humaneval@indent L4 62/164 | batch 8 35s | 6.0 tok/s | ETA 6 min
+  [2026-11-01 18:50:41] humaneval@indent L4 70/164 | batch 8 67s | 6.4 tok/s | ETA 7 min
+  [2026-11-01 18:51:43] humaneval@indent L4 78/164 | batch 8 62s | 6.2 tok/s | ETA 7 min
+  [2026-11-01 18:52:18] humaneval@indent L4 86/164 | batch 8 35s | 6.5 tok/s | ETA 6 min
+  [2026-11-01 18:52:52] humaneval@indent L4 94/164 | batch 8 34s | 6.5 tok/s | ETA 5 min
+  [2026-11-01 18:53:50] humaneval@indent L4 102/164 | batch 8 58s | 6.7 tok/s | ETA 5 min
+  [2026-11-01 18:55:02] humaneval@indent L4 110/164 | batch 8 72s | 6.9 tok/s | ETA 5 min
+  [2026-11-01 18:55:34] humaneval@indent L4 117/164 | batch 7 31s | 6.8 tok/s | ETA 4 min
+  [2026-11-01 18:56:41] humaneval@indent L4 124/164 | batch 7 67s | 7.0 tok/s | ETA 4 min
+  [2026-11-01 18:58:18] humaneval@indent L4 131/164 | batch 7 97s | 7.1 tok/s | ETA 3 min
+  [2026-11-01 18:59:56] humaneval@indent L4 138/164 | batch 7 98s | 6.9 tok/s | ETA 3 min
+  [2026-11-01 19:00:39] humaneval@indent L4 145/164 | batch 7 43s | 6.9 tok/s | ETA 2 min
+  [2026-11-01 19:01:28] humaneval@indent L4 151/164 | batch 6 49s | 7.1 tok/s | ETA 1 min
+  [2026-11-01 19:03:09] humaneval@indent L4 157/164 | batch 6 100s | 7.2 tok/s | ETA 1 min
+  [2026-11-01 19:04:10] humaneval@indent L4 162/164 | batch 5 61s | 7.1 tok/s | ETA 0 min
+  [2026-11-01 19:04:30] humaneval@indent L4 164/164 | batch 2 20s | 7.1 tok/s | ETA 0 min
+== done humaneval@indent L4: {"bench": "humaneval", "loops": 4, "n": 164, "errors": 0, "gen_tokens": 7914, "prompt_tokens": 22841, "hit_max": 3, "avg_gen_len": 48.3, "approx_flops": 302629200000000.0, "wall_minutes": 18.7}
+[2026-11-01 19:04:30] humaneval@raw L4: 164 items, 0 already done, 164 to run
+  [2026-11-01 19:04:33] humaneval@raw L4 10/164 | batch 10 3s | 6.0 tok/s | ETA 1 min
+!! humaneval@raw L4 failed: AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\n")
+Traceback (most recent call last):
+  File "<project>\03_src\eval_pipeline.py", line 266, in run_eval
+    s = run_config(model, tok, bench, loops, out_dir, limit, trace=(loops in trace_loops), log=log, max_batch=max_batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 179, in run_config
+    res = generate_batch(model, tok, [prompts[it["id"]] for it in batch], cfg["max_new"], cfg["stops"], tracer)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 97, in generate_batch
+    out = model.generate(**enc, max_new_tokens=max_new, do_sample=False, suppress_tokens=[3],
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\transformers\generation\utils.py", line 2566, in generate
+    result = decoding_method(
+             ^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\transformers\generation\utils.py", line 2789, in _sample
+    outputs = model_forward(**model_inputs, return_dict=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\transformers\utils\generic.py", line 918, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\08_models\.hf_cache\modules\transformers_modules\Ouro_hyphen_1_dot_4B\modeling_ouro.py", line 696, in forward
+    outputs, hidden_states_list, gate_list = self.model(
+                                             ^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 58, in _wrapped
+    out, hs, gates = self._orig(*a, **kw)
+                     ^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\transformers\utils\generic.py", line 1072, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\08_models\.hf_cache\modules\transformers_modules\Ouro_hyphen_1_dot_4B\modeling_ouro.py", line 594, in forward
+    hidden_states = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\transformers\modeling_layers.py", line 94, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\08_models\.hf_cache\modules\transformers_modules\Ouro_hyphen_1_dot_4B\modeling_ouro.py", line 420, in forward
+    hidden_states = self.mlp(hidden_states)
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\08_models\.hf_cache\modules\transformers_modules\Ouro_hyphen_1_dot_4B\modeling_ouro.py", line 77, in forward
+    down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))
+                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+
+
+[2026-11-01 19:04:36] gsm8k L2: 300 items, 0 already done, 300 to run
+!! gsm8k L2 failed: AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nThe CUDA driver logged these messages, which may provide useful details:\nSticky error detected\nReturning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2\n\n")
+Traceback (most recent call last):
+  File "<project>\03_src\eval_pipeline.py", line 266, in run_eval
+    s = run_config(model, tok, bench, loops, out_dir, limit, trace=(loops in trace_loops), log=log, max_batch=max_batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 165, in run_config
+    if torch.cuda.is_available(): torch.cuda.empty_cache()
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\cuda\memory.py", line 229, in empty_cache
+    torch._C._cuda_emptyCache()
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Sticky error detected
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2
+
+
+
+[2026-11-01 19:04:36] math500 L2: 100 items, 0 already done, 100 to run
+!! math500 L2 failed: AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nThe CUDA driver logged these messages, which may provide useful details:\nSticky error detected\nReturning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2\n\n")
+Traceback (most recent call last):
+  File "<project>\03_src\eval_pipeline.py", line 266, in run_eval
+    s = run_config(model, tok, bench, loops, out_dir, limit, trace=(loops in trace_loops), log=log, max_batch=max_batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 165, in run_config
+    if torch.cuda.is_available(): torch.cuda.empty_cache()
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\cuda\memory.py", line 229, in empty_cache
+    torch._C._cuda_emptyCache()
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Sticky error detected
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2
+
+
+
+[2026-11-01 19:04:36] mbpp L2: 150 items, 0 already done, 150 to run
+!! mbpp L2 failed: AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nThe CUDA driver logged these messages, which may provide useful details:\nSticky error detected\nReturning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2\n\n")
+Traceback (most recent call last):
+  File "<project>\03_src\eval_pipeline.py", line 266, in run_eval
+    s = run_config(model, tok, bench, loops, out_dir, limit, trace=(loops in trace_loops), log=log, max_batch=max_batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 165, in run_config
+    if torch.cuda.is_available(): torch.cuda.empty_cache()
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\cuda\memory.py", line 229, in empty_cache
+    torch._C._cuda_emptyCache()
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Sticky error detected
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2
+
+
+
+[2026-11-01 19:04:36] humaneval@codeblock L2: 164 items, 0 already done, 164 to run
+!! humaneval@codeblock L2 failed: AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nThe CUDA driver logged these messages, which may provide useful details:\nSticky error detected\nReturning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2\n\n")
+Traceback (most recent call last):
+  File "<project>\03_src\eval_pipeline.py", line 266, in run_eval
+    s = run_config(model, tok, bench, loops, out_dir, limit, trace=(loops in trace_loops), log=log, max_batch=max_batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 165, in run_config
+    if torch.cuda.is_available(): torch.cuda.empty_cache()
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\cuda\memory.py", line 229, in empty_cache
+    torch._C._cuda_emptyCache()
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Sticky error detected
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2
+
+
+
+[2026-11-01 19:04:36] humaneval@codeblock_indent L2: 164 items, 0 already done, 164 to run
+!! humaneval@codeblock_indent L2 failed: AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nThe CUDA driver logged these messages, which may provide useful details:\nSticky error detected\nReturning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2\n\n")
+Traceback (most recent call last):
+  File "<project>\03_src\eval_pipeline.py", line 266, in run_eval
+    s = run_config(model, tok, bench, loops, out_dir, limit, trace=(loops in trace_loops), log=log, max_batch=max_batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 165, in run_config
+    if torch.cuda.is_available(): torch.cuda.empty_cache()
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\cuda\memory.py", line 229, in empty_cache
+    torch._C._cuda_emptyCache()
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Sticky error detected
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2
+
+
+
+[2026-11-01 19:04:36] humaneval@indent L2: 164 items, 0 already done, 164 to run
+!! humaneval@indent L2 failed: AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nThe CUDA driver logged these messages, which may provide useful details:\nSticky error detected\nReturning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2\n\n")
+Traceback (most recent call last):
+  File "<project>\03_src\eval_pipeline.py", line 266, in run_eval
+    s = run_config(model, tok, bench, loops, out_dir, limit, trace=(loops in trace_loops), log=log, max_batch=max_batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 165, in run_config
+    if torch.cuda.is_available(): torch.cuda.empty_cache()
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\cuda\memory.py", line 229, in empty_cache
+    torch._C._cuda_emptyCache()
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Sticky error detected
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2
+
+
+
+[2026-11-01 19:04:36] humaneval@raw L2: 164 items, 0 already done, 164 to run
+!! humaneval@raw L2 failed: AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nThe CUDA driver logged these messages, which may provide useful details:\nSticky error detected\nReturning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2\n\n")
+Traceback (most recent call last):
+  File "<project>\03_src\eval_pipeline.py", line 266, in run_eval
+    s = run_config(model, tok, bench, loops, out_dir, limit, trace=(loops in trace_loops), log=log, max_batch=max_batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 165, in run_config
+    if torch.cuda.is_available(): torch.cuda.empty_cache()
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\cuda\memory.py", line 229, in empty_cache
+    torch._C._cuda_emptyCache()
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Sticky error detected
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2
+
+
+
+[2026-11-01 19:04:36] gsm8k L1: 300 items, 0 already done, 300 to run
+!! gsm8k L1 failed: AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nThe CUDA driver logged these messages, which may provide useful details:\nSticky error detected\nReturning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2\n\n")
+Traceback (most recent call last):
+  File "<project>\03_src\eval_pipeline.py", line 266, in run_eval
+    s = run_config(model, tok, bench, loops, out_dir, limit, trace=(loops in trace_loops), log=log, max_batch=max_batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 165, in run_config
+    if torch.cuda.is_available(): torch.cuda.empty_cache()
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\cuda\memory.py", line 229, in empty_cache
+    torch._C._cuda_emptyCache()
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Sticky error detected
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2
+
+
+
+[2026-11-01 19:04:37] math500 L1: 100 items, 0 already done, 100 to run
+!! math500 L1 failed: AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nThe CUDA driver logged these messages, which may provide useful details:\nSticky error detected\nReturning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2\n\n")
+Traceback (most recent call last):
+  File "<project>\03_src\eval_pipeline.py", line 266, in run_eval
+    s = run_config(model, tok, bench, loops, out_dir, limit, trace=(loops in trace_loops), log=log, max_batch=max_batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 165, in run_config
+    if torch.cuda.is_available(): torch.cuda.empty_cache()
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\cuda\memory.py", line 229, in empty_cache
+    torch._C._cuda_emptyCache()
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Sticky error detected
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2
+
+
+
+[2026-11-01 19:04:37] mbpp L1: 150 items, 0 already done, 150 to run
+!! mbpp L1 failed: AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nThe CUDA driver logged these messages, which may provide useful details:\nSticky error detected\nReturning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2\n\n")
+Traceback (most recent call last):
+  File "<project>\03_src\eval_pipeline.py", line 266, in run_eval
+    s = run_config(model, tok, bench, loops, out_dir, limit, trace=(loops in trace_loops), log=log, max_batch=max_batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 165, in run_config
+    if torch.cuda.is_available(): torch.cuda.empty_cache()
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\cuda\memory.py", line 229, in empty_cache
+    torch._C._cuda_emptyCache()
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Sticky error detected
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2
+
+
+
+[2026-11-01 19:04:37] humaneval@codeblock L1: 164 items, 0 already done, 164 to run
+!! humaneval@codeblock L1 failed: AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nThe CUDA driver logged these messages, which may provide useful details:\nSticky error detected\nReturning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2\n\n")
+Traceback (most recent call last):
+  File "<project>\03_src\eval_pipeline.py", line 266, in run_eval
+    s = run_config(model, tok, bench, loops, out_dir, limit, trace=(loops in trace_loops), log=log, max_batch=max_batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 165, in run_config
+    if torch.cuda.is_available(): torch.cuda.empty_cache()
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\cuda\memory.py", line 229, in empty_cache
+    torch._C._cuda_emptyCache()
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Sticky error detected
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2
+
+
+
+[2026-11-01 19:04:37] humaneval@codeblock_indent L1: 164 items, 0 already done, 164 to run
+!! humaneval@codeblock_indent L1 failed: AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nThe CUDA driver logged these messages, which may provide useful details:\nSticky error detected\nReturning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2\n\n")
+Traceback (most recent call last):
+  File "<project>\03_src\eval_pipeline.py", line 266, in run_eval
+    s = run_config(model, tok, bench, loops, out_dir, limit, trace=(loops in trace_loops), log=log, max_batch=max_batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 165, in run_config
+    if torch.cuda.is_available(): torch.cuda.empty_cache()
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\cuda\memory.py", line 229, in empty_cache
+    torch._C._cuda_emptyCache()
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Sticky error detected
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2
+
+
+
+[2026-11-01 19:04:37] humaneval@indent L1: 164 items, 0 already done, 164 to run
+!! humaneval@indent L1 failed: AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nThe CUDA driver logged these messages, which may provide useful details:\nSticky error detected\nReturning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2\n\n")
+Traceback (most recent call last):
+  File "<project>\03_src\eval_pipeline.py", line 266, in run_eval
+    s = run_config(model, tok, bench, loops, out_dir, limit, trace=(loops in trace_loops), log=log, max_batch=max_batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 165, in run_config
+    if torch.cuda.is_available(): torch.cuda.empty_cache()
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\cuda\memory.py", line 229, in empty_cache
+    torch._C._cuda_emptyCache()
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Sticky error detected
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2
+
+
+
+[2026-11-01 19:04:37] humaneval@raw L1: 164 items, 0 already done, 164 to run
+!! humaneval@raw L1 failed: AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nThe CUDA driver logged these messages, which may provide useful details:\nSticky error detected\nReturning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2\n\n")
+Traceback (most recent call last):
+  File "<project>\03_src\eval_pipeline.py", line 266, in run_eval
+    s = run_config(model, tok, bench, loops, out_dir, limit, trace=(loops in trace_loops), log=log, max_batch=max_batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 165, in run_config
+    if torch.cuda.is_available(): torch.cuda.empty_cache()
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\cuda\memory.py", line 229, in empty_cache
+    torch._C._cuda_emptyCache()
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Sticky error detected
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2
+
+
+
+[2026-11-01 19:04:37] gsm8k L3: 300 items, 0 already done, 300 to run
+!! gsm8k L3 failed: AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nThe CUDA driver logged these messages, which may provide useful details:\nSticky error detected\nReturning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2\n\n")
+Traceback (most recent call last):
+  File "<project>\03_src\eval_pipeline.py", line 266, in run_eval
+    s = run_config(model, tok, bench, loops, out_dir, limit, trace=(loops in trace_loops), log=log, max_batch=max_batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 165, in run_config
+    if torch.cuda.is_available(): torch.cuda.empty_cache()
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\cuda\memory.py", line 229, in empty_cache
+    torch._C._cuda_emptyCache()
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Sticky error detected
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2
+
+
+
+[2026-11-01 19:04:37] math500 L3: 100 items, 0 already done, 100 to run
+!! math500 L3 failed: AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nThe CUDA driver logged these messages, which may provide useful details:\nSticky error detected\nReturning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2\n\n")
+Traceback (most recent call last):
+  File "<project>\03_src\eval_pipeline.py", line 266, in run_eval
+    s = run_config(model, tok, bench, loops, out_dir, limit, trace=(loops in trace_loops), log=log, max_batch=max_batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 165, in run_config
+    if torch.cuda.is_available(): torch.cuda.empty_cache()
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\cuda\memory.py", line 229, in empty_cache
+    torch._C._cuda_emptyCache()
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Sticky error detected
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2
+
+
+
+[2026-11-01 19:04:37] mbpp L3: 150 items, 0 already done, 150 to run
+!! mbpp L3 failed: AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nThe CUDA driver logged these messages, which may provide useful details:\nSticky error detected\nReturning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2\n\n")
+Traceback (most recent call last):
+  File "<project>\03_src\eval_pipeline.py", line 266, in run_eval
+    s = run_config(model, tok, bench, loops, out_dir, limit, trace=(loops in trace_loops), log=log, max_batch=max_batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 165, in run_config
+    if torch.cuda.is_available(): torch.cuda.empty_cache()
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\cuda\memory.py", line 229, in empty_cache
+    torch._C._cuda_emptyCache()
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Sticky error detected
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2
+
+
+
+[2026-11-01 19:04:37] humaneval@codeblock L3: 164 items, 0 already done, 164 to run
+!! humaneval@codeblock L3 failed: AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nThe CUDA driver logged these messages, which may provide useful details:\nSticky error detected\nReturning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2\n\n")
+Traceback (most recent call last):
+  File "<project>\03_src\eval_pipeline.py", line 266, in run_eval
+    s = run_config(model, tok, bench, loops, out_dir, limit, trace=(loops in trace_loops), log=log, max_batch=max_batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 165, in run_config
+    if torch.cuda.is_available(): torch.cuda.empty_cache()
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\cuda\memory.py", line 229, in empty_cache
+    torch._C._cuda_emptyCache()
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Sticky error detected
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2
+
+
+
+[2026-11-01 19:04:37] humaneval@codeblock_indent L3: 164 items, 0 already done, 164 to run
+!! humaneval@codeblock_indent L3 failed: AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nThe CUDA driver logged these messages, which may provide useful details:\nSticky error detected\nReturning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2\n\n")
+Traceback (most recent call last):
+  File "<project>\03_src\eval_pipeline.py", line 266, in run_eval
+    s = run_config(model, tok, bench, loops, out_dir, limit, trace=(loops in trace_loops), log=log, max_batch=max_batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 165, in run_config
+    if torch.cuda.is_available(): torch.cuda.empty_cache()
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\cuda\memory.py", line 229, in empty_cache
+    torch._C._cuda_emptyCache()
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Sticky error detected
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2
+
+
+
+[2026-11-01 19:04:37] humaneval@indent L3: 164 items, 0 already done, 164 to run
+!! humaneval@indent L3 failed: AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nThe CUDA driver logged these messages, which may provide useful details:\nSticky error detected\nReturning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2\n\n")
+Traceback (most recent call last):
+  File "<project>\03_src\eval_pipeline.py", line 266, in run_eval
+    s = run_config(model, tok, bench, loops, out_dir, limit, trace=(loops in trace_loops), log=log, max_batch=max_batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 165, in run_config
+    if torch.cuda.is_available(): torch.cuda.empty_cache()
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\cuda\memory.py", line 229, in empty_cache
+    torch._C._cuda_emptyCache()
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Sticky error detected
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2
+
+
+
+[2026-11-01 19:04:38] humaneval@raw L3: 164 items, 0 already done, 164 to run
+!! humaneval@raw L3 failed: AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nThe CUDA driver logged these messages, which may provide useful details:\nSticky error detected\nReturning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2\n\n")
+Traceback (most recent call last):
+  File "<project>\03_src\eval_pipeline.py", line 266, in run_eval
+    s = run_config(model, tok, bench, loops, out_dir, limit, trace=(loops in trace_loops), log=log, max_batch=max_batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 165, in run_config
+    if torch.cuda.is_available(): torch.cuda.empty_cache()
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\cuda\memory.py", line 229, in empty_cache
+    torch._C._cuda_emptyCache()
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Sticky error detected
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuMemFree_v2
+
+
+
+===== run004_baseline finished 2026-11-01 19:04:38
+===== run004_baseline start 2026-11-01 19:17:05 | GPU NVIDIA GeForce RTX 4060 Laptop GPU | plan [('humaneval@codeblock_indent_v2', 4), ('humaneval@indent_v2', 4), ('gsm8k', 2), ('math500', 2), ('mbpp', 2), ('humaneval@codeblock_indent_v2', 2), ('gsm8k', 1), ('math500', 1), ('mbpp', 1), ('humaneval@codeblock_indent_v2', 1), ('gsm8k', 3), ('math500', 3), ('mbpp', 3), ('humaneval@codeblock_indent_v2', 3)] | limit None
+[2026-11-01 19:17:05] humaneval@codeblock_indent_v2 L4: 164 items, 0 already done, 164 to run
+  [2026-11-01 19:18:55] humaneval@codeblock_indent_v2 L4 10/164 | batch 10 110s | 17.0 tok/s | ETA 28 min
+  [2026-11-01 19:20:31] humaneval@codeblock_indent_v2 L4 19/164 | batch 9 95s | 13.9 tok/s | ETA 26 min
+  [2026-11-01 19:22:15] humaneval@codeblock_indent_v2 L4 28/164 | batch 9 104s | 14.2 tok/s | ETA 25 min
+  [2026-11-01 19:24:08] humaneval@codeblock_indent_v2 L4 37/164 | batch 9 113s | 13.3 tok/s | ETA 24 min
+  [2026-11-01 19:24:43] humaneval@codeblock_indent_v2 L4 46/164 | batch 9 35s | 13.3 tok/s | ETA 20 min
+  [2026-11-01 19:26:09] humaneval@codeblock_indent_v2 L4 54/164 | batch 8 86s | 13.8 tok/s | ETA 18 min
+  [2026-11-01 19:27:40] humaneval@codeblock_indent_v2 L4 62/164 | batch 8 91s | 14.0 tok/s | ETA 17 min
+  [2026-11-01 19:29:06] humaneval@codeblock_indent_v2 L4 70/164 | batch 8 85s | 14.2 tok/s | ETA 16 min
+  [2026-11-01 19:30:39] humaneval@codeblock_indent_v2 L4 78/164 | batch 8 93s | 14.2 tok/s | ETA 15 min
+  [2026-11-01 19:32:08] humaneval@codeblock_indent_v2 L4 86/164 | batch 8 89s | 14.4 tok/s | ETA 14 min
+  [2026-11-01 19:33:37] humaneval@codeblock_indent_v2 L4 94/164 | batch 8 89s | 14.3 tok/s | ETA 12 min
+  [2026-11-01 19:35:07] humaneval@codeblock_indent_v2 L4 102/164 | batch 8 90s | 14.2 tok/s | ETA 11 min
+  [2026-11-01 19:36:35] humaneval@codeblock_indent_v2 L4 110/164 | batch 8 88s | 14.1 tok/s | ETA 10 min
+  [2026-11-01 19:38:01] humaneval@codeblock_indent_v2 L4 117/164 | batch 7 85s | 13.8 tok/s | ETA 8 min
+  [2026-11-01 19:39:24] humaneval@codeblock_indent_v2 L4 124/164 | batch 7 83s | 13.6 tok/s | ETA 7 min
+  [2026-11-01 19:40:49] humaneval@codeblock_indent_v2 L4 131/164 | batch 7 85s | 13.9 tok/s | ETA 6 min
+  [2026-11-01 19:41:40] humaneval@codeblock_indent_v2 L4 138/164 | batch 7 51s | 13.7 tok/s | ETA 5 min
+  [2026-11-01 19:43:06] humaneval@codeblock_indent_v2 L4 144/164 | batch 6 86s | 13.5 tok/s | ETA 4 min
+  [2026-11-01 19:44:29] humaneval@codeblock_indent_v2 L4 150/164 | batch 6 83s | 13.7 tok/s | ETA 3 min
+  [2026-11-01 19:45:55] humaneval@codeblock_indent_v2 L4 156/164 | batch 6 86s | 13.8 tok/s | ETA 1 min
+  [2026-11-01 19:47:24] humaneval@codeblock_indent_v2 L4 161/164 | batch 5 89s | 13.6 tok/s | ETA 1 min
+  [2026-11-01 19:48:52] humaneval@codeblock_indent_v2 L4 164/164 | batch 3 88s | 13.3 tok/s | ETA 0 min
+== done humaneval@codeblock_indent_v2 L4: {"bench": "humaneval", "loops": 4, "n": 164, "errors": 0, "gen_tokens": 25297, "prompt_tokens": 23288, "hit_max": 41, "avg_gen_len": 154.2, "approx_flops": 478076400000000.0, "wall_minutes": 31.8}
+[2026-11-01 19:48:52] humaneval@indent_v2 L4: 164 items, 0 already done, 164 to run
+  [2026-11-01 19:50:38] humaneval@indent_v2 L4 10/164 | batch 10 106s | 19.8 tok/s | ETA 27 min
+  [2026-11-01 19:52:11] humaneval@indent_v2 L4 19/164 | batch 9 93s | 20.2 tok/s | ETA 25 min
+  [2026-11-01 19:53:44] humaneval@indent_v2 L4 28/164 | batch 9 93s | 20.7 tok/s | ETA 24 min
+  [2026-11-01 19:55:11] humaneval@indent_v2 L4 37/164 | batch 9 86s | 21.0 tok/s | ETA 22 min
+  [2026-11-01 19:56:44] humaneval@indent_v2 L4 46/164 | batch 9 93s | 20.9 tok/s | ETA 20 min
+  [2026-11-01 19:58:11] humaneval@indent_v2 L4 54/164 | batch 8 86s | 20.2 tok/s | ETA 19 min
+  [2026-11-01 19:59:35] humaneval@indent_v2 L4 62/164 | batch 8 84s | 20.7 tok/s | ETA 18 min
+  [2026-11-01 20:01:00] humaneval@indent_v2 L4 70/164 | batch 8 85s | 20.4 tok/s | ETA 16 min
+  [2026-11-01 20:02:25] humaneval@indent_v2 L4 78/164 | batch 8 86s | 20.4 tok/s | ETA 15 min
+  [2026-11-01 20:03:49] humaneval@indent_v2 L4 86/164 | batch 8 83s | 20.6 tok/s | ETA 14 min
+  [2026-11-01 20:05:19] humaneval@indent_v2 L4 94/164 | batch 8 90s | 20.1 tok/s | ETA 12 min
+  [2026-11-01 20:06:48] humaneval@indent_v2 L4 102/164 | batch 8 88s | 20.2 tok/s | ETA 11 min
+  [2026-11-01 20:08:14] humaneval@indent_v2 L4 110/164 | batch 8 86s | 20.0 tok/s | ETA 10 min
+  [2026-11-01 20:09:40] humaneval@indent_v2 L4 117/164 | batch 7 85s | 20.0 tok/s | ETA 8 min
+  [2026-11-01 20:11:00] humaneval@indent_v2 L4 124/164 | batch 7 81s | 19.9 tok/s | ETA 7 min
+  [2026-11-01 20:12:26] humaneval@indent_v2 L4 131/164 | batch 7 86s | 19.8 tok/s | ETA 6 min
+  [2026-11-01 20:13:47] humaneval@indent_v2 L4 138/164 | batch 7 81s | 19.9 tok/s | ETA 5 min
+  [2026-11-01 20:15:13] humaneval@indent_v2 L4 145/164 | batch 7 86s | 19.8 tok/s | ETA 3 min
+  [2026-11-01 20:16:37] humaneval@indent_v2 L4 151/164 | batch 6 84s | 19.6 tok/s | ETA 2 min
+  [2026-11-01 20:18:04] humaneval@indent_v2 L4 157/164 | batch 6 86s | 19.1 tok/s | ETA 1 min
+  [2026-11-01 20:19:29] humaneval@indent_v2 L4 162/164 | batch 5 85s | 18.6 tok/s | ETA 0 min
+  [2026-11-01 20:20:50] humaneval@indent_v2 L4 164/164 | batch 2 82s | 18.1 tok/s | ETA 0 min
+== done humaneval@indent_v2 L4: {"bench": "humaneval", "loops": 4, "n": 164, "errors": 0, "gen_tokens": 34622, "prompt_tokens": 22841, "hit_max": 77, "avg_gen_len": 211.1, "approx_flops": 565435920000000.0, "wall_minutes": 32.0}
+[2026-11-01 20:20:50] gsm8k L2: 300 items, 0 already done, 300 to run
+  [2026-11-01 20:21:11] gsm8k L2 18/300 | batch 18 20s | 67.5 tok/s | ETA 5 min
+  [2026-11-01 20:21:32] gsm8k L2 36/300 | batch 18 21s | 66.0 tok/s | ETA 5 min
+  [2026-11-01 20:21:54] gsm8k L2 54/300 | batch 18 22s | 70.1 tok/s | ETA 5 min
+  [2026-11-01 20:22:24] gsm8k L2 72/300 | batch 18 29s | 67.0 tok/s | ETA 5 min
+  [2026-11-01 20:22:46] gsm8k L2 89/300 | batch 17 22s | 66.0 tok/s | ETA 5 min
+  [2026-11-01 20:23:53] gsm8k L2 106/300 | batch 17 67s | 51.9 tok/s | ETA 6 min
+  [2026-11-01 20:24:51] gsm8k L2 123/300 | batch 17 57s | 46.6 tok/s | ETA 6 min
+  [2026-11-01 20:25:25] gsm8k L2 140/300 | batch 17 33s | 48.1 tok/s | ETA 5 min
+  [2026-11-01 20:25:56] gsm8k L2 157/300 | batch 17 31s | 48.2 tok/s | ETA 5 min
+  [2026-11-01 20:27:07] gsm8k L2 174/300 | batch 17 70s | 44.1 tok/s | ETA 5 min
+  [2026-11-01 20:27:36] gsm8k L2 191/300 | batch 17 28s | 46.0 tok/s | ETA 4 min
+  [2026-11-01 20:28:00] gsm8k L2 208/300 | batch 17 24s | 47.8 tok/s | ETA 3 min
+  [2026-11-01 20:28:31] gsm8k L2 224/300 | batch 16 31s | 48.4 tok/s | ETA 3 min
+  [2026-11-01 20:29:18] gsm8k L2 240/300 | batch 16 47s | 48.0 tok/s | ETA 2 min
+  [2026-11-01 20:29:53] gsm8k L2 256/300 | batch 16 35s | 48.6 tok/s | ETA 2 min
+  [2026-11-01 20:30:31] gsm8k L2 272/300 | batch 16 37s | 48.8 tok/s | ETA 1 min
+  [2026-11-01 20:31:34] gsm8k L2 287/300 | batch 15 63s | 47.0 tok/s | ETA 0 min
+  [2026-11-01 20:32:11] gsm8k L2 300/300 | batch 13 37s | 47.2 tok/s | ETA 0 min
+== done gsm8k L2: {"bench": "gsm8k", "loops": 2, "n": 300, "errors": 0, "gen_tokens": 32155, "prompt_tokens": 54187, "hit_max": 3, "avg_gen_len": 107.2, "approx_flops": 424802640000000.0, "acc_live": 0.7633, "wall_minutes": 11.4}
+[2026-11-01 20:32:12] math500 L2: 100 items, 0 already done, 100 to run
+  [2026-11-01 20:34:52] math500 L2 12/100 | batch 12 160s | 22.4 tok/s | ETA 20 min
+  [2026-11-01 20:37:07] math500 L2 24/100 | batch 12 134s | 24.9 tok/s | ETA 16 min
+  [2026-11-01 20:39:46] math500 L2 36/100 | batch 12 158s | 26.7 tok/s | ETA 13 min
+  [2026-11-01 20:41:36] math500 L2 47/100 | batch 11 110s | 28.3 tok/s | ETA 11 min
+  [2026-11-01 20:43:55] math500 L2 58/100 | batch 11 138s | 28.1 tok/s | ETA 8 min
+  [2026-11-01 20:46:04] math500 L2 69/100 | batch 11 129s | 29.7 tok/s | ETA 6 min
+  [2026-11-01 20:48:42] math500 L2 80/100 | batch 11 157s | 29.7 tok/s | ETA 4 min
+  [2026-11-01 20:50:31] math500 L2 90/100 | batch 10 109s | 30.9 tok/s | ETA 2 min
+  [2026-11-01 20:52:35] math500 L2 98/100 | batch 8 123s | 30.9 tok/s | ETA 0 min
+  [2026-11-01 20:53:33] math500 L2 100/100 | batch 2 58s | 30.3 tok/s | ETA 0 min
+== done math500 L2: {"bench": "math500", "loops": 2, "n": 100, "errors": 0, "gen_tokens": 38855, "prompt_tokens": 15652, "hit_max": 36, "avg_gen_len": 388.6, "approx_flops": 268174440000000.0, "acc_live": 0.55, "wall_minutes": 21.4}
+[2026-11-01 20:53:33] mbpp L2: 150 items, 0 already done, 150 to run
+  [2026-11-01 20:54:50] mbpp L2 26/150 | batch 26 77s | 36.1 tok/s | ETA 6 min
+  [2026-11-01 20:56:12] mbpp L2 51/150 | batch 25 81s | 36.0 tok/s | ETA 5 min
+  [2026-11-01 20:57:37] mbpp L2 76/150 | batch 25 84s | 33.4 tok/s | ETA 4 min
+  [2026-11-01 20:58:58] mbpp L2 100/150 | batch 24 81s | 33.2 tok/s | ETA 3 min
+  [2026-11-01 21:00:18] mbpp L2 123/150 | batch 23 79s | 33.9 tok/s | ETA 1 min
+  [2026-11-01 21:01:51] mbpp L2 143/150 | batch 20 93s | 33.0 tok/s | ETA 0 min
+  [2026-11-01 21:02:27] mbpp L2 150/150 | batch 7 35s | 33.1 tok/s | ETA 0 min
+== done mbpp L2: {"bench": "mbpp", "loops": 2, "n": 150, "errors": 0, "gen_tokens": 17646, "prompt_tokens": 8303, "hit_max": 25, "avg_gen_len": 117.6, "approx_flops": 127669080000000.0, "wall_minutes": 8.9}
+[2026-11-01 21:02:27] humaneval@codeblock_indent_v2 L2: 164 items, 0 already done, 164 to run
+!! humaneval@codeblock_indent_v2 L2 failed: AcceleratorError("CUDA error: out of memory\nSearch for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nThe CUDA driver logged these messages, which may provide useful details:\nReturning 2 (CUDA_ERROR_OUT_OF_MEMORY) from cuMemFree_v2\n\n")
+Traceback (most recent call last):
+  File "<project>\03_src\eval_pipeline.py", line 266, in run_eval
+    s = run_config(model, tok, bench, loops, out_dir, limit, trace=(loops in trace_loops), log=log, max_batch=max_batch)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 179, in run_config
+    res = generate_batch(model, tok, [prompts[it["id"]] for it in batch], cfg["max_new"], cfg["stops"], tracer)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\03_src\eval_pipeline.py", line 97, in generate_batch
+    out = model.generate(**enc, max_new_tokens=max_new, do_sample=False, suppress_tokens=[3],
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\transformers\generation\utils.py", line 2566, in generate
+    result = decoding_method(
+             ^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\transformers\generation\utils.py", line 2789, in _sample
+    outputs = model_forward(**model_inputs, return_dict=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\transformers\utils\generic.py", line 918, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\08_models\.hf_cache\modules\transformers_modules\Ouro_hyphen_1_dot_4B\modeling_ouro.py", line 696, in forward
+    outputs, hidden_states_list, gate_list = self.model(
+                                             ^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\transformers\utils\generic.py", line 1072, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\08_models\.hf_cache\modules\transformers_modules\Ouro_hyphen_1_dot_4B\modeling_ouro.py", line 594, in forward
+    hidden_states = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\transformers\modeling_layers.py", line 94, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\08_models\.hf_cache\modules\transformers_modules\Ouro_hyphen_1_dot_4B\modeling_ouro.py", line 404, in forward
+    hidden_states, _ = self.self_attn(
+                       ^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<env>\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\08_models\.hf_cache\modules\transformers_modules\Ouro_hyphen_1_dot_4B\modeling_ouro.py", line 317, in forward
+    key_states, value_states = past_key_value.update(
+                               ^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\08_models\.hf_cache\modules\transformers_modules\Ouro_hyphen_1_dot_4B\modeling_ouro.py", line 178, in update
+    self.value_cache[layer_idx] = torch.cat([cached_value, value_states], dim=2)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: out of memory
+Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+The CUDA driver logged these messages, which may provide useful details:
+Returning 2 (CUDA_ERROR_OUT_OF_MEMORY) from cuMemFree_v2
+
+
+
+!!!! FATAL GPU ERROR at 2026-11-01 21:03:42 - restart the kernel and run the same cell again to resume
+===== run004_baseline start 2026-11-01 21:28:00 | GPU NVIDIA GeForce RTX 4060 Laptop GPU | plan [('humaneval@codeblock_indent_v2', 4), ('humaneval@indent_v2', 4), ('gsm8k', 2), ('math500', 2), ('mbpp', 2), ('humaneval@codeblock_indent_v2', 2), ('gsm8k', 1), ('math500', 1), ('mbpp', 1), ('humaneval@codeblock_indent_v2', 1), ('gsm8k', 3), ('math500', 3), ('mbpp', 3), ('humaneval@codeblock_indent_v2', 3)] | limit None
+[2026-11-01 21:28:00] humaneval@codeblock_indent_v2 L4: 164 items, 164 already done, 0 to run
+== done humaneval@codeblock_indent_v2 L4: {"bench": "humaneval", "loops": 4, "n": 164, "errors": 0, "gen_tokens": 25297, "prompt_tokens": 23288, "hit_max": 41, "avg_gen_len": 154.2, "approx_flops": 478076400000000.0, "wall_minutes": 0.0}
+[2026-11-01 21:28:00] humaneval@indent_v2 L4: 164 items, 164 already done, 0 to run
+== done humaneval@indent_v2 L4: {"bench": "humaneval", "loops": 4, "n": 164, "errors": 0, "gen_tokens": 34622, "prompt_tokens": 22841, "hit_max": 77, "avg_gen_len": 211.1, "approx_flops": 565435920000000.0, "wall_minutes": 0.0}
+[2026-11-01 21:28:00] gsm8k L2: 300 items, 300 already done, 0 to run
+== done gsm8k L2: {"bench": "gsm8k", "loops": 2, "n": 300, "errors": 0, "gen_tokens": 32155, "prompt_tokens": 54187, "hit_max": 3, "avg_gen_len": 107.2, "approx_flops": 424802640000000.0, "acc_live": 0.7633, "wall_minutes": 0.0}
+[2026-11-01 21:28:00] math500 L2: 100 items, 100 already done, 0 to run
+== done math500 L2: {"bench": "math500", "loops": 2, "n": 100, "errors": 0, "gen_tokens": 38855, "prompt_tokens": 15652, "hit_max": 36, "avg_gen_len": 388.6, "approx_flops": 268174440000000.0, "acc_live": 0.55, "wall_minutes": 0.0}
+[2026-11-01 21:28:00] mbpp L2: 150 items, 150 already done, 0 to run
+== done mbpp L2: {"bench": "mbpp", "loops": 2, "n": 150, "errors": 0, "gen_tokens": 17646, "prompt_tokens": 8303, "hit_max": 25, "avg_gen_len": 117.6, "approx_flops": 127669080000000.0, "wall_minutes": 0.0}
+[2026-11-01 21:28:00] humaneval@codeblock_indent_v2 L2: 164 items, 0 already done, 164 to run
+  [2026-11-01 21:29:00] humaneval@codeblock_indent_v2 L2 13/164 | batch 13 60s | 24.8 tok/s | ETA 12 min
+  [2026-11-01 21:29:56] humaneval@codeblock_indent_v2 L2 25/164 | batch 12 56s | 24.2 tok/s | ETA 11 min
+  [2026-11-01 21:30:50] humaneval@codeblock_indent_v2 L2 37/164 | batch 12 53s | 21.4 tok/s | ETA 10 min
+  [2026-11-01 21:31:46] humaneval@codeblock_indent_v2 L2 49/164 | batch 12 56s | 24.9 tok/s | ETA 9 min
+  [2026-11-01 21:32:37] humaneval@codeblock_indent_v2 L2 60/164 | batch 11 50s | 25.7 tok/s | ETA 8 min
+  [2026-11-01 21:33:05] humaneval@codeblock_indent_v2 L2 71/164 | batch 11 28s | 31.5 tok/s | ETA 7 min
+  [2026-11-01 21:33:35] humaneval@codeblock_indent_v2 L2 82/164 | batch 11 29s | 31.8 tok/s | ETA 6 min
+  [2026-11-01 21:33:59] humaneval@codeblock_indent_v2 L2 93/164 | batch 11 24s | 35.8 tok/s | ETA 5 min
+  [2026-11-01 21:34:16] humaneval@codeblock_indent_v2 L2 104/164 | batch 11 17s | 37.4 tok/s | ETA 4 min
+  [2026-11-01 21:34:41] humaneval@codeblock_indent_v2 L2 114/164 | batch 10 25s | 39.2 tok/s | ETA 3 min
+  [2026-11-01 21:35:11] humaneval@codeblock_indent_v2 L2 124/164 | batch 10 29s | 39.4 tok/s | ETA 2 min
+  [2026-11-01 21:35:40] humaneval@codeblock_indent_v2 L2 134/164 | batch 10 29s | 39.4 tok/s | ETA 2 min
+  [2026-11-01 21:36:08] humaneval@codeblock_indent_v2 L2 143/164 | batch 9 28s | 40.7 tok/s | ETA 1 min
+  [2026-11-01 21:36:33] humaneval@codeblock_indent_v2 L2 151/164 | batch 8 25s | 41.7 tok/s | ETA 1 min
+  [2026-11-01 21:36:59] humaneval@codeblock_indent_v2 L2 159/164 | batch 8 26s | 43.5 tok/s | ETA 0 min
+  [2026-11-01 21:37:10] humaneval@codeblock_indent_v2 L2 164/164 | batch 5 11s | 42.9 tok/s | ETA 0 min
+== done humaneval@codeblock_indent_v2 L2: {"bench": "humaneval", "loops": 2, "n": 164, "errors": 0, "gen_tokens": 23597, "prompt_tokens": 23288, "hit_max": 43, "avg_gen_len": 143.9, "approx_flops": 230674200000000.0, "wall_minutes": 9.2}
+[2026-11-01 21:37:10] gsm8k L1: 300 items, 0 already done, 300 to run
+  [2026-11-01 21:37:15] gsm8k L1 16/300 | batch 16 5s | 124.4 tok/s | ETA 2 min
+  [2026-11-01 21:37:26] gsm8k L1 32/300 | batch 16 11s | 118.6 tok/s | ETA 2 min
+  [2026-11-01 21:37:39] gsm8k L1 48/300 | batch 16 13s | 118.4 tok/s | ETA 3 min
+  [2026-11-01 21:37:51] gsm8k L1 64/300 | batch 16 12s | 125.9 tok/s | ETA 3 min
+  [2026-11-01 21:38:04] gsm8k L1 80/300 | batch 16 13s | 119.1 tok/s | ETA 2 min
+  [2026-11-01 21:38:17] gsm8k L1 96/300 | batch 16 13s | 119.9 tok/s | ETA 2 min
+  [2026-11-01 21:38:28] gsm8k L1 112/300 | batch 16 11s | 119.8 tok/s | ETA 2 min
+  [2026-11-01 21:38:42] gsm8k L1 128/300 | batch 16 14s | 120.5 tok/s | ETA 2 min
+  [2026-11-01 21:38:53] gsm8k L1 144/300 | batch 16 10s | 125.4 tok/s | ETA 2 min
+  [2026-11-01 21:39:06] gsm8k L1 160/300 | batch 16 13s | 127.9 tok/s | ETA 2 min
+  [2026-11-01 21:39:19] gsm8k L1 176/300 | batch 16 13s | 132.8 tok/s | ETA 2 min
+  [2026-11-01 21:39:34] gsm8k L1 192/300 | batch 16 15s | 137.1 tok/s | ETA 1 min
+  [2026-11-01 21:39:48] gsm8k L1 208/300 | batch 16 14s | 138.9 tok/s | ETA 1 min
+  [2026-11-01 21:40:04] gsm8k L1 224/300 | batch 16 16s | 139.8 tok/s | ETA 1 min
+  [2026-11-01 21:40:20] gsm8k L1 240/300 | batch 16 16s | 142.6 tok/s | ETA 1 min
+  [2026-11-01 21:40:34] gsm8k L1 256/300 | batch 16 14s | 143.9 tok/s | ETA 1 min
+  [2026-11-01 21:40:50] gsm8k L1 272/300 | batch 16 16s | 144.3 tok/s | ETA 0 min
+  [2026-11-01 21:41:06] gsm8k L1 288/300 | batch 16 15s | 149.2 tok/s | ETA 0 min
+  [2026-11-01 21:41:18] gsm8k L1 300/300 | batch 12 12s | 153.3 tok/s | ETA 0 min
+== done gsm8k L1: {"bench": "gsm8k", "loops": 1, "n": 300, "errors": 0, "gen_tokens": 37982, "prompt_tokens": 54187, "hit_max": 42, "avg_gen_len": 126.6, "approx_flops": 226735740000000.0, "acc_live": 0.2767, "wall_minutes": 4.1}
+[2026-11-01 21:41:18] math500 L1: 100 items, 0 already done, 100 to run
+  [2026-11-01 21:42:48] math500 L1 16/100 | batch 16 90s | 50.5 tok/s | ETA 8 min
+  [2026-11-01 21:44:28] math500 L1 32/100 | batch 16 100s | 57.1 tok/s | ETA 7 min
+  [2026-11-01 21:46:13] math500 L1 48/100 | batch 16 104s | 58.4 tok/s | ETA 5 min
+  [2026-11-01 21:47:44] math500 L1 63/100 | batch 15 90s | 61.8 tok/s | ETA 4 min
+  [2026-11-01 21:49:17] math500 L1 78/100 | batch 15 93s | 64.0 tok/s | ETA 2 min
+  [2026-11-01 21:50:38] math500 L1 91/100 | batch 13 81s | 65.3 tok/s | ETA 1 min
+  [2026-11-01 21:51:29] math500 L1 100/100 | batch 9 50s | 66.7 tok/s | ETA 0 min
+== done math500 L1: {"bench": "math500", "loops": 1, "n": 100, "errors": 0, "gen_tokens": 40761, "prompt_tokens": 15652, "hit_max": 51, "avg_gen_len": 407.6, "approx_flops": 138775980000000.0, "acc_live": 0.27, "wall_minutes": 10.2}
+[2026-11-01 21:51:30] mbpp L1: 150 items, 0 already done, 150 to run
+  [2026-11-01 21:51:41] mbpp L1 16/150 | batch 16 11s | 145.4 tok/s | ETA 2 min
+  [2026-11-01 21:51:52] mbpp L1 32/150 | batch 16 11s | 143.6 tok/s | ETA 1 min
+  [2026-11-01 21:52:02] mbpp L1 48/150 | batch 16 11s | 150.0 tok/s | ETA 1 min
+  [2026-11-01 21:52:14] mbpp L1 64/150 | batch 16 11s | 131.4 tok/s | ETA 1 min
+  [2026-11-01 21:52:25] mbpp L1 80/150 | batch 16 12s | 121.8 tok/s | ETA 1 min
+  [2026-11-01 21:52:36] mbpp L1 96/150 | batch 16 11s | 117.0 tok/s | ETA 1 min
+  [2026-11-01 21:52:47] mbpp L1 112/150 | batch 16 11s | 113.9 tok/s | ETA 0 min
+  [2026-11-01 21:52:59] mbpp L1 128/150 | batch 16 12s | 112.1 tok/s | ETA 0 min
+  [2026-11-01 21:53:11] mbpp L1 144/150 | batch 16 12s | 120.6 tok/s | ETA 0 min
+  [2026-11-01 21:53:20] mbpp L1 150/150 | batch 6 9s | 116.4 tok/s | ETA 0 min
+== done mbpp L1: {"bench": "mbpp", "loops": 1, "n": 150, "errors": 0, "gen_tokens": 12863, "prompt_tokens": 8303, "hit_max": 18, "avg_gen_len": 85.8, "approx_flops": 52068360000000.0, "wall_minutes": 1.8}
+[2026-11-01 21:53:20] humaneval@codeblock_indent_v2 L1: 164 items, 0 already done, 164 to run
+  [2026-11-01 21:53:44] humaneval@codeblock_indent_v2 L1 16/164 | batch 16 24s | 89.0 tok/s | ETA 4 min
+  [2026-11-01 21:54:11] humaneval@codeblock_indent_v2 L1 32/164 | batch 16 26s | 89.8 tok/s | ETA 3 min
+  [2026-11-01 21:54:40] humaneval@codeblock_indent_v2 L1 48/164 | batch 16 30s | 95.1 tok/s | ETA 3 min
+  [2026-11-01 21:55:09] humaneval@codeblock_indent_v2 L1 64/164 | batch 16 29s | 103.0 tok/s | ETA 3 min
+  [2026-11-01 21:55:41] humaneval@codeblock_indent_v2 L1 80/164 | batch 16 31s | 99.0 tok/s | ETA 2 min
+  [2026-11-01 21:56:12] humaneval@codeblock_indent_v2 L1 96/164 | batch 16 31s | 93.1 tok/s | ETA 2 min
+  [2026-11-01 21:56:37] humaneval@codeblock_indent_v2 L1 112/164 | batch 16 24s | 91.9 tok/s | ETA 2 min
+  [2026-11-01 21:57:07] humaneval@codeblock_indent_v2 L1 128/164 | batch 16 30s | 91.0 tok/s | ETA 1 min
+  [2026-11-01 21:57:40] humaneval@codeblock_indent_v2 L1 144/164 | batch 16 32s | 92.4 tok/s | ETA 1 min
+  [2026-11-01 21:58:25] humaneval@codeblock_indent_v2 L1 160/164 | batch 16 44s | 84.2 tok/s | ETA 0 min
+  [2026-11-01 21:58:50] humaneval@codeblock_indent_v2 L1 164/164 | batch 4 25s | 79.7 tok/s | ETA 0 min
+== done humaneval@codeblock_indent_v2 L1: {"bench": "humaneval", "loops": 1, "n": 164, "errors": 0, "gen_tokens": 26301, "prompt_tokens": 23288, "hit_max": 50, "avg_gen_len": 160.4, "approx_flops": 121988940000000.0, "wall_minutes": 5.5}
+[2026-11-01 21:58:50] gsm8k L3: 300 items, 0 already done, 300 to run
+  [2026-11-01 21:59:17] gsm8k L3 8/300 | batch 8 27s | 23.7 tok/s | ETA 16 min
+  [2026-11-01 21:59:47] gsm8k L3 16/300 | batch 8 30s | 23.1 tok/s | ETA 17 min
+  [2026-11-01 22:00:14] gsm8k L3 24/300 | batch 8 27s | 22.6 tok/s | ETA 16 min
+  [2026-11-01 22:00:45] gsm8k L3 32/300 | batch 8 31s | 22.9 tok/s | ETA 16 min
+  [2026-11-01 22:01:11] gsm8k L3 40/300 | batch 8 26s | 23.9 tok/s | ETA 15 min
+  [2026-11-01 22:01:44] gsm8k L3 48/300 | batch 8 33s | 23.5 tok/s | ETA 15 min
+  [2026-11-01 22:02:12] gsm8k L3 56/300 | batch 8 28s | 24.3 tok/s | ETA 15 min
+  [2026-11-01 22:02:44] gsm8k L3 64/300 | batch 8 32s | 24.4 tok/s | ETA 14 min
+  [2026-11-01 22:03:10] gsm8k L3 72/300 | batch 8 26s | 24.6 tok/s | ETA 14 min
+  [2026-11-01 22:03:43] gsm8k L3 80/300 | batch 8 33s | 24.3 tok/s | ETA 13 min
+  [2026-11-01 22:04:09] gsm8k L3 88/300 | batch 8 27s | 24.3 tok/s | ETA 13 min
+  [2026-11-01 22:04:47] gsm8k L3 96/300 | batch 8 38s | 23.9 tok/s | ETA 13 min
+  [2026-11-01 22:05:24] gsm8k L3 104/300 | batch 8 36s | 23.9 tok/s | ETA 12 min
+  [2026-11-01 22:06:02] gsm8k L3 112/300 | batch 8 39s | 23.6 tok/s | ETA 12 min
+  [2026-11-01 22:06:33] gsm8k L3 120/300 | batch 8 31s | 23.5 tok/s | ETA 12 min
+  [2026-11-01 22:07:26] gsm8k L3 128/300 | batch 8 53s | 23.0 tok/s | ETA 12 min
+  [2026-11-01 22:08:01] gsm8k L3 135/300 | batch 7 35s | 23.0 tok/s | ETA 11 min
+  [2026-11-01 22:08:30] gsm8k L3 142/300 | batch 7 29s | 23.1 tok/s | ETA 11 min
+  [2026-11-01 22:08:58] gsm8k L3 149/300 | batch 7 28s | 23.3 tok/s | ETA 10 min
+  [2026-11-01 22:09:29] gsm8k L3 156/300 | batch 7 31s | 23.2 tok/s | ETA 10 min
+  [2026-11-01 22:09:54] gsm8k L3 163/300 | batch 7 25s | 24.0 tok/s | ETA 9 min
+  [2026-11-01 22:10:13] gsm8k L3 170/300 | batch 7 19s | 24.5 tok/s | ETA 9 min
+  [2026-11-01 22:10:29] gsm8k L3 177/300 | batch 7 16s | 25.2 tok/s | ETA 8 min
+  [2026-11-01 22:10:46] gsm8k L3 184/300 | batch 7 17s | 25.7 tok/s | ETA 8 min
+  [2026-11-01 22:11:03] gsm8k L3 191/300 | batch 7 17s | 26.1 tok/s | ETA 7 min
+  [2026-11-01 22:11:30] gsm8k L3 198/300 | batch 7 27s | 26.2 tok/s | ETA 7 min
+  [2026-11-01 22:11:46] gsm8k L3 205/300 | batch 7 17s | 26.7 tok/s | ETA 6 min
+  [2026-11-01 22:12:04] gsm8k L3 212/300 | batch 7 18s | 27.1 tok/s | ETA 5 min
+  [2026-11-01 22:12:21] gsm8k L3 219/300 | batch 7 17s | 27.4 tok/s | ETA 5 min
+  [2026-11-01 22:12:42] gsm8k L3 226/300 | batch 7 20s | 27.8 tok/s | ETA 5 min
+  [2026-11-01 22:12:58] gsm8k L3 233/300 | batch 7 16s | 28.2 tok/s | ETA 4 min
+  [2026-11-01 22:13:18] gsm8k L3 240/300 | batch 7 21s | 28.6 tok/s | ETA 4 min
+  [2026-11-01 22:13:39] gsm8k L3 247/300 | batch 7 20s | 29.1 tok/s | ETA 3 min
+  [2026-11-01 22:13:56] gsm8k L3 254/300 | batch 7 18s | 29.3 tok/s | ETA 3 min
+  [2026-11-01 22:14:17] gsm8k L3 261/300 | batch 7 21s | 29.8 tok/s | ETA 2 min
+  [2026-11-01 22:14:41] gsm8k L3 268/300 | batch 7 24s | 30.0 tok/s | ETA 2 min
+  [2026-11-01 22:15:08] gsm8k L3 275/300 | batch 7 28s | 30.1 tok/s | ETA 1 min
+  [2026-11-01 22:15:35] gsm8k L3 282/300 | batch 7 27s | 30.2 tok/s | ETA 1 min
+  [2026-11-01 22:15:58] gsm8k L3 289/300 | batch 7 23s | 30.6 tok/s | ETA 1 min
+  [2026-11-01 22:16:25] gsm8k L3 295/300 | batch 6 27s | 30.8 tok/s | ETA 0 min
+  [2026-11-01 22:16:53] gsm8k L3 300/300 | batch 5 28s | 30.6 tok/s | ETA 0 min
+== done gsm8k L3: {"bench": "gsm8k", "loops": 3, "n": 300, "errors": 0, "gen_tokens": 33174, "prompt_tokens": 54187, "hit_max": 3, "avg_gen_len": 110.6, "approx_flops": 644724180000000.0, "acc_live": 0.8633, "wall_minutes": 18.0}
+[2026-11-01 22:16:53] math500 L3: 100 items, 0 already done, 100 to run
+  [2026-11-01 22:17:41] math500 L3 5/100 | batch 5 47s | 24.2 tok/s | ETA 15 min
+  [2026-11-01 22:18:23] math500 L3 10/100 | batch 5 43s | 28.9 tok/s | ETA 14 min
+  [2026-11-01 22:19:18] math500 L3 15/100 | batch 5 54s | 28.0 tok/s | ETA 14 min
+  [2026-11-01 22:19:55] math500 L3 20/100 | batch 5 37s | 30.8 tok/s | ETA 12 min
+  [2026-11-01 22:20:41] math500 L3 25/100 | batch 5 46s | 30.4 tok/s | ETA 11 min
+  [2026-11-01 22:21:33] math500 L3 30/100 | batch 5 52s | 32.8 tok/s | ETA 11 min
+  [2026-11-01 22:22:27] math500 L3 35/100 | batch 5 54s | 32.8 tok/s | ETA 10 min
+  [2026-11-01 22:23:20] math500 L3 40/100 | batch 5 53s | 32.3 tok/s | ETA 10 min
+  [2026-11-01 22:23:56] math500 L3 45/100 | batch 5 36s | 32.9 tok/s | ETA 9 min
+  [2026-11-01 22:24:50] math500 L3 50/100 | batch 5 53s | 32.9 tok/s | ETA 8 min
+  [2026-11-01 22:25:38] math500 L3 55/100 | batch 5 49s | 33.3 tok/s | ETA 7 min
+  [2026-11-01 22:26:34] math500 L3 60/100 | batch 5 56s | 33.8 tok/s | ETA 6 min
+  [2026-11-01 22:27:35] math500 L3 65/100 | batch 5 61s | 34.1 tok/s | ETA 6 min
+  [2026-11-01 22:29:28] math500 L3 70/100 | batch 5 112s | 31.9 tok/s | ETA 5 min
+  [2026-11-01 22:31:23] math500 L3 75/100 | batch 5 116s | 30.2 tok/s | ETA 5 min
+  [2026-11-01 22:33:17] math500 L3 80/100 | batch 5 114s | 28.7 tok/s | ETA 4 min
+  [2026-11-01 22:35:11] math500 L3 84/100 | batch 4 114s | 27.6 tok/s | ETA 3 min
+  [2026-11-01 22:37:06] math500 L3 88/100 | batch 4 115s | 26.5 tok/s | ETA 3 min
+  [2026-11-01 22:38:56] math500 L3 92/100 | batch 4 110s | 25.7 tok/s | ETA 2 min
+  [2026-11-01 22:40:50] math500 L3 95/100 | batch 3 113s | 24.8 tok/s | ETA 1 min
+  [2026-11-01 22:42:44] math500 L3 98/100 | batch 3 115s | 23.9 tok/s | ETA 1 min
+  [2026-11-01 22:44:35] math500 L3 100/100 | batch 2 111s | 22.9 tok/s | ETA 0 min
+== done math500 L3: {"bench": "math500", "loops": 3, "n": 100, "errors": 0, "gen_tokens": 38121, "prompt_tokens": 15652, "hit_max": 35, "avg_gen_len": 381.2, "approx_flops": 396844740000000.0, "acc_live": 0.56, "wall_minutes": 27.7}
+[2026-11-01 22:44:35] mbpp L3: 150 items, 0 already done, 150 to run
+  [2026-11-01 22:45:29] mbpp L3 11/150 | batch 11 54s | 25.9 tok/s | ETA 11 min
+  [2026-11-01 22:46:26] mbpp L3 22/150 | batch 11 57s | 22.5 tok/s | ETA 11 min
+  [2026-11-01 22:47:21] mbpp L3 33/150 | batch 11 55s | 20.8 tok/s | ETA 10 min
+  [2026-11-01 22:48:18] mbpp L3 44/150 | batch 11 57s | 20.7 tok/s | ETA 9 min
+  [2026-11-01 22:49:17] mbpp L3 55/150 | batch 11 59s | 20.0 tok/s | ETA 8 min
+  [2026-11-01 22:50:10] mbpp L3 66/150 | batch 11 53s | 19.5 tok/s | ETA 7 min
+  [2026-11-01 22:50:54] mbpp L3 77/150 | batch 11 43s | 22.9 tok/s | ETA 6 min
+  [2026-11-01 22:51:47] mbpp L3 88/150 | batch 11 53s | 22.5 tok/s | ETA 5 min
+  [2026-11-01 22:52:33] mbpp L3 99/150 | batch 11 46s | 24.7 tok/s | ETA 4 min
+  [2026-11-01 22:53:22] mbpp L3 109/150 | batch 10 49s | 25.0 tok/s | ETA 3 min
+  [2026-11-01 22:54:07] mbpp L3 119/150 | batch 10 46s | 25.6 tok/s | ETA 2 min
+  [2026-11-01 22:54:50] mbpp L3 129/150 | batch 10 42s | 26.1 tok/s | ETA 2 min
+  [2026-11-01 22:55:33] mbpp L3 138/150 | batch 9 43s | 26.5 tok/s | ETA 1 min
+  [2026-11-01 22:56:20] mbpp L3 146/150 | batch 8 47s | 26.0 tok/s | ETA 0 min
+  [2026-11-01 22:56:58] mbpp L3 150/150 | batch 4 38s | 25.7 tok/s | ETA 0 min
+== done mbpp L3: {"bench": "mbpp", "loops": 3, "n": 150, "errors": 0, "gen_tokens": 19049, "prompt_tokens": 8303, "hit_max": 35, "avg_gen_len": 127.0, "approx_flops": 201857760000000.0, "wall_minutes": 12.4}
+[2026-11-01 22:56:58] humaneval@codeblock_indent_v2 L3: 164 items, 0 already done, 164 to run
+  [2026-11-01 22:57:59] humaneval@codeblock_indent_v2 L3 9/164 | batch 9 62s | 21.0 tok/s | ETA 18 min
+  [2026-11-01 22:59:00] humaneval@codeblock_indent_v2 L3 17/164 | batch 8 60s | 15.7 tok/s | ETA 18 min
+  [2026-11-01 23:00:12] humaneval@codeblock_indent_v2 L3 25/164 | batch 8 72s | 15.7 tok/s | ETA 18 min
+  [2026-11-01 23:01:29] humaneval@codeblock_indent_v2 L3 33/164 | batch 8 76s | 14.9 tok/s | ETA 18 min
+  [2026-11-01 23:02:39] humaneval@codeblock_indent_v2 L3 41/164 | batch 8 70s | 13.5 tok/s | ETA 17 min
+  [2026-11-01 23:03:49] humaneval@codeblock_indent_v2 L3 49/164 | batch 8 70s | 13.9 tok/s | ETA 16 min
+  [2026-11-01 23:04:59] humaneval@codeblock_indent_v2 L3 57/164 | batch 8 70s | 14.0 tok/s | ETA 15 min
+  [2026-11-01 23:06:09] humaneval@codeblock_indent_v2 L3 64/164 | batch 7 70s | 14.5 tok/s | ETA 14 min
+  [2026-11-01 23:07:20] humaneval@codeblock_indent_v2 L3 71/164 | batch 7 70s | 15.1 tok/s | ETA 14 min
+  [2026-11-01 23:08:28] humaneval@codeblock_indent_v2 L3 78/164 | batch 7 68s | 15.1 tok/s | ETA 13 min
+  [2026-11-01 23:09:37] humaneval@codeblock_indent_v2 L3 85/164 | batch 7 69s | 15.0 tok/s | ETA 12 min
+  [2026-11-01 23:10:49] humaneval@codeblock_indent_v2 L3 92/164 | batch 7 72s | 15.6 tok/s | ETA 11 min
+  [2026-11-01 23:11:56] humaneval@codeblock_indent_v2 L3 99/164 | batch 7 66s | 15.3 tok/s | ETA 10 min
+  [2026-11-01 23:13:01] humaneval@codeblock_indent_v2 L3 106/164 | batch 7 65s | 15.4 tok/s | ETA 9 min
+  [2026-11-01 23:14:07] humaneval@codeblock_indent_v2 L3 113/164 | batch 7 66s | 14.9 tok/s | ETA 8 min
+  [2026-11-01 23:15:13] humaneval@codeblock_indent_v2 L3 120/164 | batch 7 65s | 15.1 tok/s | ETA 7 min
+  [2026-11-01 23:16:22] humaneval@codeblock_indent_v2 L3 127/164 | batch 7 69s | 15.4 tok/s | ETA 6 min
+  [2026-11-01 23:17:28] humaneval@codeblock_indent_v2 L3 133/164 | batch 6 67s | 15.6 tok/s | ETA 5 min
+  [2026-11-01 23:18:37] humaneval@codeblock_indent_v2 L3 139/164 | batch 6 69s | 15.6 tok/s | ETA 4 min
+  [2026-11-01 23:19:47] humaneval@codeblock_indent_v2 L3 145/164 | batch 6 69s | 15.5 tok/s | ETA 3 min
+  [2026-11-01 23:20:55] humaneval@codeblock_indent_v2 L3 150/164 | batch 5 68s | 15.2 tok/s | ETA 2 min
+  [2026-11-01 23:22:04] humaneval@codeblock_indent_v2 L3 155/164 | batch 5 69s | 15.2 tok/s | ETA 1 min
+  [2026-11-01 23:23:14] humaneval@codeblock_indent_v2 L3 160/164 | batch 5 69s | 15.0 tok/s | ETA 1 min
+  [2026-11-01 23:23:44] humaneval@codeblock_indent_v2 L3 164/164 | batch 4 30s | 14.9 tok/s | ETA 0 min
+== done humaneval@codeblock_indent_v2 L3: {"bench": "humaneval", "loops": 3, "n": 164, "errors": 0, "gen_tokens": 23914, "prompt_tokens": 23288, "hit_max": 41, "avg_gen_len": 145.8, "approx_flops": 348350760000000.0, "wall_minutes": 26.8}
+===== run004_baseline finished 2026-11-01 23:23:44

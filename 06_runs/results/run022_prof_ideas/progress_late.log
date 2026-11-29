@@ -1,0 +1,50 @@
+  linear entry map fitted on 78698 generated tokens (150 batches)
+  entry adapter val step 0 (linear map): {'kl': 0.1222, 'agree': 0.9496}
+  adapter step 1/1000 | kl 0.1060 | 0.0 min | ETA 16 min
+  adapter step 25/1000 | kl 0.0578 | 0.3 min | ETA 10 min
+  adapter step 50/1000 | kl 0.0207 | 0.5 min | ETA 9 min
+  adapter step 75/1000 | kl 0.0354 | 0.7 min | ETA 9 min
+  adapter step 100/1000 | kl 0.0134 | 1.0 min | ETA 9 min
+  adapter step 125/1000 | kl 0.0138 | 1.2 min | ETA 9 min
+  adapter step 150/1000 | kl 0.0264 | 1.5 min | ETA 8 min
+  adapter step 175/1000 | kl 0.0304 | 1.7 min | ETA 8 min
+  adapter step 200/1000 | kl 0.0178 | 1.9 min | ETA 8 min
+  adapter step 225/1000 | kl 0.0195 | 2.2 min | ETA 8 min
+  adapter step 250/1000 | kl 0.0147 | 2.4 min | ETA 7 min
+  entry adapter val step 250: {'kl': 0.0234, 'agree': 0.978}
+  adapter step 275/1000 | kl 0.0166 | 2.9 min | ETA 8 min
+  adapter step 300/1000 | kl 0.0093 | 3.1 min | ETA 7 min
+  adapter step 325/1000 | kl 0.0107 | 3.3 min | ETA 7 min
+  adapter step 350/1000 | kl 0.0385 | 3.6 min | ETA 7 min
+  adapter step 375/1000 | kl 0.0205 | 3.8 min | ETA 6 min
+  adapter step 400/1000 | kl 0.0070 | 4.0 min | ETA 6 min
+  adapter step 425/1000 | kl 0.0102 | 4.2 min | ETA 6 min
+  adapter step 450/1000 | kl 0.0123 | 4.5 min | ETA 5 min
+  adapter step 475/1000 | kl 0.0478 | 4.7 min | ETA 5 min
+  adapter step 500/1000 | kl 0.0068 | 4.9 min | ETA 5 min
+  entry adapter val step 500: {'kl': 0.0204, 'agree': 0.9784}
+  adapter step 525/1000 | kl 0.0099 | 5.4 min | ETA 5 min
+  adapter step 550/1000 | kl 0.0088 | 5.6 min | ETA 5 min
+  adapter step 575/1000 | kl 0.0108 | 5.8 min | ETA 4 min
+  adapter step 600/1000 | kl 0.0098 | 6.1 min | ETA 4 min
+  adapter step 625/1000 | kl 0.0118 | 6.3 min | ETA 4 min
+  adapter step 650/1000 | kl 0.0089 | 6.5 min | ETA 4 min
+  adapter step 675/1000 | kl 0.0483 | 6.8 min | ETA 3 min
+  adapter step 700/1000 | kl 0.0152 | 7.0 min | ETA 3 min
+  adapter step 725/1000 | kl 0.0337 | 7.2 min | ETA 3 min
+  adapter step 750/1000 | kl 0.0033 | 7.5 min | ETA 2 min
+  entry adapter val step 750: {'kl': 0.0179, 'agree': 0.9801}
+  adapter step 775/1000 | kl 0.0296 | 7.9 min | ETA 2 min
+  adapter step 800/1000 | kl 0.0145 | 8.1 min | ETA 2 min
+  adapter step 825/1000 | kl 0.0362 | 8.4 min | ETA 2 min
+  adapter step 850/1000 | kl 0.0165 | 8.6 min | ETA 2 min
+  adapter step 875/1000 | kl 0.0112 | 8.9 min | ETA 1 min
+  adapter step 900/1000 | kl 0.0099 | 9.1 min | ETA 1 min
+  adapter step 925/1000 | kl 0.0134 | 9.3 min | ETA 1 min
+  adapter step 950/1000 | kl 0.0611 | 9.5 min | ETA 1 min
+  adapter step 975/1000 | kl 0.0181 | 9.8 min | ETA 0 min
+  adapter step 1000/1000 | kl 0.0252 | 10.0 min | ETA 0 min
+  entry adapter val step 1000: {'kl': 0.0175, 'agree': 0.9799}
+  entry adapter: best step 1000 {'step': 1000, 'kl': 0.0175, 'agree': 0.9799} -> entry_adapter.pt
+late entry: agreement with the full-depth argmax {'EE1': 0.9205, 'EE2': 0.9655, 'EE3': 0.9848, 'LE_linear': 0.9473, 'LE_adapter': 0.9789} | KL {'EE1': 0.2274, 'EE2': 0.0378, 'EE3': 0.0067, 'LE_linear': 0.133, 'LE_adapter': 0.019}
+  EE2 vs LE adapter: {'both': 0.9513, 'only_EE2': 0.0142, 'only_LE': 0.0276, 'neither': 0.0069, 'best_of_two (oracle chooser, 2 loops)': 0.9931, 'best_of_EE1_EE2_LE': 0.9944, 'hard_tokens (p1<0.9)': {'EE2': 0.873, 'LE': 0.9297, 'best_of_two': 0.9744}, 'easy_tokens (p1>=0.9)': {'EE2': 0.9985, 'LE': 0.9965, 'best_of_two': 0.9998}}

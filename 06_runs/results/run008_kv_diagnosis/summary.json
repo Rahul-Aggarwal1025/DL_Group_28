@@ -1,0 +1,70 @@
+{
+  "gsm8k__full_conf0.9_oraclekv": {
+    "n": 300,
+    "gen_tokens": 33778,
+    "avg_exit_per_token": 1.715,
+    "avg_batch_loops": 4.0,
+    "hit_max": 2,
+    "avg_gen_len": 112.6,
+    "minutes": 46.2,
+    "acc_live": 0.8233
+  },
+  "gsm8k__full_conf0.9": {
+    "n": 300,
+    "gen_tokens": 32773,
+    "avg_exit_per_token": 1.774,
+    "avg_batch_loops": 2.613,
+    "hit_max": 7,
+    "avg_gen_len": 109.2,
+    "minutes": 33.3,
+    "acc_live": 0.6533
+  },
+  "mbpp__full_conf0.9_oraclekv": {
+    "n": 150,
+    "gen_tokens": 20332,
+    "avg_exit_per_token": 1.82,
+    "avg_batch_loops": 4.0,
+    "hit_max": 35,
+    "avg_gen_len": 135.5,
+    "minutes": 6.9
+  },
+  "mbpp__full_conf0.9": {
+    "n": 150,
+    "gen_tokens": 23097,
+    "avg_exit_per_token": 1.928,
+    "avg_batch_loops": 3.5,
+    "hit_max": 50,
+    "avg_gen_len": 154.0,
+    "minutes": 3.3
+  },
+  "gsm8k__shared_conf0.9_oraclekv": {
+    "n": 300,
+    "gen_tokens": 33523,
+    "avg_exit_per_token": 1.82,
+    "avg_batch_loops": 4.0,
+    "hit_max": 6,
+    "avg_gen_len": 111.7,
+    "minutes": 5.8,
+    "acc_live": 0.74
+  },
+  "gsm8k__full_always4": {
+    "n": 300,
+    "gen_tokens": 34091,
+    "avg_exit_per_token": 4.0,
+    "avg_batch_loops": 4.0,
+    "hit_max": 3,
+    "avg_gen_len": 113.6,
+    "minutes": 6.1,
+    "acc_live": 0.8633
+  },
+  "gsm8k__full_conf0.5_oraclekv": {
+    "n": 300,
+    "gen_tokens": 33118,
+    "avg_exit_per_token": 1.237,
+    "avg_batch_loops": 4.0,
+    "hit_max": 3,
+    "avg_gen_len": 110.4,
+    "minutes": 5.8,
+    "acc_live": 0.68
+  }
+}

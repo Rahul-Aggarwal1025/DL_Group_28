@@ -1,0 +1,21 @@
+{
+  "math500__full_conf0.9min2": {
+    "n": 100,
+    "gen_tokens": 32853,
+    "avg_exit_per_token": 2.356,
+    "avg_batch_loops": 3.394,
+    "hit_max": 29,
+    "avg_gen_len": 328.5,
+    "minutes": 6.3,
+    "acc_live": 0.57
+  },
+  "mbpp__full_conf0.9min2": {
+    "n": 150,
+    "gen_tokens": 19405,
+    "avg_exit_per_token": 2.581,
+    "avg_batch_loops": 3.439,
+    "hit_max": 29,
+    "avg_gen_len": 129.4,
+    "minutes": 3.1
+  }
+}

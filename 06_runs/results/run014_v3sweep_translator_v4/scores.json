@@ -1,0 +1,437 @@
+{
+ "scores": {
+  "gsm8k__full_always1": {
+   "n": 300,
+   "acc": 27.67,
+   "avg_loops": 1.0
+  },
+  "gsm8k__full_conf0.9_tr4_r256e": {
+   "n": 300,
+   "acc": 73.67,
+   "avg_loops": 1.725
+  },
+  "gsm8k__full_conf0.9first0.995_tr4_r256e": {
+   "n": 300,
+   "acc": 80.67,
+   "avg_loops": 1.989
+  },
+  "gsm8k__full_conf0.9first0.999_tr3_r256e": {
+   "n": 300,
+   "acc": 79.33,
+   "avg_loops": 2.13
+  },
+  "gsm8k__full_conf0.9first0.99_tr3_r256e": {
+   "n": 300,
+   "acc": 79.0,
+   "avg_loops": 1.934
+  },
+  "humaneval@instruct__full_always1": {
+   "n": 163,
+   "acc": 30.67,
+   "avg_loops": 1.0
+  },
+  "humaneval@instruct__full_conf0.9_tr4_r256e": {
+   "n": 163,
+   "acc": 53.99,
+   "avg_loops": 1.292
+  },
+  "humaneval@instruct__full_conf0.9first0.995_tr3_r256e": {
+   "n": 163,
+   "acc": 55.21,
+   "avg_loops": 1.532
+  },
+  "humaneval@instruct__full_conf0.9first0.995_tr4_r256e": {
+   "n": 163,
+   "acc": 55.21,
+   "avg_loops": 1.546
+  },
+  "humaneval@instruct__full_conf0.9first0.999_tr3_r256e": {
+   "n": 163,
+   "acc": 56.44,
+   "avg_loops": 1.666
+  },
+  "mbpp__full_always1": {
+   "n": 150,
+   "acc": 38.0,
+   "avg_loops": 1.0
+  },
+  "mbpp__full_conf0.9_tr4_r256e": {
+   "n": 150,
+   "acc": 54.67,
+   "avg_loops": 1.883
+  },
+  "mbpp__full_conf0.9first0.995_tr3_r256e": {
+   "n": 150,
+   "acc": 58.67,
+   "avg_loops": 2.261
+  },
+  "mbpp__full_conf0.9first0.995_tr4_r256e": {
+   "n": 150,
+   "acc": 57.33,
+   "avg_loops": 2.217
+  },
+  "math500__full_always1": {
+   "n": 100,
+   "acc": 23.0,
+   "avg_loops": 1.0
+  },
+  "math500__full_conf0.9_tr4_r256e": {
+   "n": 100,
+   "acc": 45.0,
+   "avg_loops": 1.635
+  },
+  "math500__full_conf0.9first0.995_tr3_r256e": {
+   "n": 100,
+   "acc": 46.0,
+   "avg_loops": 1.778
+  },
+  "math500__full_conf0.9first0.995_tr4_r256e": {
+   "n": 100,
+   "acc": 50.0,
+   "avg_loops": 1.789
+  },
+  "math500__full_conf0.9first0.99_tr3_r256e": {
+   "n": 100,
+   "acc": 47.0,
+   "avg_loops": 1.758
+  }
+ },
+ "table_acc_loops": {
+  "gsm8k": {
+   "always1": [
+    27.7,
+    1.0
+   ],
+   "always2": [
+    75.7,
+    2.0
+   ],
+   "always3": [
+    84.3,
+    3.0
+   ],
+   "always4": [
+    86.3,
+    4.0
+   ],
+   "copyfwd": [
+    65.3,
+    1.774
+   ],
+   "v3": [
+    76.7,
+    1.732,
+    "equal-compute fixed1/2 mix: 62.8"
+   ],
+   "v3_first0.995": [
+    81.0,
+    1.991,
+    "equal-compute fixed1/2 mix: 75.2"
+   ],
+   "min2": [
+    83.0,
+    2.486
+   ],
+   "conf0.9_tr4_r256e": [
+    73.7,
+    1.725,
+    "equal-compute fixed1/2 mix: 62.5"
+   ],
+   "conf0.9first0.995_tr4_r256e": [
+    80.7,
+    1.989,
+    "equal-compute fixed1/2 mix: 75.1"
+   ],
+   "conf0.9first0.999_tr3_r256e": [
+    79.3,
+    2.13
+   ],
+   "conf0.9first0.99_tr3_r256e": [
+    79.0,
+    1.934,
+    "equal-compute fixed1/2 mix: 72.5"
+   ]
+  },
+  "humaneval@instruct": {
+   "always1": [
+    30.7,
+    1.0
+   ],
+   "always2": [
+    57.7,
+    2.0
+   ],
+   "always4": [
+    62.6,
+    4.0
+   ],
+   "copyfwd": [
+    31.9,
+    1.435
+   ],
+   "v3": [
+    56.4,
+    1.293,
+    "equal-compute fixed1/2 mix: 38.6"
+   ],
+   "v3_first0.995": [
+    55.2,
+    1.532,
+    "equal-compute fixed1/2 mix: 45.0"
+   ],
+   "min2": [
+    63.2,
+    2.195
+   ],
+   "conf0.9_tr4_r256e": [
+    54.0,
+    1.292,
+    "equal-compute fixed1/2 mix: 38.6"
+   ],
+   "conf0.9first0.995_tr3_r256e": [
+    55.2,
+    1.532,
+    "equal-compute fixed1/2 mix: 45.0"
+   ],
+   "conf0.9first0.995_tr4_r256e": [
+    55.2,
+    1.546,
+    "equal-compute fixed1/2 mix: 45.4"
+   ],
+   "conf0.9first0.999_tr3_r256e": [
+    56.4,
+    1.666,
+    "equal-compute fixed1/2 mix: 48.7"
+   ]
+  },
+  "mbpp": {
+   "always1": [
+    38.0,
+    1.0
+   ],
+   "always2": [
+    58.0,
+    2.0
+   ],
+   "always4": [
+    55.3,
+    4.0
+   ],
+   "copyfwd": [
+    36.7,
+    1.928
+   ],
+   "v3": [
+    54.0,
+    1.875,
+    "equal-compute fixed1/2 mix: 55.5"
+   ],
+   "v3_first0.995": [
+    58.7,
+    2.261
+   ],
+   "min2": [
+    56.7,
+    2.581
+   ],
+   "conf0.9_tr4_r256e": [
+    54.7,
+    1.883,
+    "equal-compute fixed1/2 mix: 55.7"
+   ],
+   "conf0.9first0.995_tr3_r256e": [
+    58.7,
+    2.261
+   ],
+   "conf0.9first0.995_tr4_r256e": [
+    57.3,
+    2.217
+   ]
+  },
+  "math500": {
+   "always1": [
+    23.0,
+    1.0
+   ],
+   "always2": [
+    54.0,
+    2.0
+   ],
+   "always4": [
+    57.0,
+    4.0
+   ],
+   "copyfwd": [
+    36.0,
+    1.678
+   ],
+   "v3": [
+    40.0,
+    1.603,
+    "equal-compute fixed1/2 mix: 41.7"
+   ],
+   "v3_first0.995": [
+    46.0,
+    1.778,
+    "equal-compute fixed1/2 mix: 47.1"
+   ],
+   "min2": [
+    59.0,
+    2.356
+   ],
+   "conf0.9_tr4_r256e": [
+    45.0,
+    1.635,
+    "equal-compute fixed1/2 mix: 42.7"
+   ],
+   "conf0.9first0.995_tr3_r256e": [
+    46.0,
+    1.778,
+    "equal-compute fixed1/2 mix: 47.1"
+   ],
+   "conf0.9first0.995_tr4_r256e": [
+    50.0,
+    1.789,
+    "equal-compute fixed1/2 mix: 47.5"
+   ],
+   "conf0.9first0.99_tr3_r256e": [
+    47.0,
+    1.758,
+    "equal-compute fixed1/2 mix: 46.5"
+   ]
+  }
+ },
+ "paired_sign_tests": {
+  "gsm8k: v3 vs always1": "76.7 vs 27.7 (n=300, +157/-10, p=4.03e-35)",
+  "gsm8k: v3 vs always2": "76.7 vs 75.7 (n=300, +29/-26, p=0.788)",
+  "gsm8k: v3 vs always4": "76.7 vs 86.3 (n=300, +7/-36, p=8.96e-06)",
+  "gsm8k: v3 vs copyfwd": "76.7 vs 65.3 (n=300, +45/-11, p=5.38e-06)",
+  "gsm8k: v3 vs v3_first0.995": "76.7 vs 81.0 (n=300, +9/-22, p=0.0294)",
+  "gsm8k: v3_first0.995 vs always1": "81.0 vs 27.7 (n=300, +165/-5, p=1.54e-42)",
+  "gsm8k: v3_first0.995 vs always2": "81.0 vs 75.7 (n=300, +36/-20, p=0.044)",
+  "gsm8k: v3_first0.995 vs always4": "81.0 vs 86.3 (n=300, +10/-26, p=0.0113)",
+  "gsm8k: v3_first0.995 vs copyfwd": "81.0 vs 65.3 (n=300, +57/-10, p=4.04e-09)",
+  "gsm8k: v3_first0.995 vs v3": "81.0 vs 76.7 (n=300, +22/-9, p=0.0294)",
+  "gsm8k: conf0.9_tr4_r256e vs always1": "73.7 vs 27.7 (n=300, +148/-10, p=1.17e-32)",
+  "gsm8k: conf0.9_tr4_r256e vs always2": "73.7 vs 75.7 (n=300, +23/-29, p=0.488)",
+  "gsm8k: conf0.9_tr4_r256e vs always4": "73.7 vs 86.3 (n=300, +6/-44, p=3.24e-08)",
+  "gsm8k: conf0.9_tr4_r256e vs copyfwd": "73.7 vs 65.3 (n=300, +40/-15, p=0.00102)",
+  "gsm8k: conf0.9_tr4_r256e vs v3": "73.7 vs 76.7 (n=300, +6/-15, p=0.0784)",
+  "gsm8k: conf0.9_tr4_r256e vs v3_first0.995": "73.7 vs 81.0 (n=300, +10/-32, p=0.000941)",
+  "gsm8k: conf0.9first0.995_tr4_r256e vs always1": "80.7 vs 27.7 (n=300, +164/-5, p=2.98e-42)",
+  "gsm8k: conf0.9first0.995_tr4_r256e vs always2": "80.7 vs 75.7 (n=300, +34/-19, p=0.0534)",
+  "gsm8k: conf0.9first0.995_tr4_r256e vs always4": "80.7 vs 86.3 (n=300, +10/-27, p=0.00763)",
+  "gsm8k: conf0.9first0.995_tr4_r256e vs copyfwd": "80.7 vs 65.3 (n=300, +55/-9, p=3.54e-09)",
+  "gsm8k: conf0.9first0.995_tr4_r256e vs v3": "80.7 vs 76.7 (n=300, +22/-10, p=0.0501)",
+  "gsm8k: conf0.9first0.995_tr4_r256e vs v3_first0.995": "80.7 vs 81.0 (n=300, +9/-10, p=1)",
+  "gsm8k: conf0.9first0.999_tr3_r256e vs always1": "79.3 vs 27.7 (n=300, +159/-4, p=4.97e-42)",
+  "gsm8k: conf0.9first0.999_tr3_r256e vs always2": "79.3 vs 75.7 (n=300, +35/-24, p=0.193)",
+  "gsm8k: conf0.9first0.999_tr3_r256e vs always4": "79.3 vs 86.3 (n=300, +10/-31, p=0.00145)",
+  "gsm8k: conf0.9first0.999_tr3_r256e vs copyfwd": "79.3 vs 65.3 (n=300, +55/-13, p=2.75e-07)",
+  "gsm8k: conf0.9first0.999_tr3_r256e vs v3": "79.3 vs 76.7 (n=300, +22/-14, p=0.243)",
+  "gsm8k: conf0.9first0.999_tr3_r256e vs v3_first0.995": "79.3 vs 81.0 (n=300, +6/-11, p=0.332)",
+  "gsm8k: conf0.9first0.99_tr3_r256e vs always1": "79.0 vs 27.7 (n=300, +160/-6, p=5.89e-40)",
+  "gsm8k: conf0.9first0.99_tr3_r256e vs always2": "79.0 vs 75.7 (n=300, +33/-23, p=0.229)",
+  "gsm8k: conf0.9first0.99_tr3_r256e vs always4": "79.0 vs 86.3 (n=300, +7/-29, p=0.000313)",
+  "gsm8k: conf0.9first0.99_tr3_r256e vs copyfwd": "79.0 vs 65.3 (n=300, +49/-8, p=2.72e-08)",
+  "gsm8k: conf0.9first0.99_tr3_r256e vs v3": "79.0 vs 76.7 (n=300, +15/-8, p=0.21)",
+  "gsm8k: conf0.9first0.99_tr3_r256e vs v3_first0.995": "79.0 vs 81.0 (n=300, +4/-10, p=0.18)",
+  "humaneval@instruct: v3 vs always1": "56.4 vs 30.7 (n=163, +46/-4, p=4.46e-10)",
+  "humaneval@instruct: v3 vs always2": "56.4 vs 57.7 (n=163, +13/-15, p=0.851)",
+  "humaneval@instruct: v3 vs always4": "56.4 vs 62.6 (n=163, +8/-18, p=0.0755)",
+  "humaneval@instruct: v3 vs copyfwd": "56.4 vs 31.9 (n=163, +44/-4, p=1.51e-09)",
+  "humaneval@instruct: v3 vs v3_first0.995": "56.4 vs 55.2 (n=163, +10/-8, p=0.815)",
+  "humaneval@instruct: v3_first0.995 vs always1": "55.2 vs 30.7 (n=163, +42/-2, p=1.13e-10)",
+  "humaneval@instruct: v3_first0.995 vs always2": "55.2 vs 57.7 (n=163, +9/-13, p=0.523)",
+  "humaneval@instruct: v3_first0.995 vs always4": "55.2 vs 62.6 (n=163, +4/-16, p=0.0118)",
+  "humaneval@instruct: v3_first0.995 vs copyfwd": "55.2 vs 31.9 (n=163, +43/-5, p=1.37e-08)",
+  "humaneval@instruct: v3_first0.995 vs v3": "55.2 vs 56.4 (n=163, +8/-10, p=0.815)",
+  "humaneval@instruct: conf0.9_tr4_r256e vs always1": "54.0 vs 30.7 (n=163, +41/-3, p=1.62e-09)",
+  "humaneval@instruct: conf0.9_tr4_r256e vs always2": "54.0 vs 57.7 (n=163, +10/-16, p=0.327)",
+  "humaneval@instruct: conf0.9_tr4_r256e vs always4": "54.0 vs 62.6 (n=163, +5/-19, p=0.00661)",
+  "humaneval@instruct: conf0.9_tr4_r256e vs copyfwd": "54.0 vs 31.9 (n=163, +39/-3, p=5.63e-09)",
+  "humaneval@instruct: conf0.9_tr4_r256e vs v3": "54.0 vs 56.4 (n=163, +3/-7, p=0.344)",
+  "humaneval@instruct: conf0.9_tr4_r256e vs v3_first0.995": "54.0 vs 55.2 (n=163, +10/-12, p=0.832)",
+  "humaneval@instruct: conf0.9first0.995_tr3_r256e vs always1": "55.2 vs 30.7 (n=163, +42/-2, p=1.13e-10)",
+  "humaneval@instruct: conf0.9first0.995_tr3_r256e vs always2": "55.2 vs 57.7 (n=163, +9/-13, p=0.523)",
+  "humaneval@instruct: conf0.9first0.995_tr3_r256e vs always4": "55.2 vs 62.6 (n=163, +4/-16, p=0.0118)",
+  "humaneval@instruct: conf0.9first0.995_tr3_r256e vs copyfwd": "55.2 vs 31.9 (n=163, +43/-5, p=1.37e-08)",
+  "humaneval@instruct: conf0.9first0.995_tr3_r256e vs v3": "55.2 vs 56.4 (n=163, +8/-10, p=0.815)",
+  "humaneval@instruct: conf0.9first0.995_tr3_r256e vs v3_first0.995": "55.2 vs 55.2 (n=163, +0/-0, p=1)",
+  "humaneval@instruct: conf0.9first0.995_tr4_r256e vs always1": "55.2 vs 30.7 (n=163, +45/-5, p=4.21e-09)",
+  "humaneval@instruct: conf0.9first0.995_tr4_r256e vs always2": "55.2 vs 57.7 (n=163, +12/-16, p=0.572)",
+  "humaneval@instruct: conf0.9first0.995_tr4_r256e vs always4": "55.2 vs 62.6 (n=163, +5/-17, p=0.0169)",
+  "humaneval@instruct: conf0.9first0.995_tr4_r256e vs copyfwd": "55.2 vs 31.9 (n=163, +44/-6, p=3.24e-08)",
+  "humaneval@instruct: conf0.9first0.995_tr4_r256e vs v3": "55.2 vs 56.4 (n=163, +8/-10, p=0.815)",
+  "humaneval@instruct: conf0.9first0.995_tr4_r256e vs v3_first0.995": "55.2 vs 55.2 (n=163, +5/-5, p=1)",
+  "humaneval@instruct: conf0.9first0.999_tr3_r256e vs always1": "56.4 vs 30.7 (n=163, +45/-3, p=1.31e-10)",
+  "humaneval@instruct: conf0.9first0.999_tr3_r256e vs always2": "56.4 vs 57.7 (n=163, +9/-11, p=0.824)",
+  "humaneval@instruct: conf0.9first0.999_tr3_r256e vs always4": "56.4 vs 62.6 (n=163, +1/-11, p=0.00635)",
+  "humaneval@instruct: conf0.9first0.999_tr3_r256e vs copyfwd": "56.4 vs 31.9 (n=163, +44/-4, p=1.51e-09)",
+  "humaneval@instruct: conf0.9first0.999_tr3_r256e vs v3": "56.4 vs 56.4 (n=163, +11/-11, p=1)",
+  "humaneval@instruct: conf0.9first0.999_tr3_r256e vs v3_first0.995": "56.4 vs 55.2 (n=163, +6/-4, p=0.754)",
+  "mbpp: v3 vs always1": "54.0 vs 38.0 (n=150, +29/-5, p=3.86e-05)",
+  "mbpp: v3 vs always2": "54.0 vs 58.0 (n=150, +5/-11, p=0.21)",
+  "mbpp: v3 vs always4": "54.0 vs 55.3 (n=150, +5/-7, p=0.774)",
+  "mbpp: v3 vs copyfwd": "54.0 vs 36.7 (n=150, +33/-7, p=4.23e-05)",
+  "mbpp: v3 vs v3_first0.995": "54.0 vs 58.7 (n=150, +3/-10, p=0.0923)",
+  "mbpp: v3_first0.995 vs always1": "58.7 vs 38.0 (n=150, +35/-4, p=3.35e-07)",
+  "mbpp: v3_first0.995 vs always2": "58.7 vs 58.0 (n=150, +7/-6, p=1)",
+  "mbpp: v3_first0.995 vs always4": "58.7 vs 55.3 (n=150, +8/-3, p=0.227)",
+  "mbpp: v3_first0.995 vs copyfwd": "58.7 vs 36.7 (n=150, +40/-7, p=1.07e-06)",
+  "mbpp: v3_first0.995 vs v3": "58.7 vs 54.0 (n=150, +10/-3, p=0.0923)",
+  "mbpp: conf0.9_tr4_r256e vs always1": "54.7 vs 38.0 (n=150, +29/-4, p=1.09e-05)",
+  "mbpp: conf0.9_tr4_r256e vs always2": "54.7 vs 58.0 (n=150, +5/-10, p=0.302)",
+  "mbpp: conf0.9_tr4_r256e vs always4": "54.7 vs 55.3 (n=150, +5/-6, p=1)",
+  "mbpp: conf0.9_tr4_r256e vs copyfwd": "54.7 vs 36.7 (n=150, +33/-6, p=1.43e-05)",
+  "mbpp: conf0.9_tr4_r256e vs v3": "54.7 vs 54.0 (n=150, +6/-5, p=1)",
+  "mbpp: conf0.9_tr4_r256e vs v3_first0.995": "54.7 vs 58.7 (n=150, +3/-9, p=0.146)",
+  "mbpp: conf0.9first0.995_tr3_r256e vs always1": "58.7 vs 38.0 (n=150, +35/-4, p=3.35e-07)",
+  "mbpp: conf0.9first0.995_tr3_r256e vs always2": "58.7 vs 58.0 (n=150, +7/-6, p=1)",
+  "mbpp: conf0.9first0.995_tr3_r256e vs always4": "58.7 vs 55.3 (n=150, +8/-3, p=0.227)",
+  "mbpp: conf0.9first0.995_tr3_r256e vs copyfwd": "58.7 vs 36.7 (n=150, +40/-7, p=1.07e-06)",
+  "mbpp: conf0.9first0.995_tr3_r256e vs v3": "58.7 vs 54.0 (n=150, +10/-3, p=0.0923)",
+  "mbpp: conf0.9first0.995_tr3_r256e vs v3_first0.995": "58.7 vs 58.7 (n=150, +0/-0, p=1)",
+  "mbpp: conf0.9first0.995_tr4_r256e vs always1": "57.3 vs 38.0 (n=150, +33/-4, p=1.08e-06)",
+  "mbpp: conf0.9first0.995_tr4_r256e vs always2": "57.3 vs 58.0 (n=150, +7/-8, p=1)",
+  "mbpp: conf0.9first0.995_tr4_r256e vs always4": "57.3 vs 55.3 (n=150, +4/-1, p=0.375)",
+  "mbpp: conf0.9first0.995_tr4_r256e vs copyfwd": "57.3 vs 36.7 (n=150, +38/-7, p=3.12e-06)",
+  "mbpp: conf0.9first0.995_tr4_r256e vs v3": "57.3 vs 54.0 (n=150, +8/-3, p=0.227)",
+  "mbpp: conf0.9first0.995_tr4_r256e vs v3_first0.995": "57.3 vs 58.7 (n=150, +3/-5, p=0.727)",
+  "math500: v3 vs always1": "40.0 vs 23.0 (n=100, +22/-5, p=0.00151)",
+  "math500: v3 vs always2": "40.0 vs 54.0 (n=100, +2/-16, p=0.00131)",
+  "math500: v3 vs always4": "40.0 vs 57.0 (n=100, +1/-18, p=7.63e-05)",
+  "math500: v3 vs copyfwd": "40.0 vs 36.0 (n=100, +9/-5, p=0.424)",
+  "math500: v3 vs v3_first0.995": "40.0 vs 46.0 (n=100, +1/-7, p=0.0703)",
+  "math500: v3_first0.995 vs always1": "46.0 vs 23.0 (n=100, +28/-5, p=6.62e-05)",
+  "math500: v3_first0.995 vs always2": "46.0 vs 54.0 (n=100, +2/-10, p=0.0386)",
+  "math500: v3_first0.995 vs always4": "46.0 vs 57.0 (n=100, +3/-14, p=0.0127)",
+  "math500: v3_first0.995 vs copyfwd": "46.0 vs 36.0 (n=100, +12/-2, p=0.0129)",
+  "math500: v3_first0.995 vs v3": "46.0 vs 40.0 (n=100, +7/-1, p=0.0703)",
+  "math500: conf0.9_tr4_r256e vs always1": "45.0 vs 23.0 (n=100, +26/-4, p=5.95e-05)",
+  "math500: conf0.9_tr4_r256e vs always2": "45.0 vs 54.0 (n=100, +5/-14, p=0.0636)",
+  "math500: conf0.9_tr4_r256e vs always4": "45.0 vs 57.0 (n=100, +4/-16, p=0.0118)",
+  "math500: conf0.9_tr4_r256e vs copyfwd": "45.0 vs 36.0 (n=100, +12/-3, p=0.0352)",
+  "math500: conf0.9_tr4_r256e vs v3": "45.0 vs 40.0 (n=100, +8/-3, p=0.227)",
+  "math500: conf0.9_tr4_r256e vs v3_first0.995": "45.0 vs 46.0 (n=100, +6/-7, p=1)",
+  "math500: conf0.9first0.995_tr3_r256e vs always1": "46.0 vs 23.0 (n=100, +28/-5, p=6.62e-05)",
+  "math500: conf0.9first0.995_tr3_r256e vs always2": "46.0 vs 54.0 (n=100, +2/-10, p=0.0386)",
+  "math500: conf0.9first0.995_tr3_r256e vs always4": "46.0 vs 57.0 (n=100, +3/-14, p=0.0127)",
+  "math500: conf0.9first0.995_tr3_r256e vs copyfwd": "46.0 vs 36.0 (n=100, +12/-2, p=0.0129)",
+  "math500: conf0.9first0.995_tr3_r256e vs v3": "46.0 vs 40.0 (n=100, +7/-1, p=0.0703)",
+  "math500: conf0.9first0.995_tr3_r256e vs v3_first0.995": "46.0 vs 46.0 (n=100, +0/-0, p=1)",
+  "math500: conf0.9first0.995_tr4_r256e vs always1": "50.0 vs 23.0 (n=100, +29/-2, p=4.63e-07)",
+  "math500: conf0.9first0.995_tr4_r256e vs always2": "50.0 vs 54.0 (n=100, +5/-9, p=0.424)",
+  "math500: conf0.9first0.995_tr4_r256e vs always4": "50.0 vs 57.0 (n=100, +6/-13, p=0.167)",
+  "math500: conf0.9first0.995_tr4_r256e vs copyfwd": "50.0 vs 36.0 (n=100, +17/-3, p=0.00258)",
+  "math500: conf0.9first0.995_tr4_r256e vs v3": "50.0 vs 40.0 (n=100, +14/-4, p=0.0309)",
+  "math500: conf0.9first0.995_tr4_r256e vs v3_first0.995": "50.0 vs 46.0 (n=100, +9/-5, p=0.424)",
+  "math500: conf0.9first0.99_tr3_r256e vs always1": "47.0 vs 23.0 (n=100, +27/-3, p=8.43e-06)",
+  "math500: conf0.9first0.99_tr3_r256e vs always2": "47.0 vs 54.0 (n=100, +4/-11, p=0.118)",
+  "math500: conf0.9first0.99_tr3_r256e vs always4": "47.0 vs 57.0 (n=100, +5/-15, p=0.0414)",
+  "math500: conf0.9first0.99_tr3_r256e vs copyfwd": "47.0 vs 36.0 (n=100, +13/-2, p=0.00739)",
+  "math500: conf0.9first0.99_tr3_r256e vs v3": "47.0 vs 40.0 (n=100, +9/-2, p=0.0654)",
+  "math500: conf0.9first0.99_tr3_r256e vs v3_first0.995": "47.0 vs 46.0 (n=100, +4/-3, p=1)"
+ },
+ "note": "code = pass@1 plus (HumanEval/32 excluded); GSM8K/MATH = acc. loops = avg exits per token."
+}

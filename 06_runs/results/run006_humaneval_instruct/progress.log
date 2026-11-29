@@ -1,0 +1,99 @@
+===== run006_humaneval_instruct start 2026-11-02 01:51:58 | GPU NVIDIA GeForce RTX 4060 Laptop GPU | plan [('humaneval@instruct', 4), ('humaneval@instruct', 2), ('humaneval@instruct', 1), ('humaneval@instruct', 3)] | limit None
+[2026-11-02 01:51:58] humaneval@instruct L4: 164 items, 0 already done, 164 to run
+  [2026-11-02 01:52:30] humaneval@instruct L4 6/164 | batch 6 32s | 13.4 tok/s | ETA 14 min
+  [2026-11-02 01:53:00] humaneval@instruct L4 12/164 | batch 6 30s | 12.4 tok/s | ETA 13 min
+  [2026-11-02 01:53:41] humaneval@instruct L4 18/164 | batch 6 42s | 11.1 tok/s | ETA 14 min
+  [2026-11-02 01:54:41] humaneval@instruct L4 24/164 | batch 6 59s | 10.7 tok/s | ETA 16 min
+  [2026-11-02 01:55:12] humaneval@instruct L4 29/164 | batch 5 31s | 10.6 tok/s | ETA 15 min
+  [2026-11-02 01:55:55] humaneval@instruct L4 34/164 | batch 5 43s | 11.2 tok/s | ETA 15 min
+  [2026-11-02 01:56:30] humaneval@instruct L4 39/164 | batch 5 35s | 11.0 tok/s | ETA 15 min
+  [2026-11-02 01:57:05] humaneval@instruct L4 44/164 | batch 5 35s | 11.2 tok/s | ETA 14 min
+  [2026-11-02 01:57:33] humaneval@instruct L4 49/164 | batch 5 27s | 11.2 tok/s | ETA 13 min
+  [2026-11-02 01:58:06] humaneval@instruct L4 54/164 | batch 5 33s | 11.2 tok/s | ETA 12 min
+  [2026-11-02 01:58:46] humaneval@instruct L4 59/164 | batch 5 40s | 11.7 tok/s | ETA 12 min
+  [2026-11-02 01:59:30] humaneval@instruct L4 64/164 | batch 5 44s | 11.4 tok/s | ETA 12 min
+  [2026-11-02 02:00:14] humaneval@instruct L4 69/164 | batch 5 44s | 11.2 tok/s | ETA 11 min
+  [2026-11-02 02:00:58] humaneval@instruct L4 74/164 | batch 5 44s | 11.1 tok/s | ETA 11 min
+  [2026-11-02 02:02:12] humaneval@instruct L4 79/164 | batch 5 74s | 10.6 tok/s | ETA 11 min
+  [2026-11-02 02:03:04] humaneval@instruct L4 84/164 | batch 5 52s | 10.5 tok/s | ETA 11 min
+  [2026-11-02 02:03:54] humaneval@instruct L4 89/164 | batch 5 50s | 10.4 tok/s | ETA 10 min
+  [2026-11-02 02:04:48] humaneval@instruct L4 94/164 | batch 5 54s | 10.2 tok/s | ETA 10 min
+  [2026-11-02 02:05:36] humaneval@instruct L4 99/164 | batch 5 49s | 10.2 tok/s | ETA 9 min
+  [2026-11-02 02:06:11] humaneval@instruct L4 104/164 | batch 5 35s | 10.3 tok/s | ETA 8 min
+  [2026-11-02 02:07:14] humaneval@instruct L4 109/164 | batch 5 63s | 10.1 tok/s | ETA 8 min
+  [2026-11-02 02:08:11] humaneval@instruct L4 114/164 | batch 5 57s | 10.2 tok/s | ETA 7 min
+  [2026-11-02 02:09:02] humaneval@instruct L4 119/164 | batch 5 50s | 10.1 tok/s | ETA 6 min
+  [2026-11-02 02:10:04] humaneval@instruct L4 124/164 | batch 5 62s | 10.1 tok/s | ETA 6 min
+  [2026-11-02 02:11:23] humaneval@instruct L4 129/164 | batch 5 78s | 10.0 tok/s | ETA 5 min
+  [2026-11-02 02:12:04] humaneval@instruct L4 133/164 | batch 4 41s | 10.0 tok/s | ETA 5 min
+  [2026-11-02 02:13:40] humaneval@instruct L4 137/164 | batch 4 97s | 9.9 tok/s | ETA 4 min
+  [2026-11-02 02:15:13] humaneval@instruct L4 141/164 | batch 4 93s | 9.7 tok/s | ETA 4 min
+  [2026-11-02 02:16:45] humaneval@instruct L4 145/164 | batch 4 91s | 9.6 tok/s | ETA 3 min
+  [2026-11-02 02:18:10] humaneval@instruct L4 149/164 | batch 4 86s | 9.5 tok/s | ETA 3 min
+  [2026-11-02 02:19:40] humaneval@instruct L4 153/164 | batch 4 90s | 9.8 tok/s | ETA 2 min
+  [2026-11-02 02:21:12] humaneval@instruct L4 157/164 | batch 4 92s | 10.0 tok/s | ETA 1 min
+  [2026-11-02 02:22:49] humaneval@instruct L4 160/164 | batch 3 97s | 9.8 tok/s | ETA 1 min
+  [2026-11-02 02:24:18] humaneval@instruct L4 163/164 | batch 3 89s | 9.7 tok/s | ETA 0 min
+  [2026-11-02 02:25:15] humaneval@instruct L4 164/164 | batch 1 57s | 9.6 tok/s | ETA 0 min
+== done humaneval@instruct L4: {"bench": "humaneval", "loops": 4, "n": 164, "errors": 0, "gen_tokens": 19105, "prompt_tokens": 26896, "hit_max": 12, "avg_gen_len": 116.5, "approx_flops": 452649840000000.0, "wall_minutes": 33.3}
+[2026-11-02 02:25:16] humaneval@instruct L2: 164 items, 0 already done, 164 to run
+  [2026-11-02 02:25:31] humaneval@instruct L2 12/164 | batch 12 15s | 53.4 tok/s | ETA 3 min
+  [2026-11-02 02:25:47] humaneval@instruct L2 24/164 | batch 12 17s | 61.4 tok/s | ETA 3 min
+  [2026-11-02 02:26:24] humaneval@instruct L2 35/164 | batch 11 36s | 47.1 tok/s | ETA 4 min
+  [2026-11-02 02:26:46] humaneval@instruct L2 46/164 | batch 11 22s | 48.6 tok/s | ETA 4 min
+  [2026-11-02 02:27:17] humaneval@instruct L2 57/164 | batch 11 31s | 45.4 tok/s | ETA 4 min
+  [2026-11-02 02:27:49] humaneval@instruct L2 68/164 | batch 11 33s | 45.5 tok/s | ETA 4 min
+  [2026-11-02 02:28:29] humaneval@instruct L2 79/164 | batch 11 40s | 42.7 tok/s | ETA 3 min
+  [2026-11-02 02:28:56] humaneval@instruct L2 89/164 | batch 10 26s | 41.7 tok/s | ETA 3 min
+  [2026-11-02 02:29:27] humaneval@instruct L2 99/164 | batch 10 32s | 41.2 tok/s | ETA 3 min
+  [2026-11-02 02:30:04] humaneval@instruct L2 109/164 | batch 10 37s | 39.0 tok/s | ETA 2 min
+  [2026-11-02 02:30:41] humaneval@instruct L2 119/164 | batch 10 37s | 37.8 tok/s | ETA 2 min
+  [2026-11-02 02:31:44] humaneval@instruct L2 129/164 | batch 10 63s | 36.3 tok/s | ETA 2 min
+  [2026-11-02 02:32:39] humaneval@instruct L2 138/164 | batch 9 55s | 35.3 tok/s | ETA 1 min
+  [2026-11-02 02:33:35] humaneval@instruct L2 147/164 | batch 9 55s | 34.9 tok/s | ETA 1 min
+  [2026-11-02 02:34:29] humaneval@instruct L2 155/164 | batch 8 54s | 34.8 tok/s | ETA 1 min
+  [2026-11-02 02:35:21] humaneval@instruct L2 162/164 | batch 7 52s | 35.2 tok/s | ETA 0 min
+  [2026-11-02 02:36:15] humaneval@instruct L2 164/164 | batch 2 54s | 33.1 tok/s | ETA 0 min
+== done humaneval@instruct L2: {"bench": "humaneval", "loops": 2, "n": 164, "errors": 0, "gen_tokens": 21823, "prompt_tokens": 26896, "hit_max": 15, "avg_gen_len": 133.1, "approx_flops": 239697480000000.0, "wall_minutes": 11.0}
+[2026-11-02 02:36:15] humaneval@instruct L1: 164 items, 0 already done, 164 to run
+  [2026-11-02 02:36:26] humaneval@instruct L1 16/164 | batch 16 10s | 98.9 tok/s | ETA 2 min
+  [2026-11-02 02:36:39] humaneval@instruct L1 32/164 | batch 16 14s | 113.1 tok/s | ETA 2 min
+  [2026-11-02 02:36:55] humaneval@instruct L1 48/164 | batch 16 16s | 112.6 tok/s | ETA 2 min
+  [2026-11-02 02:37:30] humaneval@instruct L1 64/164 | batch 16 35s | 88.0 tok/s | ETA 2 min
+  [2026-11-02 02:37:48] humaneval@instruct L1 80/164 | batch 16 17s | 93.9 tok/s | ETA 2 min
+  [2026-11-02 02:38:41] humaneval@instruct L1 96/164 | batch 16 52s | 77.2 tok/s | ETA 2 min
+  [2026-11-02 02:39:25] humaneval@instruct L1 112/164 | batch 16 44s | 72.2 tok/s | ETA 1 min
+  [2026-11-02 02:40:13] humaneval@instruct L1 128/164 | batch 16 47s | 68.9 tok/s | ETA 1 min
+  [2026-11-02 02:40:59] humaneval@instruct L1 144/164 | batch 16 46s | 71.4 tok/s | ETA 1 min
+  [2026-11-02 02:41:54] humaneval@instruct L1 159/164 | batch 15 55s | 71.6 tok/s | ETA 0 min
+  [2026-11-02 02:42:25] humaneval@instruct L1 164/164 | batch 5 30s | 69.9 tok/s | ETA 0 min
+== done humaneval@instruct L1: {"bench": "humaneval", "loops": 1, "n": 164, "errors": 0, "gen_tokens": 25825, "prompt_tokens": 26896, "hit_max": 25, "avg_gen_len": 157.5, "approx_flops": 129693660000000.0, "wall_minutes": 6.2}
+[2026-11-02 02:42:25] humaneval@instruct L3: 164 items, 0 already done, 164 to run
+  [2026-11-02 02:42:50] humaneval@instruct L3 8/164 | batch 8 25s | 21.6 tok/s | ETA 8 min
+  [2026-11-02 02:43:15] humaneval@instruct L3 16/164 | batch 8 25s | 20.4 tok/s | ETA 8 min
+  [2026-11-02 02:43:56] humaneval@instruct L3 24/164 | batch 8 41s | 19.7 tok/s | ETA 9 min
+  [2026-11-02 02:44:23] humaneval@instruct L3 31/164 | batch 7 27s | 19.8 tok/s | ETA 8 min
+  [2026-11-02 02:44:44] humaneval@instruct L3 38/164 | batch 7 20s | 21.6 tok/s | ETA 8 min
+  [2026-11-02 02:45:14] humaneval@instruct L3 45/164 | batch 7 30s | 20.8 tok/s | ETA 7 min
+  [2026-11-02 02:45:44] humaneval@instruct L3 52/164 | batch 7 30s | 20.4 tok/s | ETA 7 min
+  [2026-11-02 02:46:23] humaneval@instruct L3 59/164 | batch 7 39s | 21.3 tok/s | ETA 7 min
+  [2026-11-02 02:46:45] humaneval@instruct L3 66/164 | batch 7 23s | 22.1 tok/s | ETA 6 min
+  [2026-11-02 02:47:01] humaneval@instruct L3 73/164 | batch 7 16s | 23.0 tok/s | ETA 6 min
+  [2026-11-02 02:47:28] humaneval@instruct L3 80/164 | batch 7 28s | 23.6 tok/s | ETA 5 min
+  [2026-11-02 02:47:46] humaneval@instruct L3 87/164 | batch 7 18s | 24.2 tok/s | ETA 5 min
+  [2026-11-02 02:48:07] humaneval@instruct L3 94/164 | batch 7 21s | 24.3 tok/s | ETA 4 min
+  [2026-11-02 02:48:24] humaneval@instruct L3 101/164 | batch 7 18s | 25.2 tok/s | ETA 4 min
+  [2026-11-02 02:48:49] humaneval@instruct L3 107/164 | batch 6 25s | 25.2 tok/s | ETA 3 min
+  [2026-11-02 02:49:12] humaneval@instruct L3 113/164 | batch 6 23s | 25.7 tok/s | ETA 3 min
+  [2026-11-02 02:49:30] humaneval@instruct L3 119/164 | batch 6 18s | 25.7 tok/s | ETA 3 min
+  [2026-11-02 02:49:54] humaneval@instruct L3 125/164 | batch 6 23s | 25.8 tok/s | ETA 2 min
+  [2026-11-02 02:50:28] humaneval@instruct L3 131/164 | batch 6 34s | 26.1 tok/s | ETA 2 min
+  [2026-11-02 02:50:53] humaneval@instruct L3 137/164 | batch 6 25s | 26.3 tok/s | ETA 2 min
+  [2026-11-02 02:51:27] humaneval@instruct L3 143/164 | batch 6 34s | 25.9 tok/s | ETA 1 min
+  [2026-11-02 02:52:01] humaneval@instruct L3 148/164 | batch 5 34s | 26.1 tok/s | ETA 1 min
+  [2026-11-02 02:52:34] humaneval@instruct L3 153/164 | batch 5 33s | 27.3 tok/s | ETA 1 min
+  [2026-11-02 02:53:09] humaneval@instruct L3 158/164 | batch 5 35s | 28.2 tok/s | ETA 0 min
+  [2026-11-02 02:53:42] humaneval@instruct L3 163/164 | batch 5 34s | 28.5 tok/s | ETA 0 min
+  [2026-11-02 02:54:02] humaneval@instruct L3 164/164 | batch 1 20s | 28.0 tok/s | ETA 0 min
+== done humaneval@instruct L3: {"bench": "humaneval", "loops": 3, "n": 164, "errors": 0, "gen_tokens": 19510, "prompt_tokens": 26896, "hit_max": 14, "avg_gen_len": 119.0, "approx_flops": 342476280000000.0, "wall_minutes": 11.6}
+===== run006_humaneval_instruct finished 2026-11-02 02:54:02

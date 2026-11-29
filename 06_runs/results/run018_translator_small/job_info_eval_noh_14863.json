@@ -1,0 +1,78 @@
+{
+  "part": "eval_noh",
+  "status": "done",
+  "start": "2026-11-19 12:00:05",
+  "end": "2026-11-19 12:34:58",
+  "slurm_job_id": "14863",
+  "slurm_job_name": "r018ev_noh",
+  "partition": "rtx",
+  "node": "cn03",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+  "gpu_mem_gb": 23.6,
+  "python": "3.12.9",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "code_fingerprint": "84dd5305e20d",
+  "code_files": {
+    "early_exit.py": "9077a96ddfdd",
+    "eval_pipeline.py": "458a73529491",
+    "grade_run.py": "512bcdd83256",
+    "grading.py": "7b88facee7b4",
+    "hpc_utils.py": "467d76bfcb6f",
+    "kv_translator.py": "cbae187f69aa",
+    "native_mem.py": "021d8d11b4bd",
+    "ouro_utils.py": "c0cb72ece2c0",
+    "prompts.py": "2b11c0bade4a",
+    "run_registry.py": "d3bbb2c29b17"
+  },
+  "plan": [
+    [
+      "gsm8k-dev",
+      "conf0.9first0.995"
+    ],
+    [
+      "math500-dev",
+      "conf0.9first0.995"
+    ],
+    [
+      "mbpp-dev",
+      "conf0.9first0.995"
+    ],
+    [
+      "gsm8k-dev",
+      "conf0.9"
+    ],
+    [
+      "math500-dev",
+      "conf0.9"
+    ],
+    [
+      "mbpp-dev",
+      "conf0.9"
+    ]
+  ],
+  "argv": [
+    "06_runs/hpc/run018_translator_small.py",
+    "eval:noh"
+  ],
+  "summary_keys": [
+    "gsm8k-dev__full_conf0.9_tr7h_r256nh",
+    "gsm8k-dev__full_conf0.9_tr7r_r64",
+    "gsm8k-dev__full_conf0.9_tr7t_r64nh",
+    "gsm8k-dev__full_conf0.9first0.995_tr7h_r256nh",
+    "gsm8k-dev__full_conf0.9first0.995_tr7r_r64",
+    "gsm8k-dev__full_conf0.9first0.995_tr7t_r64nh",
+    "math500-dev__full_conf0.9_tr7h_r256nh",
+    "math500-dev__full_conf0.9_tr7r_r64",
+    "math500-dev__full_conf0.9_tr7t_r64nh",
+    "math500-dev__full_conf0.9first0.995_tr7h_r256nh",
+    "math500-dev__full_conf0.9first0.995_tr7r_r64",
+    "math500-dev__full_conf0.9first0.995_tr7t_r64nh",
+    "mbpp-dev__full_conf0.9_tr7h_r256nh",
+    "mbpp-dev__full_conf0.9_tr7r_r64",
+    "mbpp-dev__full_conf0.9_tr7t_r64nh",
+    "mbpp-dev__full_conf0.9first0.995_tr7h_r256nh",
+    "mbpp-dev__full_conf0.9first0.995_tr7r_r64",
+    "mbpp-dev__full_conf0.9first0.995_tr7t_r64nh"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+ "fixed_depth_dev": {
+  "gsm8k-dev": {
+   "1": 32.5,
+   "2": 77.5,
+   "3": 84.0
+  },
+  "math500-dev": {
+   "1": 30.0,
+   "2": 54.0,
+   "3": 54.0
+  },
+  "mbpp-dev": {
+   "1": 29.0,
+   "2": 53.0,
+   "3": 49.0
+  }
+ },
+ "v6_note": "training never beat step 0 (val KL 0.0741 -> worst 0.0937 @500 -> 0.0770 @2000); saved best = init = v5, dev generations identical to v5 (all 600 texts)",
+ "v5_vs_equal_compute_line": {
+  "gsm8k-dev__full_conf0.9_tr5_r256e": {
+   "acc": 71.0,
+   "loop_equiv": 1.922,
+   "fixed_line": 74.0,
+   "delta": -3.0
+  },
+  "gsm8k-dev__full_conf0.9first0.995_tr5_r256e": {
+   "acc": 81.0,
+   "loop_equiv": 2.185,
+   "fixed_line": 78.7,
+   "delta": 2.3
+  },
+  "math500-dev__full_conf0.9_tr5_r256e": {
+   "acc": 52.0,
+   "loop_equiv": 1.789,
+   "fixed_line": 48.9,
+   "delta": 3.1
+  },
+  "math500-dev__full_conf0.9first0.995_tr5_r256e": {
+   "acc": 51.0,
+   "loop_equiv": 1.953,
+   "fixed_line": 52.9,
+   "delta": -1.9
+  },
+  "mbpp-dev__full_conf0.9_tr5_r256e": {
+   "acc": 49.0,
+   "loop_equiv": 2.068,
+   "fixed_line": 53.0,
+   "delta": -4.0
+  },
+  "mbpp-dev__full_conf0.9first0.995_tr5_r256e": {
+   "acc": 49.0,
+   "loop_equiv": 2.413,
+   "fixed_line": 53.0,
+   "delta": -4.0
+  }
+ }
+}

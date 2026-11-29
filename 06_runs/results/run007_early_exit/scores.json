@@ -1,0 +1,108 @@
+{
+  "gsm8k__full_always4": {
+    "n": 60,
+    "acc": 0.9,
+    "avg_gen_len": 105.2,
+    "hit_max": 1
+  },
+  "gsm8k__shared_always4": {
+    "n": 300,
+    "acc": 0.7667,
+    "avg_gen_len": 111.2,
+    "hit_max": 4
+  },
+  "gsm8k__shared_conf0.5": {
+    "n": 300,
+    "acc": 0.5767,
+    "avg_gen_len": 109.2,
+    "hit_max": 6
+  },
+  "gsm8k__shared_conf0.7": {
+    "n": 300,
+    "acc": 0.5633,
+    "avg_gen_len": 109.6,
+    "hit_max": 8
+  },
+  "gsm8k__shared_conf0.9": {
+    "n": 300,
+    "acc": 0.5433,
+    "avg_gen_len": 107.7,
+    "hit_max": 6
+  },
+  "gsm8k__shared_gate0.5": {
+    "n": 300,
+    "acc": 0.8233,
+    "avg_gen_len": 108.1,
+    "hit_max": 4
+  },
+  "humaneval@instruct__shared_always4": {
+    "n": 163,
+    "pass@1_base": 0.3497,
+    "pass@1_plus": 0.3129,
+    "avg_gen_len": 131.9,
+    "hit_max": 13
+  },
+  "humaneval@instruct__shared_conf0.5": {
+    "n": 163,
+    "pass@1_base": 0.3558,
+    "pass@1_plus": 0.319,
+    "avg_gen_len": 138.2,
+    "hit_max": 14
+  },
+  "humaneval@instruct__shared_conf0.7": {
+    "n": 163,
+    "pass@1_base": 0.3006,
+    "pass@1_plus": 0.2577,
+    "avg_gen_len": 143.3,
+    "hit_max": 20
+  },
+  "humaneval@instruct__shared_conf0.9": {
+    "n": 163,
+    "pass@1_base": 0.1963,
+    "pass@1_plus": 0.1656,
+    "avg_gen_len": 141.2,
+    "hit_max": 21
+  },
+  "humaneval@instruct__shared_gate0.5": {
+    "n": 163,
+    "pass@1_base": 0.5276,
+    "pass@1_plus": 0.4847,
+    "avg_gen_len": 113.7,
+    "hit_max": 7
+  },
+  "mbpp__shared_always4": {
+    "n": 150,
+    "pass@1_base": 0.5267,
+    "pass@1_plus": 0.4267,
+    "avg_gen_len": 99.4,
+    "hit_max": 19
+  },
+  "mbpp__shared_conf0.5": {
+    "n": 150,
+    "pass@1_base": 0.4133,
+    "pass@1_plus": 0.3333,
+    "avg_gen_len": 125.3,
+    "hit_max": 38
+  },
+  "mbpp__shared_conf0.7": {
+    "n": 150,
+    "pass@1_base": 0.2733,
+    "pass@1_plus": 0.2067,
+    "avg_gen_len": 102.8,
+    "hit_max": 21
+  },
+  "mbpp__shared_conf0.9": {
+    "n": 150,
+    "pass@1_base": 0.2533,
+    "pass@1_plus": 0.22,
+    "avg_gen_len": 126.0,
+    "hit_max": 40
+  },
+  "mbpp__shared_gate0.5": {
+    "n": 150,
+    "pass@1_base": 0.5533,
+    "pass@1_plus": 0.4667,
+    "avg_gen_len": 105.1,
+    "hit_max": 26
+  }
+}

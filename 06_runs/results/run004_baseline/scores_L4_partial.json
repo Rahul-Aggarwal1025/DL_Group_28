@@ -1,0 +1,56 @@
+{
+  "gsm8k_L4": {
+    "n": 300,
+    "acc": 0.8833,
+    "avg_gen_len": 113.2,
+    "hit_max": 6
+  },
+  "humaneval@codeblock_L4": {
+    "n": 163,
+    "pass@1_base": 0.0,
+    "pass@1_plus": 0.0,
+    "avg_gen_len": 2.1,
+    "hit_max": 0
+  },
+  "humaneval@codeblock_indent_L4": {
+    "n": 163,
+    "pass@1_base": 0.2515,
+    "pass@1_plus": 0.2393,
+    "avg_gen_len": 54.4,
+    "hit_max": 2
+  },
+  "humaneval@indent_L4": {
+    "n": 163,
+    "pass@1_base": 0.2454,
+    "pass@1_plus": 0.227,
+    "avg_gen_len": 47.6,
+    "hit_max": 3
+  },
+  "humaneval@raw_L4": {
+    "n": 10,
+    "pass@1_base": 0.0,
+    "pass@1_plus": 0.0,
+    "avg_gen_len": 1.8,
+    "hit_max": 0
+  },
+  "math500_L4": {
+    "n": 100,
+    "acc": 0.57,
+    "acc_by_level": {
+      "1": 0.8,
+      "2": 0.8,
+      "3": 0.65,
+      "4": 0.4,
+      "5": 0.2
+    },
+    "avg_gen_len": 334.8,
+    "hit_max": 29
+  },
+  "mbpp_L4": {
+    "n": 150,
+    "pass@1_base": 0.68,
+    "pass@1_plus": 0.5533,
+    "avg_gen_len": 132.8,
+    "hit_max": 32
+  }
+}

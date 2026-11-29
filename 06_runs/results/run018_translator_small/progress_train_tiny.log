@@ -1,0 +1,78 @@
+e2e translator tr7t_r64nh (init tr7t_r64nh_init) | 76.1M params | files ['gen_4loop.jsonl', 'gen_4loop_math.jsonl', 'gen_4loop_gsm8k2.jsonl', 'gen_4loop_math2.jsonl', 'gen_4loop_code.jsonl', 'gen_onpolicy.jsonl'] | train seqs 7018 val 368 | 1755 steps/epoch x 2 = 1500 steps | rules ['conf0.9', 'conf0.9first0.995', 'conf0.9first0.995', 'conf0.9', 'conf0.9first0.995', 'conf0.9first0.99'] | lr 0.0001
+  val, copy-forward memory (rule conf0.9): {'kl_deep': 0.3429, 'agree_deep': 0.7603, 'agree_all': 0.935, 'avg_loops': 1.692, 'by_file': {'gen_4loop': {'kl_deep': 0.2269, 'agree_deep': 0.8135, 'agree_all': 0.9397, 'avg_loops': 1.818}, 'gen_4loop_math': {'kl_deep': 0.4748, 'agree_deep': 0.696, 'agree_all': 0.922, 'avg_loops': 1.652}, 'gen_4loop_gsm8k2': {'kl_deep': 0.2236, 'agree_deep': 0.8164, 'agree_all': 0.9429, 'avg_loops': 1.781}, 'gen_4loop_math2': {'kl_deep': 0.42, 'agree_deep': 0.718, 'agree_all': 0.929, 'avg_loops': 1.632}, 'gen_4loop_code': {'kl_deep': 0.4221, 'agree_deep': 0.7239, 'agree_all': 0.9405, 'avg_loops': 1.573}, 'gen_onpolicy': {'kl_deep': 0.3895, 'agree_deep': 0.757, 'agree_all': 0.936, 'avg_loops': 1.674}}}
+  val step 0 (init = tr7t_r64nh_init): {'kl_deep': 0.1035, 'agree_deep': 0.8835, 'agree_all': 0.9676, 'avg_loops': 1.674, 'by_file': {'gen_4loop': {'kl_deep': 0.0776, 'agree_deep': 0.9033, 'agree_all': 0.9677, 'avg_loops': 1.798}, 'gen_4loop_math': {'kl_deep': 0.167, 'agree_deep': 0.8333, 'agree_all': 0.9563, 'avg_loops': 1.638}, 'gen_4loop_gsm8k2': {'kl_deep': 0.0925, 'agree_deep': 0.8983, 'agree_all': 0.9672, 'avg_loops': 1.759}, 'gen_4loop_math2': {'kl_deep': 0.1568, 'agree_deep': 0.8469, 'agree_all': 0.9607, 'avg_loops': 1.618}, 'gen_4loop_code': {'kl_deep': 0.0586, 'agree_deep': 0.9077, 'agree_all': 0.9796, 'avg_loops': 1.553}, 'gen_onpolicy': {'kl_deep': 0.1013, 'agree_deep': 0.8962, 'agree_all': 0.9719, 'avg_loops': 1.651}}}
+  step 1/1500 ep 1 | conf0.9first0.995 | kl 0.0331 | agree deep 0.979 all 0.991 | loops 1.78 | 0.0 min | ETA 37 min
+  step 25/1500 ep 1 | conf0.9first0.995 | kl 0.0110 | agree deep 0.986 all 0.988 | loops 2.78 | 0.5 min | ETA 30 min
+  step 50/1500 ep 1 | conf0.9 | kl 0.1385 | agree deep 0.859 all 0.961 | loops 1.60 | 1.1 min | ETA 31 min
+  step 75/1500 ep 1 | conf0.9first0.995 | kl 0.0391 | agree deep 0.957 all 0.983 | loops 1.70 | 1.6 min | ETA 31 min
+  step 100/1500 ep 1 | conf0.9first0.995 | kl 0.0243 | agree deep 0.974 all 0.987 | loops 1.98 | 2.1 min | ETA 30 min
+  step 125/1500 ep 1 | conf0.9 | kl 0.1284 | agree deep 0.851 all 0.951 | loops 1.78 | 2.7 min | ETA 30 min
+  step 150/1500 ep 1 | conf0.9first0.99 | kl 0.0538 | agree deep 0.942 all 0.976 | loops 1.85 | 3.2 min | ETA 29 min
+  step 175/1500 ep 1 | conf0.9first0.995 | kl 0.0290 | agree deep 0.970 all 0.983 | loops 2.08 | 3.7 min | ETA 28 min
+  step 200/1500 ep 1 | conf0.9first0.995 | kl 0.0238 | agree deep 0.962 all 0.980 | loops 2.00 | 4.3 min | ETA 28 min
+  step 225/1500 ep 1 | conf0.9 | kl 0.0746 | agree deep 0.916 all 0.976 | loops 1.65 | 4.8 min | ETA 27 min
+  step 250/1500 ep 1 | conf0.9first0.995 | kl 0.0391 | agree deep 0.971 all 0.986 | loops 1.75 | 5.4 min | ETA 27 min
+  val step 250: {'kl_deep': 0.0844, 'agree_deep': 0.8969, 'agree_all': 0.9711, 'avg_loops': 1.661, 'by_file': {'gen_4loop': {'kl_deep': 0.0662, 'agree_deep': 0.908, 'agree_all': 0.9692, 'avg_loops': 1.782}, 'gen_4loop_math': {'kl_deep': 0.1408, 'agree_deep': 0.846, 'agree_all': 0.9594, 'avg_loops': 1.624}, 'gen_4loop_gsm8k2': {'kl_deep': 0.0744, 'agree_deep': 0.9143, 'agree_all': 0.972, 'avg_loops': 1.745}, 'gen_4loop_math2': {'kl_deep': 0.1203, 'agree_deep': 0.8701, 'agree_all': 0.9664, 'avg_loops': 1.606}, 'gen_4loop_code': {'kl_deep': 0.0453, 'agree_deep': 0.9249, 'agree_all': 0.9832, 'avg_loops': 1.545}, 'gen_onpolicy': {'kl_deep': 0.0806, 'agree_deep': 0.9198, 'agree_all': 0.978, 'avg_loops': 1.639}}}
+  resume point saved (step 250)
+  step 275/1500 ep 1 | conf0.9 | kl 0.0622 | agree deep 0.927 all 0.979 | loops 1.69 | 6.6 min | ETA 29 min
+  step 300/1500 ep 1 | conf0.9first0.995 | kl 0.0144 | agree deep 1.000 all 1.000 | loops 1.55 | 7.1 min | ETA 29 min
+  step 325/1500 ep 1 | conf0.9 | kl 0.0823 | agree deep 0.926 all 0.975 | loops 1.76 | 7.7 min | ETA 28 min
+  step 350/1500 ep 1 | conf0.9first0.995 | kl 0.0092 | agree deep 1.000 all 1.000 | loops 1.44 | 8.2 min | ETA 27 min
+  step 375/1500 ep 1 | conf0.9 | kl 0.0134 | agree deep 0.983 all 0.993 | loops 2.24 | 8.7 min | ETA 26 min
+  step 400/1500 ep 1 | conf0.9 | kl 0.0401 | agree deep 0.974 all 0.989 | loops 1.81 | 9.3 min | ETA 26 min
+  step 425/1500 ep 1 | conf0.9 | kl 0.0323 | agree deep 0.922 all 0.983 | loops 1.58 | 9.8 min | ETA 25 min
+  step 450/1500 ep 1 | conf0.9 | kl 0.0497 | agree deep 0.944 all 0.978 | loops 1.89 | 10.4 min | ETA 24 min
+  step 475/1500 ep 1 | conf0.9first0.995 | kl 0.0222 | agree deep 0.946 all 0.974 | loops 1.95 | 10.9 min | ETA 23 min
+  step 500/1500 ep 1 | conf0.9first0.995 | kl 0.0104 | agree deep 0.981 all 0.992 | loops 1.86 | 11.4 min | ETA 23 min
+  val step 500: {'kl_deep': 0.082, 'agree_deep': 0.8976, 'agree_all': 0.9713, 'avg_loops': 1.663, 'by_file': {'gen_4loop': {'kl_deep': 0.0631, 'agree_deep': 0.9107, 'agree_all': 0.97, 'avg_loops': 1.785}, 'gen_4loop_math': {'kl_deep': 0.137, 'agree_deep': 0.846, 'agree_all': 0.9594, 'avg_loops': 1.627}, 'gen_4loop_gsm8k2': {'kl_deep': 0.0743, 'agree_deep': 0.919, 'agree_all': 0.9734, 'avg_loops': 1.747}, 'gen_4loop_math2': {'kl_deep': 0.1192, 'agree_deep': 0.8701, 'agree_all': 0.9664, 'avg_loops': 1.609}, 'gen_4loop_code': {'kl_deep': 0.0441, 'agree_deep': 0.9232, 'agree_all': 0.9829, 'avg_loops': 1.544}, 'gen_onpolicy': {'kl_deep': 0.0774, 'agree_deep': 0.9165, 'agree_all': 0.9771, 'avg_loops': 1.638}}}
+  resume point saved (step 500)
+  step 525/1500 ep 1 | conf0.9first0.995 | kl 0.0149 | agree deep 0.981 all 0.990 | loops 1.91 | 12.6 min | ETA 23 min
+  step 550/1500 ep 1 | conf0.9first0.995 | kl 0.0193 | agree deep 0.980 all 0.989 | loops 2.02 | 13.2 min | ETA 23 min
+  step 575/1500 ep 1 | conf0.9 | kl 0.0234 | agree deep 0.977 all 0.997 | loops 1.31 | 13.7 min | ETA 22 min
+  step 600/1500 ep 1 | conf0.9first0.995 | kl 0.0132 | agree deep 0.955 all 0.975 | loops 2.09 | 14.3 min | ETA 21 min
+  step 625/1500 ep 1 | conf0.9 | kl 0.0517 | agree deep 0.931 all 0.985 | loops 1.52 | 14.9 min | ETA 21 min
+  step 650/1500 ep 1 | conf0.9first0.99 | kl 0.0268 | agree deep 0.944 all 0.975 | loops 2.00 | 15.4 min | ETA 20 min
+  step 675/1500 ep 1 | conf0.9first0.99 | kl 0.0178 | agree deep 0.980 all 0.991 | loops 1.92 | 15.9 min | ETA 19 min
+  step 700/1500 ep 1 | conf0.9 | kl 0.0550 | agree deep 0.889 all 0.973 | loops 1.55 | 16.5 min | ETA 19 min
+  step 725/1500 ep 1 | conf0.9 | kl 0.0450 | agree deep 0.917 all 0.976 | loops 1.80 | 17.0 min | ETA 18 min
+  step 750/1500 ep 1 | conf0.9first0.995 | kl 0.0458 | agree deep 0.958 all 0.974 | loops 2.06 | 17.5 min | ETA 18 min
+  val step 750: {'kl_deep': 0.0814, 'agree_deep': 0.8994, 'agree_all': 0.9718, 'avg_loops': 1.664, 'by_file': {'gen_4loop': {'kl_deep': 0.0614, 'agree_deep': 0.9115, 'agree_all': 0.9703, 'avg_loops': 1.784}, 'gen_4loop_math': {'kl_deep': 0.1374, 'agree_deep': 0.8478, 'agree_all': 0.9599, 'avg_loops': 1.629}, 'gen_4loop_gsm8k2': {'kl_deep': 0.0719, 'agree_deep': 0.9209, 'agree_all': 0.9739, 'avg_loops': 1.748}, 'gen_4loop_math2': {'kl_deep': 0.1189, 'agree_deep': 0.8741, 'agree_all': 0.9673, 'avg_loops': 1.612}, 'gen_4loop_code': {'kl_deep': 0.0449, 'agree_deep': 0.9266, 'agree_all': 0.9836, 'avg_loops': 1.545}, 'gen_onpolicy': {'kl_deep': 0.0771, 'agree_deep': 0.9156, 'agree_all': 0.9769, 'avg_loops': 1.643}}}
+  resume point saved (step 750)
+  step 775/1500 ep 1 | conf0.9first0.995 | kl 0.0705 | agree deep 0.919 all 0.971 | loops 1.67 | 18.8 min | ETA 18 min
+  step 800/1500 ep 1 | conf0.9first0.995 | kl 0.0227 | agree deep 0.965 all 0.978 | loops 2.19 | 19.3 min | ETA 17 min
+  step 825/1500 ep 1 | conf0.9first0.995 | kl 0.0137 | agree deep 0.959 all 0.980 | loops 2.00 | 19.8 min | ETA 16 min
+  step 850/1500 ep 1 | conf0.9first0.99 | kl 0.0319 | agree deep 0.958 all 0.985 | loops 1.70 | 20.4 min | ETA 16 min
+  step 875/1500 ep 1 | conf0.9first0.995 | kl 0.0119 | agree deep 0.981 all 0.989 | loops 2.09 | 20.9 min | ETA 15 min
+  step 900/1500 ep 1 | conf0.9 | kl 0.0454 | agree deep 0.902 all 0.970 | loops 1.74 | 21.4 min | ETA 14 min
+  step 925/1500 ep 1 | conf0.9first0.995 | kl 0.0466 | agree deep 0.938 all 0.979 | loops 1.61 | 22.0 min | ETA 14 min
+  step 950/1500 ep 1 | conf0.9first0.995 | kl 0.0065 | agree deep 1.000 all 1.000 | loops 2.54 | 22.5 min | ETA 13 min
+  step 975/1500 ep 1 | conf0.9 | kl 0.0502 | agree deep 0.908 all 0.968 | loops 1.76 | 23.0 min | ETA 12 min
+  step 1000/1500 ep 1 | conf0.9 | kl 0.0437 | agree deep 0.944 all 0.976 | loops 1.86 | 23.5 min | ETA 12 min
+  val step 1000: {'kl_deep': 0.0792, 'agree_deep': 0.9024, 'agree_all': 0.9726, 'avg_loops': 1.663, 'by_file': {'gen_4loop': {'kl_deep': 0.0605, 'agree_deep': 0.9131, 'agree_all': 0.9708, 'avg_loops': 1.784}, 'gen_4loop_math': {'kl_deep': 0.1324, 'agree_deep': 0.8555, 'agree_all': 0.9618, 'avg_loops': 1.627}, 'gen_4loop_gsm8k2': {'kl_deep': 0.0704, 'agree_deep': 0.9181, 'agree_all': 0.9731, 'avg_loops': 1.749}, 'gen_4loop_math2': {'kl_deep': 0.1155, 'agree_deep': 0.878, 'agree_all': 0.9683, 'avg_loops': 1.609}, 'gen_4loop_code': {'kl_deep': 0.042, 'agree_deep': 0.9287, 'agree_all': 0.984, 'avg_loops': 1.546}, 'gen_onpolicy': {'kl_deep': 0.0781, 'agree_deep': 0.9207, 'agree_all': 0.9782, 'avg_loops': 1.641}}}
+  resume point saved (step 1000)
+  step 1025/1500 ep 1 | conf0.9 | kl 0.1306 | agree deep 0.860 all 0.980 | loops 1.33 | 24.8 min | ETA 11 min
+  step 1050/1500 ep 1 | conf0.9first0.995 | kl 0.0299 | agree deep 0.978 all 0.989 | loops 1.91 | 25.3 min | ETA 11 min
+  step 1075/1500 ep 1 | conf0.9 | kl 0.0494 | agree deep 0.943 all 0.986 | loops 1.67 | 25.8 min | ETA 10 min
+  step 1100/1500 ep 1 | conf0.9 | kl 0.0486 | agree deep 0.917 all 0.969 | loops 1.68 | 26.4 min | ETA 10 min
+  step 1125/1500 ep 1 | conf0.9first0.995 | kl 0.0360 | agree deep 0.938 all 0.971 | loops 1.88 | 26.9 min | ETA 9 min
+  step 1150/1500 ep 1 | conf0.9 | kl 0.0626 | agree deep 0.908 all 0.973 | loops 1.61 | 27.4 min | ETA 8 min
+  step 1175/1500 ep 1 | conf0.9 | kl 0.0744 | agree deep 0.904 all 0.970 | loops 1.66 | 28.0 min | ETA 8 min
+  step 1200/1500 ep 1 | conf0.9first0.995 | kl 0.0194 | agree deep 0.951 all 0.979 | loops 1.75 | 28.5 min | ETA 7 min
+  step 1225/1500 ep 1 | conf0.9 | kl 0.0369 | agree deep 0.927 all 0.978 | loops 1.74 | 29.0 min | ETA 7 min
+  step 1250/1500 ep 1 | conf0.9 | kl 0.0494 | agree deep 0.936 all 0.983 | loops 1.60 | 29.5 min | ETA 6 min
+  val step 1250: {'kl_deep': 0.0786, 'agree_deep': 0.9011, 'agree_all': 0.9722, 'avg_loops': 1.664, 'by_file': {'gen_4loop': {'kl_deep': 0.0601, 'agree_deep': 0.9142, 'agree_all': 0.9711, 'avg_loops': 1.784}, 'gen_4loop_math': {'kl_deep': 0.131, 'agree_deep': 0.8532, 'agree_all': 0.9613, 'avg_loops': 1.627}, 'gen_4loop_gsm8k2': {'kl_deep': 0.0701, 'agree_deep': 0.919, 'agree_all': 0.9734, 'avg_loops': 1.75}, 'gen_4loop_math2': {'kl_deep': 0.1151, 'agree_deep': 0.878, 'agree_all': 0.9683, 'avg_loops': 1.611}, 'gen_4loop_code': {'kl_deep': 0.0414, 'agree_deep': 0.9228, 'agree_all': 0.9828, 'avg_loops': 1.546}, 'gen_onpolicy': {'kl_deep': 0.0772, 'agree_deep': 0.9165, 'agree_all': 0.9771, 'avg_loops': 1.64}}}
+  resume point saved (step 1250)
+  step 1275/1500 ep 1 | conf0.9 | kl 0.0384 | agree deep 0.908 all 0.974 | loops 1.70 | 30.8 min | ETA 5 min
+  step 1300/1500 ep 1 | conf0.9 | kl 0.1478 | agree deep 0.846 all 0.970 | loops 1.46 | 31.3 min | ETA 5 min
+  step 1325/1500 ep 1 | conf0.9first0.995 | kl 0.0303 | agree deep 0.988 all 0.995 | loops 1.69 | 31.9 min | ETA 4 min
+  step 1350/1500 ep 1 | conf0.9 | kl 0.1429 | agree deep 0.848 all 0.977 | loops 1.37 | 32.4 min | ETA 4 min
+  step 1375/1500 ep 1 | conf0.9 | kl 0.0595 | agree deep 0.926 all 0.982 | loops 1.42 | 32.9 min | ETA 3 min
+  step 1400/1500 ep 1 | conf0.9first0.99 | kl 0.0553 | agree deep 0.944 all 0.974 | loops 1.92 | 33.5 min | ETA 2 min
+  step 1425/1500 ep 1 | conf0.9 | kl 0.0203 | agree deep 1.000 all 0.997 | loops 1.41 | 34.0 min | ETA 2 min
+  step 1450/1500 ep 1 | conf0.9first0.995 | kl 0.0324 | agree deep 0.968 all 0.984 | loops 1.89 | 34.6 min | ETA 1 min
+  step 1475/1500 ep 1 | conf0.9 | kl 0.0295 | agree deep 0.881 all 0.987 | loops 1.29 | 35.1 min | ETA 1 min
+  step 1500/1500 ep 1 | conf0.9first0.995 | kl 0.0125 | agree deep 1.000 all 1.000 | loops 1.91 | 35.6 min | ETA 0 min
+  val step 1500: {'kl_deep': 0.0783, 'agree_deep': 0.9016, 'agree_all': 0.9723, 'avg_loops': 1.664, 'by_file': {'gen_4loop': {'kl_deep': 0.0598, 'agree_deep': 0.9148, 'agree_all': 0.9713, 'avg_loops': 1.784}, 'gen_4loop_math': {'kl_deep': 0.1316, 'agree_deep': 0.851, 'agree_all': 0.9607, 'avg_loops': 1.629}, 'gen_4loop_gsm8k2': {'kl_deep': 0.0697, 'agree_deep': 0.919, 'agree_all': 0.9734, 'avg_loops': 1.748}, 'gen_4loop_math2': {'kl_deep': 0.1145, 'agree_deep': 0.8756, 'agree_all': 0.9677, 'avg_loops': 1.611}, 'gen_4loop_code': {'kl_deep': 0.0409, 'agree_deep': 0.9278, 'agree_all': 0.9838, 'avg_loops': 1.546}, 'gen_onpolicy': {'kl_deep': 0.0767, 'agree_deep': 0.9173, 'agree_all': 0.9774, 'avg_loops': 1.64}}}
+  resume point saved (step 1500)
+  val final (step 1500): {'kl_deep': 0.0783, 'agree_deep': 0.9016, 'agree_all': 0.9723, 'avg_loops': 1.664, 'by_file': {'gen_4loop': {'kl_deep': 0.0598, 'agree_deep': 0.9148, 'agree_all': 0.9713, 'avg_loops': 1.784}, 'gen_4loop_math': {'kl_deep': 0.1316, 'agree_deep': 0.851, 'agree_all': 0.9607, 'avg_loops': 1.629}, 'gen_4loop_gsm8k2': {'kl_deep': 0.0697, 'agree_deep': 0.919, 'agree_all': 0.9734, 'avg_loops': 1.748}, 'gen_4loop_math2': {'kl_deep': 0.1145, 'agree_deep': 0.8756, 'agree_all': 0.9677, 'avg_loops': 1.611}, 'gen_4loop_code': {'kl_deep': 0.0409, 'agree_deep': 0.9278, 'agree_all': 0.9838, 'avg_loops': 1.546}, 'gen_onpolicy': {'kl_deep': 0.0767, 'agree_deep': 0.9173, 'agree_all': 0.9774, 'avg_loops': 1.64}}} | copy-forward: {'kl_deep': 0.3429, 'agree_deep': 0.7603, 'agree_all': 0.935, 'avg_loops': 1.692, 'by_file': {'gen_4loop': {'kl_deep': 0.2269, 'agree_deep': 0.8135, 'agree_all': 0.9397, 'avg_loops': 1.818}, 'gen_4loop_math': {'kl_deep': 0.4748, 'agree_deep': 0.696, 'agree_all': 0.922, 'avg_loops': 1.652}, 'gen_4loop_gsm8k2': {'kl_deep': 0.2236, 'agree_deep': 0.8164, 'agree_all': 0.9429, 'avg_loops': 1.781}, 'gen_4loop_math2': {'kl_deep': 0.42, 'agree_deep': 0.718, 'agree_all': 0.929, 'avg_loops': 1.632}, 'gen_4loop_code': {'kl_deep': 0.4221, 'agree_deep': 0.7239, 'agree_all': 0.9405, 'avg_loops': 1.573}, 'gen_onpolicy': {'kl_deep': 0.3895, 'agree_deep': 0.757, 'agree_all': 0.936, 'avg_loops': 1.674}}} | skipped batches 0
+saved ~/dl_project/09_checkpoints/run018_translator_small/tr7t_r64nh.pt

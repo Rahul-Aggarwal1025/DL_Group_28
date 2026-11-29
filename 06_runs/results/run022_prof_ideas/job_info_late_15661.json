@@ -1,0 +1,50 @@
+{
+  "part": "late",
+  "status": "done",
+  "start": "2026-11-22 19:49:33",
+  "end": "2026-11-22 20:02:02",
+  "slurm_job_id": "15661",
+  "slurm_job_name": "r022_late",
+  "partition": "rtx",
+  "node": "cn03",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+  "gpu_mem_gb": 23.6,
+  "python": "3.12.9",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "code_fingerprint": "2899bc50c15d",
+  "code_files": {
+    "early_exit.py": "78b08f4b9f9a",
+    "eval_pipeline.py": "458a73529491",
+    "grade_run.py": "512bcdd83256",
+    "grading.py": "7b88facee7b4",
+    "hpc_utils.py": "467d76bfcb6f",
+    "kv_translator.py": "51cc19132cac",
+    "native_mem.py": "021d8d11b4bd",
+    "ouro_utils.py": "c0cb72ece2c0",
+    "prof_ideas.py": "c84978f57921",
+    "prompts.py": "2b11c0bade4a",
+    "run_registry.py": "d3bbb2c29b17"
+  },
+  "plan": [
+    "IDEA 2: late-entry diagnostic (oracle context, held-out texts)",
+    {
+      "n_lin_batches": 150,
+      "steps": 1000,
+      "lr": 0.0001,
+      "eval_every": 250,
+      "n_val_batches": 40
+    }
+  ],
+  "argv": [
+    "06_runs/hpc/run022_prof_ideas.py",
+    "late"
+  ],
+  "agree_full": {
+    "EE1": 0.9205,
+    "EE2": 0.9655,
+    "EE3": 0.9848,
+    "LE_linear": 0.9473,
+    "LE_adapter": 0.9789
+  }
+}
